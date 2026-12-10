@@ -694,5 +694,413 @@
     "échelle"
    ]
   ]
+ },
+ {
+  "id": "p1-017",
+  "part": 1,
+  "tag": "Passif d'état",
+  "scene": "Dans une salle de réunion vide, des bouteilles d'eau et des blocs-notes sont disposés devant chaque siège. Un écran est descendu au fond de la salle.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Notepads have been set out for a meeting.",
+      "ok": true
+     },
+     {
+      "t": "Some people are taking notes.",
+      "why": "Personne n'est présent dans la salle."
+     },
+     {
+      "t": "A screen is being installed on the wall.",
+      "why": "Passif progressif : personne n'installe l'écran, il est déjà en place."
+     },
+     {
+      "t": "Water is being poured into glasses.",
+      "why": "Il n'y a que des bouteilles fermées, aucune action en cours."
+     }
+    ],
+    "exp": "« Have been set out » (ont été disposés) décrit le résultat d'une préparation, sans personne visible."
+   }
+  ],
+  "vocab": [
+   [
+    "to set out",
+    "disposer"
+   ],
+   [
+    "notepad",
+    "bloc-notes"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-018",
+  "part": 1,
+  "tag": "Action précise",
+  "scene": "Une femme en gilet orange tient un panneau « STOP » au bord d'une route en travaux. Derrière elle, une pelleteuse creuse une tranchée.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A worker is holding up a sign.",
+      "ok": true
+     },
+     {
+      "t": "A woman is directing a vehicle into a garage.",
+      "why": "Il n'y a pas de garage, elle se tient au bord d'une route."
+     },
+     {
+      "t": "Some road signs are being painted.",
+      "why": "Personne ne peint ; elle tient un panneau."
+     },
+     {
+      "t": "A woman is digging beside the road.",
+      "why": "C'est la pelleteuse qui creuse, pas la femme."
+     }
+    ],
+    "exp": "« Holding up a sign » décrit exactement le geste. Attention au sujet de l'action : c'est la machine qui creuse."
+   }
+  ],
+  "vocab": [
+   [
+    "to hold up",
+    "tenir levé"
+   ],
+   [
+    "excavator",
+    "pelleteuse"
+   ],
+   [
+    "trench",
+    "tranchée"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-019",
+  "part": 1,
+  "tag": "Hyperonyme",
+  "scene": "Un homme range des classeurs sur une étagère haute en se tenant sur un escabeau.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A man is reaching toward a shelf.",
+      "ok": true
+     },
+     {
+      "t": "A man is climbing down a staircase.",
+      "why": "Un escabeau n'est pas un escalier, et il ne descend pas."
+     },
+     {
+      "t": "Some binders are scattered on the floor.",
+      "why": "Les classeurs sont rangés, pas éparpillés au sol."
+     },
+     {
+      "t": "A man is repairing a ladder.",
+      "why": "Il se sert de l'escabeau, il ne le répare pas."
+     }
+    ],
+    "exp": "« Reaching toward » (tendre le bras vers) est une description générique et sûre. Les mots ladder et staircase sont des paronymes de sens à éviter."
+   }
+  ],
+  "vocab": [
+   [
+    "to reach toward",
+    "tendre le bras vers"
+   ],
+   [
+    "stepladder",
+    "escabeau"
+   ],
+   [
+    "binder",
+    "classeur"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-020",
+  "part": 1,
+  "tag": "Position relative",
+  "scene": "Sur un quai de gare, des voyageurs attendent alignés le long de la ligne jaune ; un train arrive au loin.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Passengers are waiting on a platform.",
+      "ok": true
+     },
+     {
+      "t": "Passengers are boarding a train.",
+      "why": "Le train est encore au loin, personne ne monte."
+     },
+     {
+      "t": "A train is parked in a depot.",
+      "why": "Le train arrive en gare, il n'est pas stationné au dépôt."
+     },
+     {
+      "t": "Some tracks are being repaired.",
+      "why": "Aucune réparation visible."
+     }
+    ],
+    "exp": "Ne confondez pas waiting (attendre) et boarding (monter à bord) : le moment précis compte."
+   }
+  ],
+  "vocab": [
+   [
+    "platform",
+    "quai"
+   ],
+   [
+    "to board",
+    "monter à bord"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-021",
+  "part": 1,
+  "tag": "Passif progressif vrai",
+  "scene": "Dans un atelier, un employé ponce un plateau de table en bois ; de la sciure tombe au sol.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A tabletop is being sanded.",
+      "ok": true
+     },
+     {
+      "t": "A table is being set for dinner.",
+      "why": "To set a table = mettre la table, sans rapport avec l'atelier."
+     },
+     {
+      "t": "Some furniture has been delivered to a store.",
+      "why": "Rien n'indique une livraison ni un magasin."
+     },
+     {
+      "t": "The floor is being swept.",
+      "why": "La sciure tombe, personne ne balaie."
+     }
+    ],
+    "exp": "Ici, le passif progressif est correct car une personne effectue l'action à l'instant."
+   }
+  ],
+  "vocab": [
+   [
+    "to sand",
+    "poncer"
+   ],
+   [
+    "sawdust",
+    "sciure"
+   ],
+   [
+    "to sweep",
+    "balayer"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-022",
+  "part": 1,
+  "tag": "Mot de la scène réutilisé",
+  "scene": "Dans un bureau ouvert, une femme parle au téléphone tout en regardant par la fenêtre ; son ordinateur portable est fermé.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A woman is looking out a window.",
+      "ok": true
+     },
+     {
+      "t": "A woman is closing a laptop.",
+      "why": "L'ordinateur est déjà fermé : aucune action en cours."
+     },
+     {
+      "t": "A window is being opened.",
+      "why": "Personne n'ouvre la fenêtre."
+     },
+     {
+      "t": "A woman is typing on a keyboard.",
+      "why": "Elle téléphone, elle ne tape pas."
+     }
+    ],
+    "exp": "Les distracteurs réutilisent les objets de la scène (window, laptop) avec une action fausse."
+   }
+  ],
+  "vocab": [
+   [
+    "to look out",
+    "regarder dehors"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-023",
+  "part": 1,
+  "tag": "Description d'état",
+  "scene": "Un parking presque vide en fin de journée ; seules deux voitures sont garées sous un lampadaire allumé.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A few vehicles are parked in a lot.",
+      "ok": true
+     },
+     {
+      "t": "Cars are lined up at a gas station.",
+      "why": "Ce n'est pas une station-service."
+     },
+     {
+      "t": "A parking attendant is collecting fees.",
+      "why": "Aucune personne n'est visible."
+     },
+     {
+      "t": "Streetlights are being installed.",
+      "why": "Le lampadaire est déjà en place et allumé."
+     }
+    ],
+    "exp": "« A few vehicles » paraphrase « deux voitures » ; lot = parking."
+   }
+  ],
+  "vocab": [
+   [
+    "parking lot",
+    "parking"
+   ],
+   [
+    "attendant",
+    "préposé"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-024",
+  "part": 1,
+  "tag": "Posture",
+  "scene": "Deux hommes sont assis côte à côte sur un banc devant un immeuble de bureaux ; l'un lit un journal, l'autre boit un café.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "They're seated next to each other.",
+      "ok": true
+     },
+     {
+      "t": "They're facing each other across a table.",
+      "why": "Ils sont côte à côte, sur un banc, pas face à face."
+     },
+     {
+      "t": "They're both reading newspapers.",
+      "why": "Un seul lit le journal."
+     },
+     {
+      "t": "One of the men is pouring some coffee.",
+      "why": "Il boit son café, il ne le verse pas."
+     }
+    ],
+    "exp": "Les pièges sur « both » sont classiques : vérifiez si l'action concerne vraiment les deux personnes."
+   }
+  ],
+  "vocab": [
+   [
+    "side by side",
+    "côte à côte"
+   ],
+   [
+    "to pour",
+    "verser"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-025",
+  "part": 1,
+  "tag": "Paysage urbain",
+  "scene": "Un pont piétonnier enjambe une rivière ; des vélos sont attachés à la rambarde. Personne n'est visible.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Some bicycles are secured to a railing.",
+      "ok": true
+     },
+     {
+      "t": "People are cycling across a bridge.",
+      "why": "Personne n'est visible."
+     },
+     {
+      "t": "A boat is passing under a bridge.",
+      "why": "Aucun bateau mentionné."
+     },
+     {
+      "t": "Some bicycles are being repaired.",
+      "why": "Les vélos sont seulement attachés."
+     }
+    ],
+    "exp": "Secured to = attaché à. Une photo sans personne exclut toute phrase avec un sujet humain."
+   }
+  ],
+  "vocab": [
+   [
+    "railing",
+    "rambarde"
+   ],
+   [
+    "to secure",
+    "fixer, attacher"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p1-026",
+  "part": 1,
+  "tag": "Activité de service",
+  "scene": "Dans un café, une serveuse dépose deux assiettes sur une table où un couple est assis.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A server is bringing food to some customers.",
+      "ok": true
+     },
+     {
+      "t": "A couple is paying at the counter.",
+      "why": "Ils sont assis à table, pas au comptoir."
+     },
+     {
+      "t": "Some customers are standing in line.",
+      "why": "Personne ne fait la queue."
+     },
+     {
+      "t": "A waitress is wiping a table.",
+      "why": "Elle sert des assiettes, elle ne nettoie pas la table."
+     }
+    ],
+    "exp": "« Bringing food » est la paraphrase générique de « déposer des assiettes »."
+   }
+  ],
+  "vocab": [
+   [
+    "server",
+    "serveur, serveuse"
+   ],
+   [
+    "to wipe",
+    "essuyer"
+   ]
+  ],
+  "from": "2026-12-11"
  }
 ]

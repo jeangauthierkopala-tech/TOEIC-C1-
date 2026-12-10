@@ -956,5 +956,581 @@
     "exp": "Suite logique : perspectives de développement."
    }
   ]
+ },
+ {
+  "id": "p6-011",
+  "part": 6,
+  "tag": "Cohésion (e-mail client)",
+  "vocab": [
+   [
+    "under warranty",
+    "sous garantie"
+   ],
+   [
+    "free of charge",
+    "gratuitement"
+   ],
+   [
+    "replacement parts",
+    "pièces de rechange"
+   ]
+  ],
+  "passage": {
+   "kind": "E-mail",
+   "title": "To: Ms. Laura Pierce · From: Customer Care, Novex Appliances · Subject: Your repair request",
+   "body": "Dear Ms. Pierce,\n\nThank you for contacting us about your dishwasher. Since the unit is still under warranty, the repair will be carried out [1] charge.\n\nA technician will visit your home on Tuesday, March 14, between 1:00 and 5:00 P.M. If this time is not convenient, please let us know at least 24 hours in advance so that we [2] the appointment.\n\n[3] This will help the technician bring the correct replacement parts.\n\nSincerely,\nNovex Customer Care"
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "free of",
+      "ok": true
+     },
+     {
+      "t": "without of",
+      "why": "Structure incorrecte."
+     },
+     {
+      "t": "out of",
+      "why": "Out of charge n'existe pas."
+     },
+     {
+      "t": "in",
+      "why": "« In charge » signifie « responsable » : contresens."
+     }
+    ],
+    "tag": "Préposition",
+    "exp": "Free of charge = gratuitement."
+   },
+   {
+    "q": "Blank [2]",
+    "options": [
+     {
+      "t": "reschedule",
+      "why": "Après « so that we », il faut un modal : so that we can reschedule."
+     },
+     {
+      "t": "can reschedule",
+      "ok": true
+     },
+     {
+      "t": "will have rescheduled",
+      "why": "Futur antérieur illogique."
+     },
+     {
+      "t": "rescheduling",
+      "why": "Pas de verbe conjugué."
+     }
+    ],
+    "tag": "Modal",
+    "exp": "So that + sujet + can : but."
+   },
+   {
+    "q": "Blank [3] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "Our dishwashers are available in four colors.",
+      "why": "Hors sujet."
+     },
+     {
+      "t": "Please have the model number of your appliance ready.",
+      "ok": true
+     },
+     {
+      "t": "The warranty period lasts two years.",
+      "why": "N'explique pas « this will help… bring the correct parts »."
+     },
+     {
+      "t": "We are sorry to hear you are moving.",
+      "why": "Hors sujet."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "« This » renvoie à une action du client qui aide à apporter les bonnes pièces : préparer le numéro de modèle."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p6-012",
+  "part": 6,
+  "tag": "Cohésion (note de service)",
+  "vocab": [
+   [
+    "hybrid work",
+    "travail hybride"
+   ],
+   [
+    "anchor day",
+    "jour de présence commun"
+   ],
+   [
+    "reachable",
+    "joignable"
+   ]
+  ],
+  "passage": {
+   "kind": "Note de service",
+   "title": "To: All employees · From: Human Resources · Re: New remote work guidelines",
+   "body": "Following feedback from last year's staff survey, the company will introduce a hybrid work policy on May 1. Employees will be allowed to work from home up to two days per week, [1] their manager approves.\n\nTo ensure that teams continue to collaborate effectively, every department will designate one \"anchor day\" each week, on which all members are expected to be in the office. [2], employees must remain reachable by phone and chat during regular business hours, wherever they work.\n\nManagers [3] to submit their department's anchor day to HR by April 15."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "provided that",
+      "ok": true
+     },
+     {
+      "t": "in case",
+      "why": "In case = au cas où (précaution), pas une condition."
+     },
+     {
+      "t": "so that",
+      "why": "Exprime un but."
+     },
+     {
+      "t": "even though",
+      "why": "Concession illogique."
+     }
+    ],
+    "tag": "Conjonction",
+    "exp": "Provided that = à condition que."
+   },
+   {
+    "q": "Blank [2]",
+    "options": [
+     {
+      "t": "However",
+      "why": "Pas d'opposition avec la phrase précédente."
+     },
+     {
+      "t": "In addition",
+      "ok": true
+     },
+     {
+      "t": "Otherwise",
+      "why": "Sens de menace, illogique."
+     },
+     {
+      "t": "Instead",
+      "why": "Pas de remplacement."
+     }
+    ],
+    "tag": "Connecteur",
+    "exp": "On ajoute une nouvelle règle : In addition."
+   },
+   {
+    "q": "Blank [3]",
+    "options": [
+     {
+      "t": "ask",
+      "why": "Voix active : ce seraient les managers qui demandent."
+     },
+     {
+      "t": "asking",
+      "why": "Pas de verbe conjugué."
+     },
+     {
+      "t": "are asked",
+      "ok": true
+     },
+     {
+      "t": "have asked",
+      "why": "Voix active, sens faux."
+     }
+    ],
+    "tag": "Voix passive",
+    "exp": "Les managers reçoivent la consigne : passif."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p6-013",
+  "part": 6,
+  "tag": "Cohésion (article)",
+  "vocab": [
+   [
+    "brewery",
+    "brasserie"
+   ],
+   [
+    "facility",
+    "installation, site"
+   ],
+   [
+    "highway",
+    "autoroute"
+   ]
+  ],
+  "passage": {
+   "kind": "Article",
+   "title": "Local brewery expands after record year",
+   "body": "Harlow Brewing Company announced on Monday that it will open a second production facility in the town of Easton. The decision follows a record year in which sales [1] by almost forty percent.\n\nThe new site, a former textile factory, will be renovated over the next eighteen months. [2] Once complete, it is expected to create around sixty jobs.\n\nFounder Maya Ortiz said the company chose Easton because of its location near major highways. \"It will allow us to deliver to our customers more [3],\" she explained."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "grew",
+      "ok": true
+     },
+     {
+      "t": "grow",
+      "why": "Présent : incohérent avec « a record year » passé."
+     },
+     {
+      "t": "have grown",
+      "why": "Present perfect : incompatible avec une période passée et terminée."
+     },
+     {
+      "t": "will grow",
+      "why": "Futur incohérent."
+     }
+    ],
+    "tag": "Temps",
+    "exp": "Récit d'une année passée : prétérit."
+   },
+   {
+    "q": "Blank [2] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "Work will include replacing the roof and installing new brewing equipment.",
+      "ok": true
+     },
+     {
+      "t": "The brewery was founded in a garage in 2011.",
+      "why": "Rupture : le paragraphe parle de rénovation."
+     },
+     {
+      "t": "Easton has a population of about 20,000.",
+      "why": "Ne s'enchaîne pas avec « once complete »."
+     },
+     {
+      "t": "Customers can visit the tasting room every weekend.",
+      "why": "Hors sujet."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "Détail sur la rénovation, puis « once complete » : cohérent."
+   },
+   {
+    "q": "Blank [3]",
+    "options": [
+     {
+      "t": "efficient",
+      "why": "Adjectif : après deliver… more, il faut un adverbe."
+     },
+     {
+      "t": "efficiently",
+      "ok": true
+     },
+     {
+      "t": "efficiency",
+      "why": "Nom : impossible."
+     },
+     {
+      "t": "efficiencies",
+      "why": "Nom pluriel : impossible."
+     }
+    ],
+    "tag": "Forme du mot",
+    "exp": "Deliver (verbe) + more efficiently (adverbe)."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p6-014",
+  "part": 6,
+  "tag": "Cohésion (annonce de poste)",
+  "vocab": [
+   [
+    "front desk",
+    "réception"
+   ],
+   [
+    "to oversee",
+    "superviser"
+   ],
+   [
+    "hospitality",
+    "hôtellerie"
+   ]
+  ],
+  "passage": {
+   "kind": "Offre d'emploi",
+   "title": "Bellwood Hotels — Front Desk Supervisor",
+   "body": "Bellwood Hotels is seeking an experienced front desk supervisor for its downtown property. The successful candidate will oversee a team of eight receptionists and [1] that every guest receives prompt and courteous service.\n\nCandidates should have at least three years of experience in hospitality, including one year in a supervisory role. Fluency in a second language is [2] but not required.\n\n[3] Interviews will take place during the first two weeks of July."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "ensuring",
+      "why": "Rompt le parallélisme avec « will oversee »."
+     },
+     {
+      "t": "ensure",
+      "ok": true
+     },
+     {
+      "t": "ensured",
+      "why": "Prétérit incohérent."
+     },
+     {
+      "t": "to ensure",
+      "why": "Rompt le parallélisme."
+     }
+    ],
+    "tag": "Parallélisme",
+    "exp": "Will oversee… and (will) ensure : deux bases verbales coordonnées."
+   },
+   {
+    "q": "Blank [2]",
+    "options": [
+     {
+      "t": "requested",
+      "why": "Contradiction avec « but not required » : sens trop proche de « exigé »."
+     },
+     {
+      "t": "preferred",
+      "ok": true
+     },
+     {
+      "t": "prevented",
+      "why": "Sens absurde."
+     },
+     {
+      "t": "predicted",
+      "why": "Sens absurde."
+     }
+    ],
+    "tag": "Lexique",
+    "exp": "« Preferred but not required » : souhaité mais non obligatoire."
+   },
+   {
+    "q": "Blank [3] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "The hotel has 120 rooms and a rooftop pool.",
+      "why": "Ne s'enchaîne pas avec les entretiens."
+     },
+     {
+      "t": "To apply, please send a cover letter and résumé by June 20.",
+      "ok": true
+     },
+     {
+      "t": "Our receptionists work in three shifts.",
+      "why": "Hors sujet."
+     },
+     {
+      "t": "Guests have rated the hotel highly online.",
+      "why": "Hors sujet."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "Les modalités de candidature précèdent logiquement les dates d'entretien."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p6-015",
+  "part": 6,
+  "tag": "Cohésion (lettre fournisseur)",
+  "vocab": [
+   [
+    "effective",
+    "à compter du"
+   ],
+   [
+    "to absorb (costs)",
+    "absorber (des coûts)"
+   ],
+   [
+    "unwelcome",
+    "malvenu"
+   ]
+  ],
+  "passage": {
+   "kind": "Lettre",
+   "title": "Dear valued customer,",
+   "body": "We are writing to let you know that, effective August 1, our standard delivery charge will increase from $12 to $15. This change reflects rising fuel costs, which we have absorbed [1] the past two years.\n\nWe understand that any price increase is unwelcome. [2], orders over $300 will continue to ship free of charge.\n\nWe sincerely appreciate your business and look forward to [3] you for many years to come.\n\nKind regards,\nDelmar Office Supply"
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "over",
+      "ok": true
+     },
+     {
+      "t": "since",
+      "why": "Since + point de départ, pas une durée (the past two years)."
+     },
+     {
+      "t": "during of",
+      "why": "Structure incorrecte."
+     },
+     {
+      "t": "until",
+      "why": "Sens incohérent."
+     }
+    ],
+    "tag": "Préposition",
+    "exp": "Over / for the past two years : durée jusqu'à maintenant."
+   },
+   {
+    "q": "Blank [2]",
+    "options": [
+     {
+      "t": "As a result",
+      "why": "Ce n'est pas une conséquence de l'augmentation."
+     },
+     {
+      "t": "For this reason",
+      "ok": true
+     },
+     {
+      "t": "Similarly",
+      "why": "Pas de comparaison."
+     },
+     {
+      "t": "In contrast to",
+      "why": "Exige un complément nominal."
+     }
+    ],
+    "tag": "Connecteur",
+    "exp": "Comme toute hausse déplaît, l'entreprise maintient une compensation : For this reason."
+   },
+   {
+    "q": "Blank [3]",
+    "options": [
+     {
+      "t": "serve",
+      "why": "Look forward to + -ing."
+     },
+     {
+      "t": "be served",
+      "why": "Incorrect et passif."
+     },
+     {
+      "t": "serving",
+      "ok": true
+     },
+     {
+      "t": "served",
+      "why": "Forme incorrecte."
+     }
+    ],
+    "tag": "Gérondif",
+    "exp": "Look forward to + -ing."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p6-016",
+  "part": 6,
+  "tag": "Cohésion (communiqué)",
+  "vocab": [
+   [
+    "internship",
+    "stage"
+   ],
+   [
+    "to close the gap",
+    "combler l'écart"
+   ],
+   [
+    "career center",
+    "service d'orientation"
+   ]
+  ],
+  "passage": {
+   "kind": "Communiqué",
+   "title": "Garnet Software partners with Lindqvist University",
+   "body": "Garnet Software has signed a three-year agreement with Lindqvist University to develop training programs in data security. [1] the agreement, Garnet engineers will co-teach two courses each semester, and students will have access to paid internships at the company.\n\n\"Demand for security specialists is growing faster than universities can train them,\" said Garnet CEO Daniel Ruiz. \"Partnerships like this one help close that gap.\" [2]\n\nThe first courses will be offered in the fall semester. Students interested in the internships should contact the university's career center, which [3] applications until June 30."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "Under",
+      "ok": true
+     },
+     {
+      "t": "Over",
+      "why": "Sens incorrect."
+     },
+     {
+      "t": "Within of",
+      "why": "Incorrect."
+     },
+     {
+      "t": "Toward",
+      "why": "Sens incorrect."
+     }
+    ],
+    "tag": "Préposition",
+    "exp": "Under the agreement = aux termes de l'accord."
+   },
+   {
+    "q": "Blank [2] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "The university was founded in 1902.",
+      "why": "Hors sujet."
+     },
+     {
+      "t": "Garnet's headquarters are located in Oslo.",
+      "why": "Hors sujet."
+     },
+     {
+      "t": "The university expects to expand the program to other fields if it succeeds.",
+      "ok": true
+     },
+     {
+      "t": "Students must pay a fee to attend the courses.",
+      "why": "Rien n'indique de frais."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "Suite logique : les perspectives du partenariat."
+   },
+   {
+    "q": "Blank [3]",
+    "options": [
+     {
+      "t": "accepted",
+      "why": "Prétérit : incohérent avec « until June 30 » à venir."
+     },
+     {
+      "t": "will accept",
+      "ok": true
+     },
+     {
+      "t": "has accepted",
+      "why": "Present perfect incohérent avec une échéance future."
+     },
+     {
+      "t": "had accepted",
+      "why": "Plus-que-parfait incohérent."
+     }
+    ],
+    "tag": "Temps",
+    "exp": "Échéance future : futur."
+   }
+  ],
+  "from": "2026-12-11"
  }
 ]

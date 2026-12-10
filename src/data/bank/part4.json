@@ -969,5 +969,815 @@
     "exp": "Sort it out with him (Kenji) by Friday."
    }
   ]
+ },
+ {
+  "id": "p4-011",
+  "part": 4,
+  "tag": "Annonce interne",
+  "vocab": [
+   [
+    "staggered",
+    "échelonné"
+   ],
+   [
+    "courtyard",
+    "cour"
+   ],
+   [
+    "to go without",
+    "se passer de"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Good morning, everyone. Before we start, a quick update on the cafeteria. Starting next Monday, it will close for three weeks while new kitchen equipment is installed. During that time, a food truck will be parked in the east courtyard from eleven-thirty to two. Because space there is limited, we're asking departments to take staggered lunch breaks. Your managers will receive a suggested schedule by Thursday. And one more thing: the coffee machines on each floor will still be available, so you won't have to go without your morning coffee."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why will the cafeteria close?",
+    "options": [
+     {
+      "t": "To be expanded",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To have equipment installed",
+      "ok": true
+     },
+     {
+      "t": "Because of staff shortages",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "For a health inspection",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« While new kitchen equipment is installed. »"
+   },
+   {
+    "q": "Why are departments asked to take lunch at different times?",
+    "options": [
+     {
+      "t": "The food truck has a small menu.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "There is not much room in the courtyard.",
+      "ok": true
+     },
+     {
+      "t": "Some managers will be traveling.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The building will have fewer staff.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Because space there is limited, we're asking departments to take staggered lunch breaks. »"
+   },
+   {
+    "q": "What will managers receive by Thursday?",
+    "options": [
+     {
+      "t": "A new menu",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A budget",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A proposed timetable",
+      "ok": true
+     },
+     {
+      "t": "Food vouchers",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Your managers will receive a suggested schedule by Thursday. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p4-012",
+  "part": 4,
+  "tag": "Message téléphonique",
+  "vocab": [
+   [
+    "lease",
+    "bail"
+   ],
+   [
+    "offer",
+    "offre"
+   ],
+   [
+    "downtown",
+    "centre-ville"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Hi, Mr. Okafor, this is Lena from Westgate Realty. I'm calling about the office space on Harmon Street you visited on Tuesday. The owner has accepted your offer on the rent, but he's asking for a three-year lease instead of the two years you proposed. In exchange, he's willing to repaint the interior and replace the carpet before you move in. I think that's a fair deal, honestly, given how few spaces of that size are available downtown right now. Could you call me back by Friday? Another company has asked to see the space next week."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the message?",
+    "options": [
+     {
+      "t": "To schedule a first visit",
+      "why": "Il a déjà visité les lieux mardi."
+     },
+     {
+      "t": "To report the owner's response to an offer",
+      "ok": true
+     },
+     {
+      "t": "To request a payment",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To cancel a contract",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Le propriétaire accepte le loyer mais demande un bail plus long."
+   },
+   {
+    "q": "What does the owner offer to do?",
+    "options": [
+     {
+      "t": "Lower the rent further",
+      "why": "Le loyer est déjà accepté tel quel."
+     },
+     {
+      "t": "Make improvements to the space",
+      "ok": true
+     },
+     {
+      "t": "Pay for moving costs",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Provide parking spaces",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Repaint the interior and replace the carpet. »"
+   },
+   {
+    "q": "Why does the speaker say, \"Another company has asked to see the space next week\"?",
+    "options": [
+     {
+      "t": "To apologize for a delay",
+      "why": "Non."
+     },
+     {
+      "t": "To encourage a quick decision",
+      "ok": true
+     },
+     {
+      "t": "To suggest a different property",
+      "why": "Non."
+     },
+     {
+      "t": "To explain why the price increased",
+      "why": "Le prix n'a pas augmenté."
+     }
+    ],
+    "tag": "Intention",
+    "exp": "Elle crée une urgence pour qu'il réponde avant vendredi."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p4-013",
+  "part": 4,
+  "tag": "Question graphique (itinéraire)",
+  "vocab": [
+   [
+    "shuttle",
+    "navette"
+   ],
+   [
+    "keynote",
+    "discours principal"
+   ],
+   [
+    "to get off",
+    "descendre"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Welcome to the annual partners' summit. A quick note on getting around: shuttle buses leave from the main gate every fifteen minutes. The keynote this morning is in the conference center, so stay on the bus for two stops. Please note that the stop at the warehouse is closed today for construction, so if you're joining the afternoon warehouse tour, you'll walk over together from the conference center at two o'clock. Lunch will be served in the conference center lobby."
+   }
+  ],
+  "graphic": {
+   "title": "Shuttle stops, Riverside Business Park",
+   "head": [
+    "Stop",
+    "Building"
+   ],
+   "rows": [
+    [
+     "1",
+     "Main gate"
+    ],
+    [
+     "2",
+     "Building C (Research)"
+    ],
+    [
+     "3",
+     "Building F (Conference center)"
+    ],
+    [
+     "4",
+     "Building K (Warehouse)"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "q": "Who most likely is the speaker addressing?",
+    "options": [
+     {
+      "t": "New employees",
+      "why": "Il s'agit d'un sommet de partenaires."
+     },
+     {
+      "t": "Event attendees",
+      "ok": true
+     },
+     {
+      "t": "Construction workers",
+      "why": "Non."
+     },
+     {
+      "t": "Bus drivers",
+      "why": "Non."
+     }
+    ],
+    "exp": "« Welcome to the annual partners' summit. »"
+   },
+   {
+    "q": "Look at the graphic. Where should listeners get off for the keynote?",
+    "options": [
+     {
+      "t": "Stop 1",
+      "why": "C'est le point de départ."
+     },
+     {
+      "t": "Stop 2",
+      "why": "Le bâtiment de recherche n'accueille pas la conférence."
+     },
+     {
+      "t": "Stop 3",
+      "ok": true
+     },
+     {
+      "t": "Stop 4",
+      "why": "L'entrepôt est fermé aujourd'hui."
+     }
+    ],
+    "tag": "Question graphique",
+    "exp": "Le discours a lieu au centre de conférences, deux arrêts après la porte principale : arrêt 3."
+   },
+   {
+    "q": "What will happen at two o'clock?",
+    "options": [
+     {
+      "t": "Lunch will be served.",
+      "why": "Le déjeuner n'est pas associé à 14 h."
+     },
+     {
+      "t": "A group will walk to a building.",
+      "ok": true
+     },
+     {
+      "t": "The shuttle service will end.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The construction will be finished.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« You'll walk over together from the conference center at two o'clock. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p4-014",
+  "part": 4,
+  "tag": "Publicité",
+  "vocab": [
+   [
+    "to juggle",
+    "jongler avec"
+   ],
+   [
+    "dashboard",
+    "tableau de bord"
+   ],
+   [
+    "nonprofit",
+    "association à but non lucratif"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Tired of juggling spreadsheets to track your team's projects? TaskBridge brings your deadlines, files, and conversations into one simple dashboard. Unlike other tools, TaskBridge connects directly to the e-mail and calendar apps you already use, so there's nothing new to learn. Companies using TaskBridge report saving an average of five hours per employee each month. Sign up on our website before the end of the month and get your first three months at half price. And if you're a nonprofit organization, ask about our special annual rate."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is being advertised?",
+    "options": [
+     {
+      "t": "An e-mail service",
+      "why": "TaskBridge se connecte aux messageries, il n'en est pas une."
+     },
+     {
+      "t": "Project management software",
+      "ok": true
+     },
+     {
+      "t": "A calendar app",
+      "why": "Même remarque : il s'y connecte."
+     },
+     {
+      "t": "An accounting firm",
+      "why": "Non."
+     }
+    ],
+    "exp": "Outil qui regroupe délais, fichiers et échanges : gestion de projet."
+   },
+   {
+    "q": "According to the speaker, what makes the product different?",
+    "options": [
+     {
+      "t": "It is free.",
+      "why": "Il est payant (réduction de moitié)."
+     },
+     {
+      "t": "It works with existing applications.",
+      "ok": true
+     },
+     {
+      "t": "It includes training sessions.",
+      "why": "« Nothing new to learn » : pas de formation."
+     },
+     {
+      "t": "It is only for large companies.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Connects directly to the e-mail and calendar apps you already use. »"
+   },
+   {
+    "q": "What is offered to customers who sign up this month?",
+    "options": [
+     {
+      "t": "A free device",
+      "why": "Non."
+     },
+     {
+      "t": "A personal consultant",
+      "why": "Non."
+     },
+     {
+      "t": "A reduced price",
+      "ok": true
+     },
+     {
+      "t": "An extended trial",
+      "why": "Non."
+     }
+    ],
+    "exp": "« First three months at half price. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p4-015",
+  "part": 4,
+  "tag": "Visite guidée",
+  "vocab": [
+   [
+    "mill",
+    "moulin, usine"
+   ],
+   [
+    "newsprint",
+    "papier journal"
+   ],
+   [
+    "ear protection",
+    "protection auditive"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Thank you for joining today's tour of the Calloway Paper Mill. The mill opened in 1887 and, for nearly a century, produced most of the newsprint used in the region. Today, it's a museum, but the main machine you'll see in a moment still runs twice a day for demonstrations. Please stay behind the yellow line while it's operating; it gets quite loud, so we'll hand out ear protection at the door. At the end of the tour, you'll have a chance to make your own sheet of paper to take home."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where does the talk take place?",
+    "options": [
+     {
+      "t": "At a former factory",
+      "ok": true
+     },
+     {
+      "t": "At a newspaper office",
+      "why": "Le moulin produisait du papier journal, mais ce n'est pas un journal."
+     },
+     {
+      "t": "At a print shop",
+      "why": "Non."
+     },
+     {
+      "t": "At a library",
+      "why": "Non."
+     }
+    ],
+    "exp": "Une ancienne papeterie devenue musée."
+   },
+   {
+    "q": "What are listeners asked to do?",
+    "options": [
+     {
+      "t": "Turn off their phones",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Stay behind a line",
+      "ok": true
+     },
+     {
+      "t": "Avoid taking photographs",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Wait at the entrance",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Please stay behind the yellow line while it's operating. »"
+   },
+   {
+    "q": "What will listeners be able to do at the end of the tour?",
+    "options": [
+     {
+      "t": "Buy a book",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Operate the main machine",
+      "why": "Il est seulement montré en démonstration."
+     },
+     {
+      "t": "Create a souvenir",
+      "ok": true
+     },
+     {
+      "t": "Meet a historian",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Make your own sheet of paper to take home. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p4-016",
+  "part": 4,
+  "tag": "Réunion d'équipe (résultats)",
+  "vocab": [
+   [
+    "return",
+    "retour (produit)"
+   ],
+   [
+    "size chart",
+    "guide des tailles"
+   ],
+   [
+    "fit",
+    "coupe, ajustement"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Let's look at last quarter's numbers. Online orders were up twelve percent, which is excellent, but returns also went up, mostly for clothing ordered in the wrong size. Our customer survey suggests that people find our size chart confusing. So, here's what we'll do: the web team will add a fit guide with photos to every product page, and customer service will start a live chat for sizing questions. We'll compare return rates in three months. If they haven't dropped, we'll look at offering free exchanges."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What problem does the speaker mention?",
+    "options": [
+     {
+      "t": "Online orders decreased.",
+      "why": "Elles ont augmenté de 12 %."
+     },
+     {
+      "t": "Many products were sent back.",
+      "ok": true
+     },
+     {
+      "t": "Deliveries were delayed.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A website was unavailable.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Returns also went up, mostly for clothing ordered in the wrong size. »"
+   },
+   {
+    "q": "What does the speaker say caused the problem?",
+    "options": [
+     {
+      "t": "Poor product quality",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "High prices",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Unclear sizing information",
+      "ok": true
+     },
+     {
+      "t": "Slow customer service",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« People find our size chart confusing. »"
+   },
+   {
+    "q": "What will the company consider if the situation does not improve?",
+    "options": [
+     {
+      "t": "Hiring more staff",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Allowing free exchanges",
+      "ok": true
+     },
+     {
+      "t": "Closing the online store",
+      "why": "Non."
+     },
+     {
+      "t": "Lowering prices",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« If they haven't dropped, we'll look at offering free exchanges. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p4-017",
+  "part": 4,
+  "tag": "Question graphique (bulletin)",
+  "vocab": [
+   [
+    "forecast",
+    "prévisions"
+   ],
+   [
+    "pavilion",
+    "pavillon, abri"
+   ],
+   [
+    "conflict",
+    "empêchement"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Hi, team, it's Dana. Just a reminder that the outdoor team-building event is set for Tuesday. However, I've seen the forecast, and I don't think we should risk it. Since the park office told me the pavilion can't be booked on Wednesday, I've moved everything to the next sunny day this week. The bus will still leave from the office at nine. Please let me know by tomorrow if you have a conflict with the new date."
+   }
+  ],
+  "graphic": {
+   "title": "Regional weather forecast",
+   "head": [
+    "Day",
+    "Forecast",
+    "High"
+   ],
+   "rows": [
+    [
+     "Monday",
+     "Sunny",
+     "24°C"
+    ],
+    [
+     "Tuesday",
+     "Heavy rain",
+     "17°C"
+    ],
+    [
+     "Wednesday",
+     "Cloudy",
+     "19°C"
+    ],
+    [
+     "Thursday",
+     "Sunny",
+     "23°C"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "q": "What event is the speaker discussing?",
+    "options": [
+     {
+      "t": "A team-building activity",
+      "ok": true
+     },
+     {
+      "t": "A company picnic for families",
+      "why": "Les familles ne sont pas mentionnées."
+     },
+     {
+      "t": "A product launch",
+      "why": "Non."
+     },
+     {
+      "t": "A park cleanup",
+      "why": "Non."
+     }
+    ],
+    "exp": "« The outdoor team-building event. »"
+   },
+   {
+    "q": "Look at the graphic. On which day will the event most likely take place?",
+    "options": [
+     {
+      "t": "Monday",
+      "why": "Lundi précède mardi ; elle reporte l'événement plus tard dans la semaine."
+     },
+     {
+      "t": "Tuesday",
+      "why": "Forte pluie annoncée."
+     },
+     {
+      "t": "Wednesday",
+      "why": "Le pavillon n'est pas disponible et il fera nuageux."
+     },
+     {
+      "t": "Thursday",
+      "ok": true
+     }
+    ],
+    "tag": "Question graphique",
+    "exp": "Prochain jour ensoleillé après mardi : jeudi."
+   },
+   {
+    "q": "What does the speaker ask listeners to do?",
+    "options": [
+     {
+      "t": "Bring rain gear",
+      "why": "Non."
+     },
+     {
+      "t": "Book a bus seat",
+      "why": "Non."
+     },
+     {
+      "t": "Report any scheduling conflicts",
+      "ok": true
+     },
+     {
+      "t": "Arrive before nine",
+      "why": "Le bus part toujours à 9 h, sans consigne d'arriver plus tôt."
+     }
+    ],
+    "exp": "« Let me know by tomorrow if you have a conflict with the new date. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p4-018",
+  "part": 4,
+  "tag": "Discours de bienvenue",
+  "vocab": [
+   [
+    "sponsor",
+    "parrain, sponsor"
+   ],
+   [
+    "prize money",
+    "dotation"
+   ],
+   [
+    "nomination",
+    "candidature, nomination"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Good evening, and welcome to the Northfield Business Awards. Before we present tonight's awards, I'd like to thank our sponsor, Arden Bank, whose support has allowed us to double the prize money this year. This is also the first year we've included a category for social enterprises, and we received more than sixty nominations, which shows how much interest there is. A quick note: due to a scheduling conflict, our guest speaker, Dr. Ruth Simmons, will now speak after dinner rather than before. Now, let's begin with the award for Best New Business."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the event?",
+    "options": [
+     {
+      "t": "To raise money for a charity",
+      "why": "Non."
+     },
+     {
+      "t": "To recognize local businesses",
+      "ok": true
+     },
+     {
+      "t": "To introduce a new bank",
+      "why": "La banque est sponsor."
+     },
+     {
+      "t": "To launch a product",
+      "why": "Non."
+     }
+    ],
+    "exp": "Une cérémonie de remise de prix aux entreprises."
+   },
+   {
+    "q": "What is new this year?",
+    "options": [
+     {
+      "t": "The location of the event",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "An additional award category",
+      "ok": true
+     },
+     {
+      "t": "A different sponsor",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "An online voting system",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« The first year we've included a category for social enterprises. »"
+   },
+   {
+    "q": "What change does the speaker announce?",
+    "options": [
+     {
+      "t": "An award has been canceled.",
+      "why": "Non."
+     },
+     {
+      "t": "A speech has been moved.",
+      "ok": true
+     },
+     {
+      "t": "Dinner will be served later.",
+      "why": "C'est le discours qui change d'horaire."
+     },
+     {
+      "t": "The sponsor will present an award.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Dr. Simmons parlera après le dîner et non avant."
+   }
+  ],
+  "from": "2026-12-11"
  }
 ]

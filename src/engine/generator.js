@@ -124,27 +124,33 @@ function rotationPick(list, part, day, perDay, salt) {
   return out;
 }
 
+// Une unité ajoutée avec `from: 'AAAA-MM-JJ'` n'entre dans le défi qu'à partir de cette date :
+// enrichir la banque ne modifie jamais le défi du jour en cours (ni ceux des jours passés).
+const availableOn = (list, dateKey) => list.filter((u) => !u.from || u.from <= dateKey);
+
 export function buildDaily(dateKey) {
   const rand = makeRng(`daily:${dateKey}`);
   const day = dailyNumber(dateKey);
+  const BANK_D = Object.fromEntries(Object.entries(BANK).map(([p, l]) => [p, availableOn(l, dateKey)]));
+  const TEMPLATES_D = availableOn(TEMPLATES, dateKey);
   const units = [];
   for (const { part, units: k } of DAILY_PLAN) {
     if (part === 2) {
-      const fixed = rotationPick(BANK[2], 2, day, 2, 'bank');
-      const tpl = rotationPick(TEMPLATES.filter((t) => t.part === 2), 't2', day, 1, 'p2tpl').map((t) => fillTemplate(t, rand));
+      const fixed = rotationPick(BANK_D[2], 2, day, 2, 'bank');
+      const tpl = rotationPick(TEMPLATES_D.filter((t) => t.part === 2), 't2', day, 1, 'p2tpl').map((t) => fillTemplate(t, rand));
       shuffle(rand, [...fixed, ...tpl]).forEach((u) => units.push(materialize(u, rand, `d${day}:`)));
     } else if (part === 5) {
-      const fixed = rotationPick(BANK[5], 5, day, 2, 'p5bank');
-      const tpls = rotationPick(TEMPLATES.filter((t) => t.part === 5), 't', day, 2, 'p5tpl');
+      const fixed = rotationPick(BANK_D[5], 5, day, 2, 'p5bank');
+      const tpls = rotationPick(TEMPLATES_D.filter((t) => t.part === 5), 't', day, 2, 'p5tpl');
       const generated = tpls.map((t) => fillTemplate(t, rand));
       shuffle(rand, [...fixed, ...generated]).forEach((u) => units.push(materialize(u, rand, `d${day}:`)));
     } else if (part === 7) {
       const formats = ['single', 'double', 'triple'];
       const fmt = formats[day % 3];
-      const pool = BANK[7].filter((u) => u.format === fmt);
-      rotationPick(pool.length ? pool : BANK[7], `7${fmt}`, day, 1, 'p7').forEach((u) => units.push(materialize(u, rand, `d${day}:`)));
+      const pool = BANK_D[7].filter((u) => u.format === fmt);
+      rotationPick(pool.length ? pool : BANK_D[7], `7${fmt}`, day, 1, 'p7').forEach((u) => units.push(materialize(u, rand, `d${day}:`)));
     } else {
-      rotationPick(BANK[part], part, day, k, 'bank').forEach((u) => units.push(materialize(u, rand, `d${day}:`)));
+      rotationPick(BANK_D[part], part, day, k, 'bank').forEach((u) => units.push(materialize(u, rand, `d${day}:`)));
     }
   }
   return units;

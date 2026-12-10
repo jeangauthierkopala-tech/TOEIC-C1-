@@ -2178,5 +2178,1101 @@
     "coentreprise"
    ]
   ]
+ },
+ {
+  "id": "p5-061",
+  "part": 5,
+  "tag": "Forme du mot (adverbe)",
+  "questions": [
+   {
+    "q": "The new filing system has made it ____ easier to locate past invoices.",
+    "options": [
+     {
+      "t": "considerably",
+      "ok": true
+     },
+     {
+      "t": "considerable",
+      "why": "Adjectif : il faut un adverbe pour modifier le comparatif easier."
+     },
+     {
+      "t": "consideration",
+      "why": "Nom : impossible devant un adjectif."
+     },
+     {
+      "t": "considerate",
+      "why": "Adjectif signifiant « attentionné » : faux sens et mauvaise nature."
+     }
+    ],
+    "exp": "Devant un comparatif (easier), on emploie un adverbe d'intensité : considerably, significantly, much."
+   }
+  ],
+  "vocab": [
+   [
+    "considerably",
+    "considérablement"
+   ],
+   [
+    "to locate",
+    "retrouver"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-062",
+  "part": 5,
+  "tag": "Forme du mot (nom)",
+  "questions": [
+   {
+    "q": "Applicants must demonstrate a high level of ____ in at least two European languages.",
+    "options": [
+     {
+      "t": "proficiency",
+      "ok": true
+     },
+     {
+      "t": "proficient",
+      "why": "Adjectif : après « level of » il faut un nom."
+     },
+     {
+      "t": "proficiently",
+      "why": "Adverbe : impossible après une préposition."
+     },
+     {
+      "t": "proficiencies",
+      "why": "Pluriel inhabituel ici : le niveau porte sur une compétence globale."
+     }
+    ],
+    "exp": "« A level of + nom » : proficiency = maîtrise."
+   }
+  ],
+  "vocab": [
+   [
+    "proficiency",
+    "maîtrise"
+   ],
+   [
+    "applicant",
+    "candidat"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-063",
+  "part": 5,
+  "tag": "Forme du mot (adjectif)",
+  "questions": [
+   {
+    "q": "The board found the consultant's recommendations both practical and highly ____.",
+    "options": [
+     {
+      "t": "persuasive",
+      "ok": true
+     },
+     {
+      "t": "persuasion",
+      "why": "Nom : après highly et en parallèle avec practical, il faut un adjectif."
+     },
+     {
+      "t": "persuasively",
+      "why": "Adverbe : impossible après « both practical and highly »."
+     },
+     {
+      "t": "persuade",
+      "why": "Verbe : nature incorrecte."
+     }
+    ],
+    "exp": "Parallélisme : both practical (adjectif) and highly persuasive (adjectif)."
+   }
+  ],
+  "vocab": [
+   [
+    "persuasive",
+    "convaincant"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-064",
+  "part": 5,
+  "tag": "Préposition dépendante",
+  "questions": [
+   {
+    "q": "All visitors must comply ____ the safety regulations posted at the entrance.",
+    "options": [
+     {
+      "t": "with",
+      "ok": true
+     },
+     {
+      "t": "to",
+      "why": "On dit comply with, pas comply to."
+     },
+     {
+      "t": "for",
+      "why": "Préposition incorrecte après comply."
+     },
+     {
+      "t": "at",
+      "why": "Préposition incorrecte."
+     }
+    ],
+    "exp": "Comply with = se conformer à. Collocation fixe très fréquente."
+   }
+  ],
+  "vocab": [
+   [
+    "to comply with",
+    "se conformer à"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-065",
+  "part": 5,
+  "tag": "Préposition dépendante",
+  "questions": [
+   {
+    "q": "The marketing director is responsible ____ approving all external communications.",
+    "options": [
+     {
+      "t": "for",
+      "ok": true
+     },
+     {
+      "t": "of",
+      "why": "Responsible of est un calque du français."
+     },
+     {
+      "t": "to",
+      "why": "Responsible to + personne (rendre des comptes à)."
+     },
+     {
+      "t": "about",
+      "why": "Préposition incorrecte."
+     }
+    ],
+    "exp": "Responsible for + -ing. Le gérondif suit naturellement la préposition."
+   }
+  ],
+  "vocab": [
+   [
+    "to be responsible for",
+    "être chargé de"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-066",
+  "part": 5,
+  "tag": "Connecteur (concession)",
+  "questions": [
+   {
+    "q": "____ the merger was announced months ago, many employees are still unsure about their new reporting lines.",
+    "options": [
+     {
+      "t": "Although",
+      "ok": true
+     },
+     {
+      "t": "Despite",
+      "why": "Despite + nom ou -ing, pas une proposition complète."
+     },
+     {
+      "t": "Because",
+      "why": "Lien de cause illogique."
+     },
+     {
+      "t": "Unless",
+      "why": "Condition : sens incohérent."
+     }
+    ],
+    "exp": "Although + sujet + verbe introduit une concession."
+   }
+  ],
+  "vocab": [
+   [
+    "merger",
+    "fusion"
+   ],
+   [
+    "reporting line",
+    "lien hiérarchique"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-067",
+  "part": 5,
+  "tag": "Connecteur (cause)",
+  "questions": [
+   {
+    "q": "The outdoor concert was moved indoors ____ the forecast of heavy rain.",
+    "options": [
+     {
+      "t": "because of",
+      "ok": true
+     },
+     {
+      "t": "because",
+      "why": "Because + proposition ; ici, il y a un groupe nominal."
+     },
+     {
+      "t": "although",
+      "why": "Concession illogique et suivie d'un nom."
+     },
+     {
+      "t": "so that",
+      "why": "Introduit un but, avec une proposition."
+     }
+    ],
+    "exp": "Because of / due to / owing to + nom expriment la cause."
+   }
+  ],
+  "vocab": [
+   [
+    "forecast",
+    "prévision"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-068",
+  "part": 5,
+  "tag": "Inversion (Not until)",
+  "questions": [
+   {
+    "q": "Not until the audit was completed ____ the extent of the accounting errors.",
+    "options": [
+     {
+      "t": "did management realize",
+      "ok": true
+     },
+     {
+      "t": "management realized",
+      "why": "Not until en tête impose l'inversion."
+     },
+     {
+      "t": "management did realize",
+      "why": "Pas d'inversion : ordre sujet-auxiliaire."
+     },
+     {
+      "t": "had realized management",
+      "why": "Ordre incorrect."
+     }
+    ],
+    "exp": "Not until… + inversion auxiliaire-sujet dans la principale."
+   }
+  ],
+  "vocab": [
+   [
+    "extent",
+    "ampleur"
+   ],
+   [
+    "audit",
+    "audit"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-069",
+  "part": 5,
+  "tag": "Inversion (Under no circumstances)",
+  "questions": [
+   {
+    "q": "Under no circumstances ____ confidential client data be shared outside the company.",
+    "options": [
+     {
+      "t": "should",
+      "ok": true
+     },
+     {
+      "t": "it should",
+      "why": "Pronom en trop : le sujet est déjà « confidential client data »."
+     },
+     {
+      "t": "must not",
+      "why": "Double négation avec « no circumstances »."
+     },
+     {
+      "t": "can be",
+      "why": "Doublon avec « be » déjà présent."
+     }
+    ],
+    "exp": "Under no circumstances + inversion : should + sujet + base verbale."
+   }
+  ],
+  "vocab": [
+   [
+    "under no circumstances",
+    "en aucun cas"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-070",
+  "part": 5,
+  "tag": "Inversion (Rarely)",
+  "questions": [
+   {
+    "q": "Rarely ____ a start-up attracted so much investor interest in its first year.",
+    "options": [
+     {
+      "t": "has",
+      "ok": true
+     },
+     {
+      "t": "it has",
+      "why": "Pronom en trop."
+     },
+     {
+      "t": "have",
+      "why": "Accord : a start-up est singulier."
+     },
+     {
+      "t": "did",
+      "why": "Did exige une base verbale, or attracted est un participe passé."
+     }
+    ],
+    "exp": "Rarely + has + sujet + participe passé."
+   }
+  ],
+  "vocab": [
+   [
+    "start-up",
+    "jeune entreprise"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-071",
+  "part": 5,
+  "tag": "Conditionnel type 3",
+  "questions": [
+   {
+    "q": "If the shipment ____ on time, we would have met the client's deadline.",
+    "options": [
+     {
+      "t": "had arrived",
+      "ok": true
+     },
+     {
+      "t": "arrived",
+      "why": "Type 2 : ne correspond pas à « would have met »."
+     },
+     {
+      "t": "would arrive",
+      "why": "Would ne s'emploie pas dans la subordonnée en if."
+     },
+     {
+      "t": "has arrived",
+      "why": "Present perfect incompatible."
+     }
+    ],
+    "exp": "If + plus-que-parfait, would have + participe passé : irréel du passé."
+   }
+  ],
+  "vocab": [
+   [
+    "shipment",
+    "envoi, livraison"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-072",
+  "part": 5,
+  "tag": "Conditionnel (Unless)",
+  "questions": [
+   {
+    "q": "The offer will expire on Friday ____ the client confirms the order in writing.",
+    "options": [
+     {
+      "t": "unless",
+      "ok": true
+     },
+     {
+      "t": "if",
+      "why": "Sens inverse : l'offre expirerait justement s'il confirme."
+     },
+     {
+      "t": "provided",
+      "why": "Même problème de sens que if."
+     },
+     {
+      "t": "whereas",
+      "why": "Contraste, pas condition."
+     }
+    ],
+    "exp": "Unless = sauf si : l'offre expire si le client ne confirme pas."
+   }
+  ],
+  "vocab": [
+   [
+    "to expire",
+    "expirer"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-073",
+  "part": 5,
+  "tag": "Conditionnel (Should)",
+  "questions": [
+   {
+    "q": "____ you have any questions about your invoice, please contact our billing department.",
+    "options": [
+     {
+      "t": "Should",
+      "ok": true
+     },
+     {
+      "t": "Had",
+      "why": "Had + participe passé, pour le passé."
+     },
+     {
+      "t": "Were",
+      "why": "Were + to + verbe."
+     },
+     {
+      "t": "Would",
+      "why": "Would ne s'emploie pas en tête d'hypothèse."
+     }
+    ],
+    "exp": "Should + sujet + base verbale = If you have… (registre formel)."
+   }
+  ],
+  "vocab": [
+   [
+    "billing department",
+    "service facturation"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-074",
+  "part": 5,
+  "tag": "Subjonctif mandatif",
+  "questions": [
+   {
+    "q": "The auditor recommended that each department ____ its expenses on a monthly basis.",
+    "options": [
+     {
+      "t": "review",
+      "ok": true
+     },
+     {
+      "t": "reviews",
+      "why": "Indicatif : -s interdit après recommend that."
+     },
+     {
+      "t": "reviewed",
+      "why": "Prétérit : pas de concordance avec le subjonctif."
+     },
+     {
+      "t": "will review",
+      "why": "Futur interdit."
+     }
+    ],
+    "exp": "Recommend that + sujet + base verbale."
+   }
+  ],
+  "vocab": [
+   [
+    "on a monthly basis",
+    "chaque mois"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-075",
+  "part": 5,
+  "tag": "Subjonctif (It is essential)",
+  "questions": [
+   {
+    "q": "It is essential that the contract ____ by both parties before work begins.",
+    "options": [
+     {
+      "t": "be signed",
+      "ok": true
+     },
+     {
+      "t": "is signed",
+      "why": "Indicatif : après « it is essential that », la base verbale s'impose."
+     },
+     {
+      "t": "was signed",
+      "why": "Prétérit incorrect."
+     },
+     {
+      "t": "signs",
+      "why": "Voix active et -s : sens et forme faux."
+     }
+    ],
+    "exp": "Subjonctif passif : be + participe passé."
+   }
+  ],
+  "vocab": [
+   [
+    "party",
+    "partie (contrat)"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-076",
+  "part": 5,
+  "tag": "Futur antérieur",
+  "questions": [
+   {
+    "q": "By the end of next month, the company ____ its new headquarters in Lyon.",
+    "options": [
+     {
+      "t": "will have opened",
+      "ok": true
+     },
+     {
+      "t": "will open",
+      "why": "« By the end of » exige l'antériorité : futur antérieur."
+     },
+     {
+      "t": "has opened",
+      "why": "Present perfect incompatible avec un repère futur."
+     },
+     {
+      "t": "opened",
+      "why": "Prétérit incompatible."
+     }
+    ],
+    "exp": "By + date future → will have + participe passé."
+   }
+  ],
+  "vocab": [
+   [
+    "headquarters",
+    "siège"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-077",
+  "part": 5,
+  "tag": "Plus-que-parfait",
+  "questions": [
+   {
+    "q": "When the new manager arrived, the team ____ the quarterly report already.",
+    "options": [
+     {
+      "t": "had submitted",
+      "ok": true
+     },
+     {
+      "t": "has submitted",
+      "why": "Present perfect incompatible avec un récit au passé."
+     },
+     {
+      "t": "submits",
+      "why": "Présent incorrect."
+     },
+     {
+      "t": "was submitting",
+      "why": "Progressif incompatible avec already et une action achevée."
+     }
+    ],
+    "exp": "Action antérieure à une autre action passée : had + participe passé."
+   }
+  ],
+  "vocab": [
+   [
+    "to submit",
+    "soumettre, remettre"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-078",
+  "part": 5,
+  "tag": "Since / for",
+  "questions": [
+   {
+    "q": "Ms. Tanaka has led the research division ____ the company was founded in 2009.",
+    "options": [
+     {
+      "t": "since",
+      "ok": true
+     },
+     {
+      "t": "for",
+      "why": "For + durée, pas un point de départ."
+     },
+     {
+      "t": "during",
+      "why": "During + période, pas une proposition."
+     },
+     {
+      "t": "from",
+      "why": "From exige un « to/until », et pas une proposition."
+     }
+    ],
+    "exp": "Since + point de départ (date ou proposition) avec le present perfect."
+   }
+  ],
+  "vocab": [
+   [
+    "to found",
+    "fonder"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-079",
+  "part": 5,
+  "tag": "Causatif (have)",
+  "questions": [
+   {
+    "q": "We had the conference brochures ____ by a professional agency.",
+    "options": [
+     {
+      "t": "designed",
+      "ok": true
+     },
+     {
+      "t": "design",
+      "why": "Avec un objet chose, le causatif exige le participe passé."
+     },
+     {
+      "t": "to design",
+      "why": "Have + objet + to : structure incorrecte."
+     },
+     {
+      "t": "designing",
+      "why": "Forme en -ing incorrecte."
+     }
+    ],
+    "exp": "Have something done : faire faire quelque chose."
+   }
+  ],
+  "vocab": [
+   [
+    "brochure",
+    "brochure"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-080",
+  "part": 5,
+  "tag": "Causatif (make)",
+  "questions": [
+   {
+    "q": "The new policy makes employees ____ their travel expenses within five days.",
+    "options": [
+     {
+      "t": "submit",
+      "ok": true
+     },
+     {
+      "t": "to submit",
+      "why": "Make + personne + base verbale, sans to."
+     },
+     {
+      "t": "submitting",
+      "why": "-ing incorrect après make + objet."
+     },
+     {
+      "t": "submitted",
+      "why": "Participe passé incorrect ici (actif)."
+     }
+    ],
+    "exp": "Make someone do something : obliger quelqu'un à faire."
+   }
+  ],
+  "vocab": [
+   [
+    "travel expenses",
+    "frais de déplacement"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-081",
+  "part": 5,
+  "tag": "Gérondif après préposition",
+  "questions": [
+   {
+    "q": "The team is committed to ____ delivery times by twenty percent.",
+    "options": [
+     {
+      "t": "reducing",
+      "ok": true
+     },
+     {
+      "t": "reduce",
+      "why": "« To » est ici une préposition : committed to + -ing."
+     },
+     {
+      "t": "reduced",
+      "why": "Participe passé incorrect."
+     },
+     {
+      "t": "have reduced",
+      "why": "Infinitif passé incorrect."
+     }
+    ],
+    "exp": "Committed to, look forward to, be used to + -ing."
+   }
+  ],
+  "vocab": [
+   [
+    "committed to",
+    "déterminé à"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-082",
+  "part": 5,
+  "tag": "Verbe + gérondif",
+  "questions": [
+   {
+    "q": "The client suggested ____ the meeting to a later date.",
+    "options": [
+     {
+      "t": "postponing",
+      "ok": true
+     },
+     {
+      "t": "to postpone",
+      "why": "Suggest n'est jamais suivi de to + verbe."
+     },
+     {
+      "t": "postpone",
+      "why": "Base verbale seule impossible."
+     },
+     {
+      "t": "postponed",
+      "why": "Participe passé incorrect."
+     }
+    ],
+    "exp": "Suggest + -ing ou suggest that + sujet + base verbale."
+   }
+  ],
+  "vocab": [
+   [
+    "to postpone",
+    "reporter"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-083",
+  "part": 5,
+  "tag": "Stop + to / -ing",
+  "questions": [
+   {
+    "q": "On the way to the trade fair, the sales team stopped ____ lunch at a roadside restaurant.",
+    "options": [
+     {
+      "t": "to have",
+      "ok": true
+     },
+     {
+      "t": "having",
+      "why": "Stop + -ing = arrêter de faire : contresens."
+     },
+     {
+      "t": "have",
+      "why": "Base verbale impossible après stopped."
+     },
+     {
+      "t": "had",
+      "why": "Prétérit impossible."
+     }
+    ],
+    "exp": "Stop to do = s'arrêter pour faire ; stop doing = arrêter de faire."
+   }
+  ],
+  "vocab": [
+   [
+    "roadside",
+    "au bord de la route"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-084",
+  "part": 5,
+  "tag": "Pronom relatif",
+  "questions": [
+   {
+    "q": "The supplier, ____ products we have used for years, has announced a price increase.",
+    "options": [
+     {
+      "t": "whose",
+      "ok": true
+     },
+     {
+      "t": "which",
+      "why": "Which ne peut pas précéder un nom pour marquer la possession."
+     },
+     {
+      "t": "who",
+      "why": "Who ne marque pas la possession."
+     },
+     {
+      "t": "whom",
+      "why": "Whom est un complément, pas un possessif."
+     }
+    ],
+    "exp": "Whose + nom : relatif possessif."
+   }
+  ],
+  "vocab": [
+   [
+    "supplier",
+    "fournisseur"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-085",
+  "part": 5,
+  "tag": "Pronom relatif (préposition)",
+  "questions": [
+   {
+    "q": "The committee members, most of ____ have extensive industry experience, will review the proposals.",
+    "options": [
+     {
+      "t": "whom",
+      "ok": true
+     },
+     {
+      "t": "who",
+      "why": "Après une préposition (of), on emploie whom."
+     },
+     {
+      "t": "them",
+      "why": "Pronom personnel : crée deux propositions sans lien."
+     },
+     {
+      "t": "which",
+      "why": "Which ne renvoie pas à des personnes."
+     }
+    ],
+    "exp": "Most of whom / some of which : quantificateur + of + relatif."
+   }
+  ],
+  "vocab": [
+   [
+    "extensive",
+    "étendu, vaste"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-086",
+  "part": 5,
+  "tag": "Accord sujet-verbe",
+  "questions": [
+   {
+    "q": "Each of the regional offices ____ required to submit a sustainability report.",
+    "options": [
+     {
+      "t": "is",
+      "ok": true
+     },
+     {
+      "t": "are",
+      "why": "Each of + pluriel s'accorde au singulier."
+     },
+     {
+      "t": "were",
+      "why": "Pluriel et passé : doublement faux."
+     },
+     {
+      "t": "have",
+      "why": "Have required changerait le sens et l'accord."
+     }
+    ],
+    "exp": "« Each of the… » → verbe au singulier."
+   }
+  ],
+  "vocab": [
+   [
+    "sustainability",
+    "durabilité"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-087",
+  "part": 5,
+  "tag": "Accord (the number of)",
+  "questions": [
+   {
+    "q": "The number of applications for the internship program ____ risen sharply this year.",
+    "options": [
+     {
+      "t": "has",
+      "ok": true
+     },
+     {
+      "t": "have",
+      "why": "« The number of » est singulier."
+     },
+     {
+      "t": "are",
+      "why": "Are risen est incorrect."
+     },
+     {
+      "t": "is",
+      "why": "Is risen est incorrect : il faut un present perfect."
+     }
+    ],
+    "exp": "The number of + verbe singulier ; a number of + verbe pluriel."
+   }
+  ],
+  "vocab": [
+   [
+    "internship",
+    "stage"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-088",
+  "part": 5,
+  "tag": "Lexique (collocation)",
+  "questions": [
+   {
+    "q": "The company plans to ____ a survey to measure customer satisfaction.",
+    "options": [
+     {
+      "t": "conduct",
+      "ok": true
+     },
+     {
+      "t": "lead",
+      "why": "Lead a survey est rare et non idiomatique."
+     },
+     {
+      "t": "perform",
+      "why": "Perform s'emploie pour une tâche ou un spectacle, pas une enquête."
+     },
+     {
+      "t": "realize",
+      "why": "Faux ami : realize = se rendre compte."
+     }
+    ],
+    "exp": "Conduct a survey / an audit / an interview : collocations clés."
+   }
+  ],
+  "vocab": [
+   [
+    "to conduct",
+    "mener"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-089",
+  "part": 5,
+  "tag": "Lexique (faux ami)",
+  "questions": [
+   {
+    "q": "Please send us your ____ so that we can consider your application for the position.",
+    "options": [
+     {
+      "t": "résumé",
+      "ok": true
+     },
+     {
+      "t": "curriculum",
+      "why": "Curriculum = programme d'études."
+     },
+     {
+      "t": "biography",
+      "why": "Biographie, pas un CV."
+     },
+     {
+      "t": "memoir",
+      "why": "Mémoires (récit de vie), pas un CV."
+     }
+    ],
+    "exp": "En anglais américain, résumé (ou CV) désigne le curriculum vitae."
+   }
+  ],
+  "vocab": [
+   [
+    "position",
+    "poste"
+   ]
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p5-090",
+  "part": 5,
+  "tag": "Lexique (nuance)",
+  "questions": [
+   {
+    "q": "The hotel offers a ____ breakfast to all guests staying more than two nights.",
+    "options": [
+     {
+      "t": "complimentary",
+      "ok": true
+     },
+     {
+      "t": "complementary",
+      "why": "Paronyme : complementary = complémentaire."
+     },
+     {
+      "t": "compliment",
+      "why": "Nom : nature incorrecte."
+     },
+     {
+      "t": "completed",
+      "why": "Sens incohérent."
+     }
+    ],
+    "exp": "Complimentary = offert, gratuit. Paronyme classique avec complementary."
+   }
+  ],
+  "vocab": [
+   [
+    "complimentary",
+    "offert"
+   ]
+  ],
+  "from": "2026-12-11"
  }
 ]

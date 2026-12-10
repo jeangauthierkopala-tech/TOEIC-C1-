@@ -54,6 +54,9 @@ src/
 
 ### Ajouter du contenu
 
+> **Ne pas changer le défi en cours :** ajoutez `"from": "AAAA-MM-JJ"` (le lendemain) à chaque nouvelle unité.
+> Elle sera disponible tout de suite en entraînement et en test blanc, mais n'entrera dans le défi du jour qu'à partir de cette date.
+
 Une unité = un support (script audio, scène, texte(s)) + 1 à n questions :
 
 ```json

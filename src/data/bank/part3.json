@@ -1432,5 +1432,1189 @@
     "exp": "Is travel a problem for you?"
    }
   ]
+ },
+ {
+  "id": "p3-013",
+  "part": 3,
+  "tag": "Changement de planning",
+  "vocab": [
+   [
+    "caterer",
+    "traiteur"
+   ],
+   [
+    "to swap",
+    "échanger"
+   ],
+   [
+    "panelist",
+    "intervenant (table ronde)"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Marcus, the caterer just called. They can't deliver the lunch for Thursday's workshop until one o'clock."
+   },
+   {
+    "s": "M",
+    "t": "One o'clock? The session breaks at twelve. Forty people will be standing around for an hour."
+   },
+   {
+    "s": "W",
+    "t": "I know. I was thinking we could swap the afternoon panel with the morning Q&A, so the break moves to one."
+   },
+   {
+    "s": "M",
+    "t": "That could work, but the panelists were told to arrive at two. I'd have to check whether they can come earlier."
+   },
+   {
+    "s": "W",
+    "t": "Could you call them this afternoon? I'll update the printed agenda once we know."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What problem does the woman mention?",
+    "options": [
+     {
+      "t": "A delivery will be late.",
+      "ok": true
+     },
+     {
+      "t": "A venue is unavailable.",
+      "why": "Le lieu n'est jamais remis en cause."
+     },
+     {
+      "t": "A speaker has canceled.",
+      "why": "Les intervenants n'ont pas annulé."
+     },
+     {
+      "t": "The number of guests has changed.",
+      "why": "Quarante personnes sont prévues, sans changement."
+     }
+    ],
+    "exp": "« They can't deliver the lunch until one o'clock » : le traiteur livrera en retard."
+   },
+   {
+    "q": "What does the woman suggest?",
+    "options": [
+     {
+      "t": "Ordering from a different caterer",
+      "why": "Non proposé."
+     },
+     {
+      "t": "Rearranging the schedule",
+      "ok": true
+     },
+     {
+      "t": "Shortening the workshop",
+      "why": "Elle ne propose pas de raccourcir."
+     },
+     {
+      "t": "Moving the event to another day",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Swap the afternoon panel with the morning Q&A » : réorganiser le programme."
+   },
+   {
+    "q": "What will the man most likely do next?",
+    "options": [
+     {
+      "t": "Print a new agenda",
+      "why": "C'est la femme qui mettra à jour le programme."
+     },
+     {
+      "t": "Call the caterer",
+      "why": "Le traiteur a déjà appelé."
+     },
+     {
+      "t": "Contact some speakers",
+      "ok": true
+     },
+     {
+      "t": "Book a larger room",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Il doit vérifier si les panélistes peuvent venir plus tôt ; elle lui demande de les appeler."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-014",
+  "part": 3,
+  "tag": "Recrutement (3 voix)",
+  "vocab": [
+   [
+    "forecasting",
+    "prévision"
+   ],
+   [
+    "job posting",
+    "offre d'emploi"
+   ],
+   [
+    "tight deadline",
+    "délai serré"
+   ]
+  ],
+  "script": [
+   {
+    "s": "M",
+    "t": "Thanks for joining us, Priya. Helen and I wanted to talk about the analyst position before we post it."
+   },
+   {
+    "s": "W2",
+    "t": "Happy to help. I hear you're looking for someone with forecasting experience?"
+   },
+   {
+    "s": "W",
+    "t": "Exactly. But the last two candidates we interviewed were strong on forecasting and weak on presenting to clients."
+   },
+   {
+    "s": "W2",
+    "t": "Then I'd add a short presentation to the second-round interview. Give them a data set the day before and ask for a ten-minute summary."
+   },
+   {
+    "s": "M",
+    "t": "Good idea. It would also show us how they handle tight deadlines."
+   },
+   {
+    "s": "W",
+    "t": "I'll add that to the job posting so candidates know what to expect."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What are the speakers mainly discussing?",
+    "options": [
+     {
+      "t": "Training new analysts",
+      "why": "Ils parlent de recruter, pas de former."
+     },
+     {
+      "t": "Improving a hiring process",
+      "ok": true
+     },
+     {
+      "t": "Preparing a client presentation",
+      "why": "La présentation est un outil de sélection."
+     },
+     {
+      "t": "Reviewing a sales forecast",
+      "why": "Les prévisions sont une compétence recherchée."
+     }
+    ],
+    "exp": "Ils cherchent à mieux évaluer les candidats au poste d'analyste."
+   },
+   {
+    "q": "What does Priya recommend?",
+    "options": [
+     {
+      "t": "Hiring an outside recruiter",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Lowering the experience requirements",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Adding a task to an interview",
+      "ok": true
+     },
+     {
+      "t": "Interviewing the previous candidates again",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Elle propose une présentation de dix minutes au second entretien."
+   },
+   {
+    "q": "What will Helen do?",
+    "options": [
+     {
+      "t": "Revise a job advertisement",
+      "ok": true
+     },
+     {
+      "t": "Contact some candidates",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Prepare a data set",
+      "why": "Le jeu de données sera donné aux candidats, mais elle ne dit pas qu'elle le prépare."
+     },
+     {
+      "t": "Schedule a meeting",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« I'll add that to the job posting » : elle modifie l'offre d'emploi."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-015",
+  "part": 3,
+  "tag": "Question graphique (tarifs)",
+  "vocab": [
+   [
+    "coworking space",
+    "espace de travail partagé"
+   ],
+   [
+    "trial day",
+    "journée d'essai"
+   ],
+   [
+    "full-time",
+    "à temps plein"
+   ]
+  ],
+  "script": [
+   {
+    "s": "M",
+    "t": "Hi, I run a small design studio, and we're looking for a coworking space for three people."
+   },
+   {
+    "s": "W",
+    "t": "Great. Will you need desks every day?"
+   },
+   {
+    "s": "M",
+    "t": "Yes, we'd be there full-time. We also meet clients a lot, maybe eight or nine hours a month in a meeting room."
+   },
+   {
+    "s": "W",
+    "t": "Then the plan with unlimited desk access and enough meeting room hours would suit you. I can also offer you a free trial day this week."
+   },
+   {
+    "s": "M",
+    "t": "That would be great. Is Friday possible?"
+   }
+  ],
+  "graphic": {
+   "title": "Coworking membership plans",
+   "head": [
+    "Plan",
+    "Desk access",
+    "Meeting room hours",
+    "Monthly price"
+   ],
+   "rows": [
+    [
+     "Flex",
+     "10 days",
+     "2",
+     "$150"
+    ],
+    [
+     "Standard",
+     "Unlimited",
+     "4",
+     "$260"
+    ],
+    [
+     "Team",
+     "Unlimited",
+     "10",
+     "$480"
+    ],
+    [
+     "Private",
+     "Unlimited, private office",
+     "20",
+     "$900"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "q": "What kind of business does the man run?",
+    "options": [
+     {
+      "t": "A law firm",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A design studio",
+      "ok": true
+     },
+     {
+      "t": "A catering company",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A real estate agency",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« I run a small design studio. »"
+   },
+   {
+    "q": "Look at the graphic. Which plan will the man most likely choose?",
+    "options": [
+     {
+      "t": "Flex",
+      "why": "Seulement dix jours par mois et deux heures de salle."
+     },
+     {
+      "t": "Standard",
+      "why": "Quatre heures de salle de réunion ne suffisent pas pour huit ou neuf heures."
+     },
+     {
+      "t": "Team",
+      "ok": true
+     },
+     {
+      "t": "Private",
+      "why": "Il ne demande pas de bureau privé et ce forfait dépasse ses besoins."
+     }
+    ],
+    "tag": "Question graphique",
+    "exp": "Accès illimité et au moins huit à neuf heures de salle : seul le forfait Team (dix heures) convient sans excès."
+   },
+   {
+    "q": "What does the woman offer?",
+    "options": [
+     {
+      "t": "A discount on the first month",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A trial visit",
+      "ok": true
+     },
+     {
+      "t": "A private office",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Free parking",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« I can also offer you a free trial day this week. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-016",
+  "part": 3,
+  "tag": "Problème technique",
+  "vocab": [
+   [
+    "shared drive",
+    "lecteur partagé"
+   ],
+   [
+    "access permissions",
+    "droits d'accès"
+   ],
+   [
+    "attachment",
+    "pièce jointe"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Hi, this is Anna from accounting. Ever since the system update last night, I can't open any of the invoices saved on the shared drive."
+   },
+   {
+    "s": "M",
+    "t": "You're not the only one. It seems the update changed the access permissions for some folders."
+   },
+   {
+    "s": "W",
+    "t": "That's a problem. I need to send twenty invoices to clients before the end of the day."
+   },
+   {
+    "s": "M",
+    "t": "I can give you temporary access in about ten minutes. In the meantime, if any invoices are urgent, the original files are still in your e-mail attachments."
+   },
+   {
+    "s": "W",
+    "t": "Good point. I'll start with those, then."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the woman calling?",
+    "options": [
+     {
+      "t": "To request a new computer",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To report an access problem",
+      "ok": true
+     },
+     {
+      "t": "To ask about a client's payment",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To schedule a system update",
+      "why": "La mise à jour a déjà eu lieu."
+     }
+    ],
+    "exp": "Elle ne peut plus ouvrir les factures depuis la mise à jour."
+   },
+   {
+    "q": "What does the man say caused the problem?",
+    "options": [
+     {
+      "t": "A virus",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A deleted folder",
+      "why": "Les dossiers existent toujours."
+     },
+     {
+      "t": "Changed permissions",
+      "ok": true
+     },
+     {
+      "t": "A full hard drive",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« The update changed the access permissions for some folders. »"
+   },
+   {
+    "q": "What will the woman probably do next?",
+    "options": [
+     {
+      "t": "Work with files from her e-mail",
+      "ok": true
+     },
+     {
+      "t": "Wait for the next update",
+      "why": "Elle ne compte pas attendre."
+     },
+     {
+      "t": "Call her clients",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Restart her computer",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« The original files are still in your e-mail attachments. » « I'll start with those. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-017",
+  "part": 3,
+  "tag": "Sens implicite",
+  "vocab": [
+   [
+    "quote",
+    "devis"
+   ],
+   [
+    "to scale back",
+    "réduire"
+   ],
+   [
+    "to approve",
+    "approuver"
+   ]
+  ],
+  "script": [
+   {
+    "s": "M",
+    "t": "Jessica, did you get a chance to look at the proposal from Brightline Media?"
+   },
+   {
+    "s": "W",
+    "t": "I did. Their ideas are creative, but their quote is almost double what we spent on last year's campaign."
+   },
+   {
+    "s": "M",
+    "t": "Hmm. We did say we wanted to reach a younger audience this time."
+   },
+   {
+    "s": "W",
+    "t": "True, and none of the other agencies really understood that. Let me ask whether they could scale back the video part and keep the social media content."
+   },
+   {
+    "s": "M",
+    "t": "Good idea. If they can bring it under fifty thousand, I think the director would approve it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the woman's concern about the proposal?",
+    "options": [
+     {
+      "t": "It is not creative enough.",
+      "why": "Elle dit au contraire que les idées sont créatives."
+     },
+     {
+      "t": "It is too expensive.",
+      "ok": true
+     },
+     {
+      "t": "It was submitted late.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It targets the wrong audience.",
+      "why": "C'est la seule agence qui a compris la cible."
+     }
+    ],
+    "exp": "« Their quote is almost double what we spent last year. »"
+   },
+   {
+    "q": "Why does the man say, \"We did say we wanted to reach a younger audience this time\"?",
+    "options": [
+     {
+      "t": "To reject the proposal",
+      "why": "Il défend plutôt la proposition."
+     },
+     {
+      "t": "To suggest that the cost may be justified",
+      "ok": true
+     },
+     {
+      "t": "To correct a mistake in the proposal",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To introduce a new team member",
+      "why": "Non mentionné."
+     }
+    ],
+    "tag": "Intention",
+    "exp": "Il rappelle l'objectif pour justifier en partie le prix plus élevé."
+   },
+   {
+    "q": "What will the woman ask Brightline Media to do?",
+    "options": [
+     {
+      "t": "Hire more staff",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Present to the director",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Reduce part of the project",
+      "ok": true
+     },
+     {
+      "t": "Extend a deadline",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Scale back the video part » : réduire une partie du projet pour baisser le prix."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-018",
+  "part": 3,
+  "tag": "Service client (retour)",
+  "vocab": [
+   [
+    "to leak",
+    "fuir"
+   ],
+   [
+    "receipt",
+    "ticket de caisse"
+   ],
+   [
+    "to waive",
+    "renoncer à (un frais)"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Hello, I bought a coffee machine here two weeks ago, and it's already leaking."
+   },
+   {
+    "s": "M",
+    "t": "I'm sorry to hear that. Do you have your receipt?"
+   },
+   {
+    "s": "W",
+    "t": "Yes, here it is. I'd prefer a replacement rather than a refund. I really like this model."
+   },
+   {
+    "s": "M",
+    "t": "Unfortunately, we're out of that model at the moment. I could order one for you; it would arrive on Monday. Or you could take the newer version, which is twenty dollars more, and I'd waive the difference."
+   },
+   {
+    "s": "W",
+    "t": "Oh, that's generous. I'll take the newer one, then."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What problem does the woman have?",
+    "options": [
+     {
+      "t": "She lost her receipt.",
+      "why": "Elle a son ticket."
+     },
+     {
+      "t": "A product is not working properly.",
+      "ok": true
+     },
+     {
+      "t": "She was charged twice.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A delivery is late.",
+      "why": "Elle a acheté en magasin."
+     }
+    ],
+    "exp": "« It's already leaking » : la machine fuit."
+   },
+   {
+    "q": "What does the man say about the model the woman bought?",
+    "options": [
+     {
+      "t": "It has been discontinued.",
+      "why": "Il peut encore la commander."
+     },
+     {
+      "t": "It is currently out of stock.",
+      "ok": true
+     },
+     {
+      "t": "It is on sale.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It has a longer warranty.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« We're out of that model at the moment. »"
+   },
+   {
+    "q": "What does the man offer to do?",
+    "options": [
+     {
+      "t": "Give a full refund",
+      "why": "Elle préfère un échange."
+     },
+     {
+      "t": "Repair the machine",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Not charge for an upgrade",
+      "ok": true
+     },
+     {
+      "t": "Deliver a product to her home",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« I'd waive the difference » : il renonce à faire payer les vingt dollars d'écart."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-019",
+  "part": 3,
+  "tag": "Déménagement de bureau (3 voix)",
+  "vocab": [
+   [
+    "movers",
+    "déménageurs"
+   ],
+   [
+    "to label",
+    "étiqueter"
+   ],
+   [
+    "insured",
+    "assuré"
+   ]
+  ],
+  "script": [
+   {
+    "s": "M",
+    "t": "Okay, the movers come on Saturday. Is everyone's equipment labeled?"
+   },
+   {
+    "s": "W",
+    "t": "Mine is. But the IT team asked us not to pack the computers ourselves."
+   },
+   {
+    "s": "M2",
+    "t": "That's right. We'll disconnect and pack all the computers on Friday afternoon. Just make sure your files are saved on the server by noon."
+   },
+   {
+    "s": "M",
+    "t": "Got it. And what about the plants and personal items?"
+   },
+   {
+    "s": "W",
+    "t": "The building manager said those have to go home with us. The movers aren't insured for them."
+   },
+   {
+    "s": "M",
+    "t": "Then I'll send a reminder to everyone this afternoon."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is happening on Saturday?",
+    "options": [
+     {
+      "t": "A training session",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "An office relocation",
+      "ok": true
+     },
+     {
+      "t": "A computer upgrade",
+      "why": "L'informatique ne fait que débrancher les ordinateurs."
+     },
+     {
+      "t": "A building inspection",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Les déménageurs (movers) viennent samedi."
+   },
+   {
+    "q": "What are employees asked to do by Friday noon?",
+    "options": [
+     {
+      "t": "Pack their computers",
+      "why": "L'équipe informatique s'en charge."
+     },
+     {
+      "t": "Save their files to a server",
+      "ok": true
+     },
+     {
+      "t": "Label their furniture",
+      "why": "Le mobilier n'est pas évoqué."
+     },
+     {
+      "t": "Take their plants home",
+      "why": "Ce n'est pas lié à l'échéance de midi."
+     }
+    ],
+    "exp": "« Make sure your files are saved on the server by noon. »"
+   },
+   {
+    "q": "Why must personal items be taken home?",
+    "options": [
+     {
+      "t": "The new office is smaller.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The movers are not insured for them.",
+      "ok": true
+     },
+     {
+      "t": "The building will be closed.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "They might be lost in the move.",
+      "why": "Formulation plausible, mais la raison donnée est l'assurance."
+     }
+    ],
+    "exp": "« The movers aren't insured for them. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-020",
+  "part": 3,
+  "tag": "Négociation fournisseur",
+  "vocab": [
+   [
+    "commitment",
+    "engagement"
+   ],
+   [
+    "quote",
+    "devis"
+   ],
+   [
+    "sustainability",
+    "développement durable"
+   ]
+  ],
+  "script": [
+   {
+    "s": "M",
+    "t": "Rebecca, I just spoke with our paper supplier. They're raising prices by eight percent next quarter."
+   },
+   {
+    "s": "W",
+    "t": "Eight percent? That's more than we budgeted. Did they say why?"
+   },
+   {
+    "s": "M",
+    "t": "Higher transportation costs, apparently. But they did say they'd keep the old price if we sign a two-year contract."
+   },
+   {
+    "s": "W",
+    "t": "Two years is a long commitment. Before we decide, let's get quotes from at least two other suppliers."
+   },
+   {
+    "s": "M",
+    "t": "I'll reach out to them today. Should I ask about recycled paper too?"
+   },
+   {
+    "s": "W",
+    "t": "Yes, our sustainability report is coming up."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does the man say about the supplier?",
+    "options": [
+     {
+      "t": "It is increasing its prices.",
+      "ok": true
+     },
+     {
+      "t": "It is closing a warehouse.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It delivered the wrong product.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It has changed ownership.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« They're raising prices by eight percent next quarter. »"
+   },
+   {
+    "q": "According to the supplier, what can the company do to avoid the increase?",
+    "options": [
+     {
+      "t": "Order larger quantities",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Pay in advance",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Agree to a longer contract",
+      "ok": true
+     },
+     {
+      "t": "Pick up its own orders",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Keep the old price if we sign a two-year contract. »"
+   },
+   {
+    "q": "Why does the woman want information about recycled paper?",
+    "options": [
+     {
+      "t": "It is cheaper.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A client requested it.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It relates to an upcoming report.",
+      "ok": true
+     },
+     {
+      "t": "The current supplier doesn't offer it.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Our sustainability report is coming up » : le papier recyclé alimentera ce rapport."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-021",
+  "part": 3,
+  "tag": "Question graphique (planning)",
+  "vocab": [
+   [
+    "to act up",
+    "faire des siennes"
+   ],
+   [
+    "slot",
+    "créneau"
+   ],
+   [
+    "reception",
+    "accueil"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Tom, I need a room for about an hour and a half on Thursday to interview a candidate."
+   },
+   {
+    "s": "M",
+    "t": "Let's see. When is the candidate available?"
+   },
+   {
+    "s": "W",
+    "t": "Only in the afternoon. And I'd rather not be in Room B. The projector there has been acting up, and she's giving a short presentation."
+   },
+   {
+    "s": "M",
+    "t": "Then the late slot in Room A is your best option. Should I book it now?"
+   },
+   {
+    "s": "W",
+    "t": "Yes, please. And could you let reception know she'll be arriving?"
+   }
+  ],
+  "graphic": {
+   "title": "Conference room bookings, Thursday",
+   "head": [
+    "Time",
+    "Room A",
+    "Room B"
+   ],
+   "rows": [
+    [
+     "9:00–10:30",
+     "Marketing",
+     "Available"
+    ],
+    [
+     "10:30–12:00",
+     "Available",
+     "Finance"
+    ],
+    [
+     "1:00–2:30",
+     "Sales",
+     "Available"
+    ],
+    [
+     "2:30–4:00",
+     "Available",
+     "Available"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "q": "Why does the woman need a room?",
+    "options": [
+     {
+      "t": "To hold a team meeting",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To interview a job candidate",
+      "ok": true
+     },
+     {
+      "t": "To train new employees",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To meet a client",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« To interview a candidate. »"
+   },
+   {
+    "q": "Look at the graphic. When will the interview most likely take place?",
+    "options": [
+     {
+      "t": "9:00–10:30",
+      "why": "La candidate n'est disponible que l'après-midi."
+     },
+     {
+      "t": "10:30–12:00",
+      "why": "C'est le matin."
+     },
+     {
+      "t": "1:00–2:30",
+      "why": "La salle A est prise par l'équipe commerciale, et la B a un problème de projecteur."
+     },
+     {
+      "t": "2:30–4:00",
+      "ok": true
+     }
+    ],
+    "tag": "Question graphique",
+    "exp": "L'après-midi, salle A, créneau libre : 14 h 30 – 16 h."
+   },
+   {
+    "q": "What does the woman ask the man to do?",
+    "options": [
+     {
+      "t": "Repair a projector",
+      "why": "Non demandé."
+     },
+     {
+      "t": "Inform reception",
+      "ok": true
+     },
+     {
+      "t": "Prepare a presentation",
+      "why": "C'est la candidate qui présente."
+     },
+     {
+      "t": "Call the candidate",
+      "why": "Non demandé."
+     }
+    ],
+    "exp": "« Could you let reception know she'll be arriving? »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p3-022",
+  "part": 3,
+  "tag": "Lancement produit",
+  "vocab": [
+   [
+    "focus group",
+    "groupe de consommateurs test"
+   ],
+   [
+    "hiker",
+    "randonneur"
+   ],
+   [
+    "lighter",
+    "plus léger"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "How did the focus group go yesterday?"
+   },
+   {
+    "s": "M",
+    "t": "Mostly positive. People loved the design of the water bottle, but several said it was too heavy to carry around all day."
+   },
+   {
+    "s": "W",
+    "t": "That's important feedback, since we're marketing it to hikers."
+   },
+   {
+    "s": "M",
+    "t": "Exactly. The engineers think they can switch to a lighter aluminum without raising costs much."
+   },
+   {
+    "s": "W",
+    "t": "Would that delay the launch?"
+   },
+   {
+    "s": "M",
+    "t": "By about three weeks, they said. We'd still be in stores before the summer season."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What product are the speakers discussing?",
+    "options": [
+     {
+      "t": "A water bottle",
+      "ok": true
+     },
+     {
+      "t": "A backpack",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Hiking boots",
+      "why": "Les randonneurs sont la cible, pas le produit."
+     },
+     {
+      "t": "A camping stove",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« People loved the design of the water bottle. »"
+   },
+   {
+    "q": "What did focus group participants complain about?",
+    "options": [
+     {
+      "t": "The price",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The color",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The weight",
+      "ok": true
+     },
+     {
+      "t": "The size",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Too heavy to carry around all day. »"
+   },
+   {
+    "q": "What does the man say about the launch?",
+    "options": [
+     {
+      "t": "It will be canceled.",
+      "why": "Non."
+     },
+     {
+      "t": "It will be slightly delayed.",
+      "ok": true
+     },
+     {
+      "t": "It will take place in the fall.",
+      "why": "Ils seront en magasin avant l'été."
+     },
+     {
+      "t": "It will happen earlier than planned.",
+      "why": "C'est l'inverse."
+     }
+    ],
+    "exp": "« It would delay the launch by about three weeks. »"
+   }
+  ],
+  "from": "2026-12-11"
  }
 ]

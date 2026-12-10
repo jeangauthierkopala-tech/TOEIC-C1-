@@ -1917,5 +1917,941 @@
     "exp": "Toutes les conférences restantes déménagent au Garden Pavilion."
    }
   ]
+ },
+ {
+  "id": "p7-018",
+  "part": 7,
+  "format": "single",
+  "tag": "Message instantané",
+  "vocab": [
+   [
+    "remote",
+    "télécommande"
+   ],
+   [
+    "to take over",
+    "prendre le relais"
+   ],
+   [
+    "timeline",
+    "calendrier"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Chat",
+    "title": "Online chat · Karim Haddad (9:42 A.M.) / Sofia Brandt (9:44 A.M.) / Karim Haddad (9:45 A.M.) / Sofia Brandt (9:47 A.M.)",
+    "body": "Karim Haddad (9:42 A.M.): Sofia, are you still in the office? The client from Varden Logistics just arrived, and the meeting room projector won't turn on.\n\nSofia Brandt (9:44 A.M.): I'm on the train, unfortunately. Have you tried the remote in the top drawer? The power button on the projector itself doesn't work.\n\nKarim Haddad (9:45 A.M.): Found it. That did it, thanks!\n\nSofia Brandt (9:47 A.M.): Great. I'll be there by ten. Could you offer them coffee and start with the timeline slides? I'll take over for the budget part."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why does Mr. Haddad contact Ms. Brandt?",
+    "options": [
+     {
+      "t": "To cancel a meeting",
+      "why": "La réunion a bien lieu."
+     },
+     {
+      "t": "To get help with some equipment",
+      "ok": true
+     },
+     {
+      "t": "To ask about a budget",
+      "why": "C'est elle qui présentera le budget."
+     },
+     {
+      "t": "To confirm a client's arrival time",
+      "why": "Le client est déjà arrivé."
+     }
+    ],
+    "exp": "Le projecteur ne s'allume pas."
+   },
+   {
+    "q": "At 9:45 A.M., what does Mr. Haddad mean when he writes, \"That did it\"?",
+    "options": [
+     {
+      "t": "The problem has been solved.",
+      "ok": true
+     },
+     {
+      "t": "He has finished the presentation.",
+      "why": "Elle n'a pas commencé."
+     },
+     {
+      "t": "He has turned off the projector.",
+      "why": "Il a réussi à l'allumer."
+     },
+     {
+      "t": "He has called the client.",
+      "why": "Non mentionné."
+     }
+    ],
+    "tag": "Intention",
+    "exp": "La télécommande a permis d'allumer le projecteur."
+   },
+   {
+    "q": "What will Ms. Brandt most likely do when she arrives?",
+    "options": [
+     {
+      "t": "Serve coffee to the client",
+      "why": "Elle demande à Karim de le faire."
+     },
+     {
+      "t": "Fix the projector",
+      "why": "Déjà réparé."
+     },
+     {
+      "t": "Present information about costs",
+      "ok": true
+     },
+     {
+      "t": "Show the timeline slides",
+      "why": "Karim s'en charge."
+     }
+    ],
+    "exp": "« I'll take over for the budget part. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p7-019",
+  "part": 7,
+  "format": "single",
+  "tag": "Avis",
+  "vocab": [
+   [
+    "crew",
+    "équipe"
+   ],
+   [
+    "double-glazed",
+    "à double vitrage"
+   ],
+   [
+    "dust",
+    "poussière"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Avis",
+    "title": "Greenway Apartments — Notice to Residents",
+    "body": "Beginning Monday, June 9, crews will begin replacing the windows in Building 2. Work will proceed one floor at a time, starting on the ground floor, and should take approximately one day per apartment.\n\nResidents will receive a note under their door two days before work begins in their unit. Someone aged 18 or older must be present, or residents may leave a key with the management office. Please move furniture at least one meter away from windows and cover any items you wish to protect from dust.\n\nThe new double-glazed windows are expected to lower heating costs by up to 20 percent. We apologize for the noise and thank you for your patience."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the notice?",
+    "options": [
+     {
+      "t": "To announce a rent increase",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To inform residents about upcoming work",
+      "ok": true
+     },
+     {
+      "t": "To introduce a new building manager",
+      "why": "Non."
+     },
+     {
+      "t": "To request feedback on a service",
+      "why": "Non."
+     }
+    ],
+    "exp": "Remplacement des fenêtres du bâtiment 2."
+   },
+   {
+    "q": "What are residents NOT asked to do?",
+    "options": [
+     {
+      "t": "Move furniture away from windows",
+      "why": "C'est demandé."
+     },
+     {
+      "t": "Cover items to protect them",
+      "why": "C'est demandé."
+     },
+     {
+      "t": "Pay a deposit for the key",
+      "ok": true
+     },
+     {
+      "t": "Be present or leave a key",
+      "why": "C'est demandé."
+     }
+    ],
+    "tag": "NOT question",
+    "exp": "Aucune caution n'est mentionnée."
+   },
+   {
+    "q": "What is suggested about the new windows?",
+    "options": [
+     {
+      "t": "They will be installed in one week.",
+      "why": "Un jour par appartement, sur plusieurs étages."
+     },
+     {
+      "t": "They should reduce energy expenses.",
+      "ok": true
+     },
+     {
+      "t": "They are only for the ground floor.",
+      "why": "Tout le bâtiment 2 est concerné."
+     },
+     {
+      "t": "They were chosen by the residents.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Lower heating costs by up to 20 percent. »"
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p7-020",
+  "part": 7,
+  "format": "single",
+  "tag": "Article",
+  "vocab": [
+   [
+    "produce",
+    "produits frais (fruits et légumes)"
+   ],
+   [
+    "subscriber",
+    "abonné"
+   ],
+   [
+    "to credit",
+    "attribuer (le mérite)"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Article",
+    "title": "Small Grocer Finds Big Success Online",
+    "body": "When Teresa Lin took over her parents' grocery store in Millbrook in 2019, sales had been falling for years. Large supermarkets on the edge of town offered lower prices and longer opening hours. \"I knew we couldn't compete on price,\" Lin said. \"So we had to compete on something else.\"\n\nHer answer was a weekly online box of regional produce, delivered by bicycle within the town. The idea started with 30 subscribers. Today, the store delivers more than 600 boxes a week and employs 14 people, up from three. — [1] —\n\nLin credits much of the success to partnerships with local farms. — [2] — Each box includes a card describing where the products come from. \"Customers like knowing the people who grow their food,\" she explained. — [3] —\n\nLin is now considering opening a second location in nearby Fairview. — [4] —"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What problem did the store face in 2019?",
+    "options": [
+     {
+      "t": "It was losing customers to bigger competitors.",
+      "ok": true
+     },
+     {
+      "t": "It needed a new building.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It could not find suppliers.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Its owners were retiring.",
+      "why": "Teresa reprend le magasin de ses parents, mais le problème cité est la baisse des ventes."
+     }
+    ],
+    "exp": "Baisse des ventes face aux supermarchés moins chers."
+   },
+   {
+    "q": "How many people did the store employ before the online service began?",
+    "options": [
+     {
+      "t": "14",
+      "why": "C'est l'effectif actuel."
+     },
+     {
+      "t": "30",
+      "why": "C'est le nombre d'abonnés au départ."
+     },
+     {
+      "t": "3",
+      "ok": true
+     },
+     {
+      "t": "600",
+      "why": "C'est le nombre de paniers hebdomadaires."
+     }
+    ],
+    "exp": "« Employs 14 people, up from three. »"
+   },
+   {
+    "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Several of these farms had never sold directly to the public before.\"",
+    "options": [
+     {
+      "t": "[1]",
+      "why": "Ne parle pas des fermes."
+     },
+     {
+      "t": "[2]",
+      "ok": true
+     },
+     {
+      "t": "[3]",
+      "why": "Après la citation, la phrase sur les fermes arriverait trop tard."
+     },
+     {
+      "t": "[4]",
+      "why": "Parle du second magasin."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "« These farms » renvoie à « local farms » de la phrase précédente."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p7-021",
+  "part": 7,
+  "format": "double",
+  "tag": "E-mail + calendrier",
+  "vocab": [
+   [
+    "breakout session",
+    "atelier en sous-groupe"
+   ],
+   [
+    "stage",
+    "scène"
+   ],
+   [
+    "inquiry",
+    "demande de renseignements"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "E-mail",
+    "title": "From: Rachel Moore · To: Event Services, Lakeside Convention Center · Subject: Booking for our sales conference",
+    "body": "Hello,\n\nWe would like to book space for our annual sales conference on October 21. We expect about 150 participants. We will need a main room with a stage for the opening session in the morning, and three smaller rooms for breakout sessions in the afternoon.\n\nWe will also need lunch for all participants. Since several attendees follow a vegetarian diet, please send us menu options.\n\nOur budget for room rental is $4,000. Could you confirm availability by the end of the week?\n\nRachel Moore\nEvents Coordinator, Pellam Pharmaceuticals"
+   },
+   {
+    "kind": "Tarifs",
+    "title": "Lakeside Convention Center — Room rental rates (per day)",
+    "body": "",
+    "table": {
+     "head": [
+      "Room",
+      "Capacity",
+      "Stage",
+      "Rate"
+     ],
+     "rows": [
+      [
+       "Grand Hall",
+       "400",
+       "Yes",
+       "$3,200"
+      ],
+      [
+       "Harbor Room",
+       "160",
+       "Yes",
+       "$1,900"
+      ],
+      [
+       "Bay Rooms (each)",
+       "40",
+       "No",
+       "$450"
+      ],
+      [
+       "Terrace",
+       "80",
+       "No",
+       "$700"
+      ]
+     ]
+    }
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of Ms. Moore's e-mail?",
+    "options": [
+     {
+      "t": "To make a reservation inquiry",
+      "ok": true
+     },
+     {
+      "t": "To complain about a service",
+      "why": "Non."
+     },
+     {
+      "t": "To confirm a payment",
+      "why": "Non."
+     },
+     {
+      "t": "To change an event date",
+      "why": "Non."
+     }
+    ],
+    "exp": "Elle demande la disponibilité de salles pour une conférence."
+   },
+   {
+    "q": "What does Ms. Moore request information about?",
+    "options": [
+     {
+      "t": "Parking spaces",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Hotel rooms",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Meal choices",
+      "ok": true
+     },
+     {
+      "t": "Audio equipment",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Please send us menu options. »"
+   },
+   {
+    "q": "What combination of rooms is most likely to fit Ms. Moore's needs and budget?",
+    "options": [
+     {
+      "t": "The Grand Hall and three Bay Rooms",
+      "why": "3 200 + 1 350 = 4 550 dollars : dépasse le budget."
+     },
+     {
+      "t": "The Harbor Room and three Bay Rooms",
+      "ok": true
+     },
+     {
+      "t": "The Terrace and three Bay Rooms",
+      "why": "La Terrace n'a ni scène ni capacité pour 150 personnes."
+     },
+     {
+      "t": "The Grand Hall and the Terrace",
+      "why": "Pas de petites salles et budget dépassé."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Harbor Room (160 places, scène, 1 900) + 3 Bay Rooms (1 350) = 3 250 dollars, sous les 4 000."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p7-022",
+  "part": 7,
+  "format": "double",
+  "tag": "Offre d'emploi + e-mail",
+  "vocab": [
+   [
+    "freelance",
+    "indépendant"
+   ],
+   [
+    "writing sample",
+    "échantillon d'écriture"
+   ],
+   [
+    "opening",
+    "poste vacant"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Offre d'emploi",
+    "title": "Corran Media — Content Editor (Full-time)",
+    "body": "Corran Media, a growing digital publisher, is looking for a content editor to join its business news team.\n\nResponsibilities: editing articles from freelance writers, writing headlines, and coordinating with the design team.\n\nRequirements: at least two years of editing experience, excellent English writing skills, familiarity with content management systems.\n\nThe position is based in our Dublin office, with the option to work remotely on Fridays. To apply, e-mail your résumé and two writing samples to jobs@corranmedia.com by May 10."
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Liam O'Connell · To: jobs@corranmedia.com · Date: May 12 · Subject: Content Editor application",
+    "body": "Dear Hiring Manager,\n\nI am writing to apply for the Content Editor position. I have spent the past three years editing technology articles for an online magazine, where I also managed a team of six freelance writers.\n\nI have attached my résumé and two recent articles. I understand that the deadline has passed, but I only learned about the opening yesterday from a former colleague, Aoife Byrne, who works on your design team. I hope you will still consider my application.\n\nSincerely,\nLiam O'Connell"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is NOT a responsibility of the position?",
+    "options": [
+     {
+      "t": "Editing freelance articles",
+      "why": "Mentionné."
+     },
+     {
+      "t": "Writing headlines",
+      "why": "Mentionné."
+     },
+     {
+      "t": "Working with designers",
+      "why": "Mentionné."
+     },
+     {
+      "t": "Recruiting new writers",
+      "ok": true
+     }
+    ],
+    "tag": "NOT question",
+    "exp": "Le recrutement de rédacteurs n'est pas cité."
+   },
+   {
+    "q": "What is indicated about Mr. O'Connell's application?",
+    "options": [
+     {
+      "t": "It is missing writing samples.",
+      "why": "Il a joint deux articles."
+     },
+     {
+      "t": "It was sent after the deadline.",
+      "ok": true
+     },
+     {
+      "t": "It was sent by a colleague.",
+      "why": "Il l'envoie lui-même."
+     },
+     {
+      "t": "It is for a part-time position.",
+      "why": "Le poste est à temps plein."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Date limite le 10 mai ; e-mail envoyé le 12 mai."
+   },
+   {
+    "q": "Who most likely is Ms. Byrne?",
+    "options": [
+     {
+      "t": "A freelance writer",
+      "why": "Non."
+     },
+     {
+      "t": "Mr. O'Connell's current manager",
+      "why": "« Former colleague »."
+     },
+     {
+      "t": "A Corran Media employee",
+      "ok": true
+     },
+     {
+      "t": "A magazine editor",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Who works on your design team » : elle travaille chez Corran Media."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p7-023",
+  "part": 7,
+  "format": "double",
+  "tag": "Facture + e-mail",
+  "vocab": [
+   [
+    "turnaround",
+    "délai de réalisation"
+   ],
+   [
+    "rush delivery",
+    "livraison express"
+   ],
+   [
+    "billing",
+    "facturation"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Facture",
+    "title": "Invoice #A-2291 · Fairfield Print Co. · Customer: Hollis Dental Clinic",
+    "body": "Subtotal: $435 · Payment due within 30 days.",
+    "table": {
+     "head": [
+      "Item",
+      "Quantity",
+      "Unit price",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Appointment cards",
+       "500",
+       "$0.20",
+       "$100"
+      ],
+      [
+       "Brochures (tri-fold)",
+       "300",
+       "$0.80",
+       "$240"
+      ],
+      [
+       "Window poster",
+       "2",
+       "$35.00",
+       "$70"
+      ],
+      [
+       "Rush delivery",
+       "1",
+       "$25.00",
+       "$25"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Dr. Nina Hollis · To: Billing, Fairfield Print Co. · Subject: Invoice A-2291",
+    "body": "Hello,\n\nThank you for the quick turnaround on our order. Everything looks great. However, I believe there is an error on the invoice. We ordered only one window poster, not two. Also, I was told on the phone that rush delivery would be free for orders over $400.\n\nCould you send a corrected invoice? I will pay as soon as I receive it.\n\nBest regards,\nNina Hollis"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why does Dr. Hollis write to the company?",
+    "options": [
+     {
+      "t": "To place a new order",
+      "why": "Non."
+     },
+     {
+      "t": "To complain about print quality",
+      "why": "Elle dit au contraire que tout est très bien."
+     },
+     {
+      "t": "To point out billing mistakes",
+      "ok": true
+     },
+     {
+      "t": "To request a faster delivery",
+      "why": "Non."
+     }
+    ],
+    "exp": "Elle signale des erreurs sur la facture."
+   },
+   {
+    "q": "What does Dr. Hollis say about the rush delivery?",
+    "options": [
+     {
+      "t": "She was told it would not be charged.",
+      "ok": true
+     },
+     {
+      "t": "She did not request it.",
+      "why": "Elle ne conteste pas l'avoir demandée."
+     },
+     {
+      "t": "It arrived late.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It cost more than expected.",
+      "why": "Elle conteste le principe, pas le montant."
+     }
+    ],
+    "exp": "« I was told on the phone that rush delivery would be free for orders over $400. »"
+   },
+   {
+    "q": "If the company accepts both of Dr. Hollis's corrections, what will the new total be?",
+    "options": [
+     {
+      "t": "$410",
+      "why": "Ne retire que la livraison express (435 − 25)."
+     },
+     {
+      "t": "$400",
+      "why": "Ne retire que l'affiche en trop (435 − 35)."
+     },
+     {
+      "t": "$375",
+      "ok": true
+     },
+     {
+      "t": "$340",
+      "why": "Retire les deux affiches, alors qu'elle en a bien commandé une."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "435 − 35 (une affiche en trop) − 25 (livraison express) = 375 dollars."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p7-024",
+  "part": 7,
+  "format": "triple",
+  "tag": "Annonce + e-mail + avis client",
+  "vocab": [
+   [
+    "enrollment fee",
+    "frais d'inscription"
+   ],
+   [
+    "to refer",
+    "parrainer, recommander"
+   ],
+   [
+    "locker room",
+    "vestiaire"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Annonce",
+    "title": "Harbor Fitness — Spring Membership Offer",
+    "body": "Join before April 30 and pay no enrollment fee (normally $75).\nChoose from three plans:\nMembers who refer a friend receive one month free.",
+    "table": {
+     "head": [
+      "Plan",
+      "Monthly fee",
+      "Includes"
+     ],
+     "rows": [
+      [
+       "Basic",
+       "$39",
+       "Gym access"
+      ],
+      [
+       "Plus",
+       "$55",
+       "Gym access, group classes"
+      ],
+      [
+       "Premium",
+       "$79",
+       "Gym access, group classes, pool, 2 personal training sessions"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Daniel Cho · To: Membership, Harbor Fitness · Date: April 22",
+    "body": "Hello,\n\nMy colleague, Grace Kim, recommended your gym to me, and I would like to sign up. I am mostly interested in yoga and spin classes, and I don't swim. Could you tell me whether classes are included in all plans?\n\nThank you,\nDaniel Cho"
+   },
+   {
+    "kind": "Avis client",
+    "title": "Review by Daniel Cho · Posted June 3",
+    "body": "I've been a member for about six weeks. The classes are excellent, especially the early-morning spin class. My only complaint is that the locker room gets crowded after 6 P.M. The staff were very helpful when I signed up, and I didn't have to pay any extra fee to join. I'd definitely recommend it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which plan did Mr. Cho most likely choose?",
+    "options": [
+     {
+      "t": "Basic",
+      "why": "N'inclut pas les cours collectifs."
+     },
+     {
+      "t": "Plus",
+      "ok": true
+     },
+     {
+      "t": "Premium",
+      "why": "Inclut la piscine et le coaching, dont il n'a pas besoin."
+     },
+     {
+      "t": "He did not choose a plan.",
+      "why": "Il est membre depuis six semaines."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Il veut des cours collectifs mais ne nage pas : formule Plus."
+   },
+   {
+    "q": "What is suggested about Ms. Kim?",
+    "options": [
+     {
+      "t": "She is a personal trainer.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "She teaches spin classes.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "She may receive a free month.",
+      "ok": true
+     },
+     {
+      "t": "She works at Harbor Fitness.",
+      "why": "Elle est la collègue de Daniel."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Elle a recommandé la salle à Daniel ; les membres qui parrainent un ami reçoivent un mois gratuit."
+   },
+   {
+    "q": "Why did Mr. Cho not pay an enrollment fee?",
+    "options": [
+     {
+      "t": "He joined before the end of April.",
+      "ok": true
+     },
+     {
+      "t": "He chose the Premium plan.",
+      "why": "Il a choisi Plus."
+     },
+     {
+      "t": "His company paid for it.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "He signed up online.",
+      "why": "Non mentionné."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Il écrit le 22 avril, l'offre court jusqu'au 30 avril, et il confirme ne pas avoir payé de frais."
+   }
+  ],
+  "from": "2026-12-11"
+ },
+ {
+  "id": "p7-025",
+  "part": 7,
+  "format": "triple",
+  "tag": "Programme + e-mail + formulaire",
+  "vocab": [
+   [
+    "bookkeeping",
+    "comptabilité"
+   ],
+   [
+    "loan",
+    "prêt"
+   ],
+   [
+    "auditorium",
+    "auditorium"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Programme",
+    "title": "Westbrook Library — Autumn Workshops for Small Businesses",
+    "body": "All workshops run from 6:00 to 8:00 P.M. Registration is free but required. Seats are limited to 25 per session.",
+    "table": {
+     "head": [
+      "Date",
+      "Workshop",
+      "Room"
+     ],
+     "rows": [
+      [
+       "Sept. 12",
+       "Bookkeeping Basics",
+       "Room 1"
+      ],
+      [
+       "Sept. 19",
+       "Social Media Marketing",
+       "Room 3"
+      ],
+      [
+       "Sept. 26",
+       "Writing a Business Plan",
+       "Room 1"
+      ],
+      [
+       "Oct. 3",
+       "Applying for Small Business Loans",
+       "Room 2"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Westbrook Library · To: Registered participants · Date: September 15 · Subject: Change to upcoming workshop",
+    "body": "Dear participants,\n\nDue to high demand, the workshop on social media marketing has been moved to the library auditorium, which seats up to 80 people. The date and time remain the same. Additional seats are now available, so feel free to invite colleagues to register.\n\nWestbrook Library"
+   },
+   {
+    "kind": "Formulaire",
+    "title": "Workshop registration · Name: Amara Diallo · Business: Diallo Catering · Workshops selected: Social Media Marketing; Applying for Small Business Loans · Comments: I would like to bring my business partner to the second workshop. Is a separate registration needed?",
+    "body": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is indicated about the workshops?",
+    "options": [
+     {
+      "t": "They are held in the morning.",
+      "why": "De 18 h à 20 h."
+     },
+     {
+      "t": "Participants must sign up in advance.",
+      "ok": true
+     },
+     {
+      "t": "They require a fee.",
+      "why": "L'inscription est gratuite."
+     },
+     {
+      "t": "They are taught online.",
+      "why": "Elles ont lieu dans des salles de la bibliothèque."
+     }
+    ],
+    "exp": "« Registration is free but required. »"
+   },
+   {
+    "q": "Where will the Social Media Marketing workshop take place?",
+    "options": [
+     {
+      "t": "Room 1",
+      "why": "Salle d'autres ateliers."
+     },
+     {
+      "t": "Room 3",
+      "why": "C'était la salle prévue avant le changement."
+     },
+     {
+      "t": "The auditorium",
+      "ok": true
+     },
+     {
+      "t": "Room 2",
+      "why": "Salle de l'atelier sur les prêts."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "L'e-mail du 15 septembre déplace cet atelier dans l'auditorium."
+   },
+   {
+    "q": "When will Ms. Diallo most likely attend a workshop with her business partner?",
+    "options": [
+     {
+      "t": "September 12",
+      "why": "Elle n'y est pas inscrite."
+     },
+     {
+      "t": "September 19",
+      "why": "C'est le premier de ses deux ateliers."
+     },
+     {
+      "t": "September 26",
+      "why": "Elle n'y est pas inscrite."
+     },
+     {
+      "t": "October 3",
+      "ok": true
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "« The second workshop » qu'elle a choisi : Applying for Small Business Loans, le 3 octobre."
+   }
+  ],
+  "from": "2026-12-11"
  }
 ]
