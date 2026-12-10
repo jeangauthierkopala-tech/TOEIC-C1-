@@ -1,0 +1,1640 @@
+[
+ {
+  "id": "t5-subj",
+  "part": 5,
+  "tag": "Subjonctif mandatif",
+  "frame": "The {BOSS} has insisted that every {ROLE} ____ the {DOC} before {WHEN}.",
+  "slots": {
+   "BOSS": [
+    "compliance officer",
+    "managing director",
+    "project sponsor",
+    "head of procurement"
+   ],
+   "ROLE": [
+    "team leader",
+    "supplier",
+    "subcontractor",
+    "department head"
+   ],
+   "DOC": [
+    "updated safety protocol",
+    "revised budget forecast",
+    "non-disclosure agreement",
+    "quarterly risk assessment"
+   ],
+   "WHEN": [
+    "the end of the month",
+    "Friday's board meeting",
+    "the audit begins",
+    "the contract is renewed"
+   ],
+   "V": [
+    {
+     "b": "sign",
+     "s": "signs",
+     "p": "signed"
+    },
+    {
+     "b": "review",
+     "s": "reviews",
+     "p": "reviewed"
+    },
+    {
+     "b": "approve",
+     "s": "approves",
+     "p": "approved"
+    },
+    {
+     "b": "endorse",
+     "s": "endorses",
+     "p": "endorsed"
+    }
+   ]
+  },
+  "options": [
+   {
+    "t": "{V.b}",
+    "ok": true
+   },
+   {
+    "t": "{V.s}",
+    "why": "Indicatif avec -s : interdit après « insist that » (subjonctif)."
+   },
+   {
+    "t": "will {V.b}",
+    "why": "Pas de futur dans une proposition au subjonctif."
+   },
+   {
+    "t": "{V.p}",
+    "why": "Concordance des temps « à la française » : fausse ici."
+   }
+  ],
+  "exp": "Après insist / demand / require / recommend that, l'anglais formel emploie le subjonctif : base verbale (« {V.b} ») même avec « every {ROLE} » (3e personne).",
+  "vocab": [
+   [
+    "to insist that",
+    "exiger que"
+   ],
+   [
+    "procurement",
+    "achats, approvisionnement"
+   ],
+   [
+    "non-disclosure agreement",
+    "accord de confidentialité"
+   ],
+   [
+    "to endorse",
+    "approuver, avaliser"
+   ]
+  ]
+ },
+ {
+  "id": "t5-had",
+  "part": 5,
+  "tag": "Inversion conditionnelle (Had)",
+  "frame": "____ {ORG} {V} the {ISSUE} earlier, the {OUTCOME} could have been avoided.",
+  "slots": {
+   "ORG": [
+    "the IT department",
+    "our logistics partner",
+    "the legal team",
+    "the plant manager"
+   ],
+   "V": [
+    "addressed",
+    "flagged",
+    "investigated",
+    "escalated"
+   ],
+   "ISSUE": [
+    "software glitch",
+    "supply shortage",
+    "contractual loophole",
+    "quality defect"
+   ],
+   "OUTCOME": [
+    "costly recall",
+    "two-week delay",
+    "penalty fee",
+    "production shutdown"
+   ]
+  },
+  "options": [
+   {
+    "t": "Had",
+    "ok": true
+   },
+   {
+    "t": "If",
+    "why": "« If » exigerait l'auxiliaire : « If {ORG} had {V}… »."
+   },
+   {
+    "t": "Should",
+    "why": "« Should » inversé porte sur une hypothèse future, avec une base verbale."
+   },
+   {
+    "t": "Were",
+    "why": "« Were » inversé porte sur le présent ; incompatible avec « could have been »."
+   }
+  ],
+  "exp": "Conditionnel passé sans « if » : Had + sujet + participe passé (« Had {ORG} {V}… ») = If {ORG} had {V}.",
+  "vocab": [
+   [
+    "to flag",
+    "signaler"
+   ],
+   [
+    "to escalate",
+    "faire remonter (à la hiérarchie)"
+   ],
+   [
+    "loophole",
+    "faille (juridique)"
+   ],
+   [
+    "recall",
+    "rappel de produits"
+   ]
+  ]
+ },
+ {
+  "id": "t5-form",
+  "part": 5,
+  "tag": "Forme du mot (adverbe)",
+  "frame": "Sales of the {PRODUCT} have remained ____ {ADJ} since the {EVENT}.",
+  "slots": {
+   "PRODUCT": [
+    "premium subscription",
+    "compact model",
+    "new skincare line",
+    "enterprise software"
+   ],
+   "ADJ": [
+    "strong",
+    "resilient",
+    "steady",
+    "robust"
+   ],
+   "EVENT": [
+    "price adjustment",
+    "rebranding campaign",
+    "product recall",
+    "market downturn"
+   ],
+   "R": [
+    {
+     "adv": "remarkably",
+     "adj": "remarkable",
+     "n": "remark",
+     "v": "remarked"
+    },
+    {
+     "adv": "consistently",
+     "adj": "consistent",
+     "n": "consistency",
+     "v": "consisted"
+    },
+    {
+     "adv": "surprisingly",
+     "adj": "surprising",
+     "n": "surprise",
+     "v": "surprised"
+    },
+    {
+     "adv": "exceptionally",
+     "adj": "exceptional",
+     "n": "exception",
+     "v": "excepted"
+    }
+   ]
+  },
+  "options": [
+   {
+    "t": "{R.adv}",
+    "ok": true
+   },
+   {
+    "t": "{R.adj}",
+    "why": "Deux adjectifs juxtaposés : « {ADJ} » doit être modifié par un adverbe."
+   },
+   {
+    "t": "{R.n}",
+    "why": "Nom : impossible devant un adjectif."
+   },
+   {
+    "t": "{R.v}",
+    "why": "Forme verbale : aucune place pour un verbe ici."
+   }
+  ],
+  "exp": "« Remain » est un verbe d'état suivi d'un adjectif (« {ADJ} ») ; cet adjectif est lui-même modifié par un adverbe : « {R.adv} {ADJ} ».",
+  "vocab": [
+   [
+    "resilient",
+    "résilient, qui résiste bien"
+   ],
+   [
+    "downturn",
+    "ralentissement, récession"
+   ],
+   [
+    "rebranding",
+    "changement d'image de marque"
+   ]
+  ]
+ },
+ {
+  "id": "t5-notuntil",
+  "part": 5,
+  "tag": "Inversion (Not until)",
+  "frame": "Not until the {EVENT} ____ the {TEAM} realize how {ADJ} the {ISSUE} had become.",
+  "slots": {
+   "EVENT": [
+    "end of the quarter",
+    "external audit",
+    "client presentation",
+    "system migration"
+   ],
+   "TEAM": [
+    "board",
+    "sales team",
+    "project managers",
+    "investors"
+   ],
+   "ADJ": [
+    "serious",
+    "widespread",
+    "costly",
+    "complex"
+   ],
+   "ISSUE": [
+    "backlog",
+    "staff turnover",
+    "data breach",
+    "budget overrun"
+   ]
+  },
+  "options": [
+   {
+    "t": "did",
+    "ok": true
+   },
+   {
+    "t": "had",
+    "why": "« Had » exigerait le participe passé (realized)."
+   },
+   {
+    "t": "was",
+    "why": "« Was » ne se combine pas avec une base verbale (realize)."
+   },
+   {
+    "t": "do",
+    "why": "Présent incompatible avec le récit au passé (had become)."
+   }
+  ],
+  "exp": "« Not until… » en tête de phrase entraîne l'inversion dans la principale : did + sujet + base verbale.",
+  "vocab": [
+   [
+    "backlog",
+    "retard accumulé, arriéré"
+   ],
+   [
+    "staff turnover",
+    "rotation du personnel"
+   ],
+   [
+    "data breach",
+    "fuite de données"
+   ],
+   [
+    "budget overrun",
+    "dépassement budgétaire"
+   ]
+  ]
+ },
+ {
+  "id": "t5-futperf",
+  "part": 5,
+  "tag": "Futur antérieur",
+  "frame": "By the time the {EVENT} next {PERIOD}, our team ____ more than {N} {V.o}.",
+  "slots": {
+   "EVENT": [
+    "fiscal year ends",
+    "merger is finalized",
+    "new CEO takes office",
+    "trade show opens"
+   ],
+   "PERIOD": [
+    "month",
+    "quarter",
+    "spring",
+    "year"
+   ],
+   "N": [
+    "5,000",
+    "12,000",
+    "800",
+    "2,500"
+   ],
+   "V": [
+    {
+     "b": "ship",
+     "pp": "shipped",
+     "o": "orders"
+    },
+    {
+     "b": "process",
+     "pp": "processed",
+     "o": "loan applications"
+    },
+    {
+     "b": "install",
+     "pp": "installed",
+     "o": "solar panels"
+    },
+    {
+     "b": "onboard",
+     "pp": "onboarded",
+     "o": "new clients"
+    }
+   ]
+  },
+  "options": [
+   {
+    "t": "will have {V.pp}",
+    "ok": true
+   },
+   {
+    "t": "will {V.b}",
+    "why": "Futur simple : n'exprime pas l'accomplissement avant l'échéance."
+   },
+   {
+    "t": "has {V.pp}",
+    "why": "Present perfect : ancré dans le présent, incompatible avec « next {PERIOD} »."
+   },
+   {
+    "t": "{V.pp}",
+    "why": "Prétérit : situe l'action dans le passé."
+   }
+  ],
+  "exp": "By the time + présent à valeur future → principale au futur antérieur : will have + participe passé.",
+  "vocab": [
+   [
+    "to onboard",
+    "intégrer (un client, un salarié)"
+   ],
+   [
+    "to take office",
+    "prendre ses fonctions"
+   ]
+  ]
+ },
+ {
+  "id": "t5-prep",
+  "part": 5,
+  "tag": "Préposition dépendante",
+  "frame": "{C.s}",
+  "slots": {
+   "ORG": [
+    "Halden Corp.",
+    "Veritas Group",
+    "Orion Partners",
+    "Maple & Finch"
+   ],
+   "C": [
+    {
+     "s": "Salaries at {ORG} are commensurate ____ experience and qualifications.",
+     "ok": "with",
+     "w1": "to",
+     "w2": "for",
+     "w3": "at",
+     "fr": "commensurate with = proportionnel à"
+    },
+    {
+     "s": "An open-plan layout is not always conducive ____ concentration.",
+     "ok": "to",
+     "w1": "for",
+     "w2": "with",
+     "w3": "of",
+     "fr": "conducive to = propice à"
+    },
+    {
+     "s": "The new policy at {ORG} is consistent ____ industry best practices.",
+     "ok": "with",
+     "w1": "to",
+     "w2": "at",
+     "w3": "by",
+     "fr": "consistent with = conforme à"
+    },
+    {
+     "s": "Refusing the audit would be tantamount ____ admitting liability.",
+     "ok": "to",
+     "w1": "with",
+     "w2": "of",
+     "w3": "as",
+     "fr": "tantamount to = équivalent à"
+    },
+    {
+     "s": "{ORG} has been reluctant to comment, citing its obligations ____ confidentiality.",
+     "ok": "regarding",
+     "w1": "towards",
+     "w2": "against",
+     "w3": "upon",
+     "fr": "obligations regarding = obligations en matière de"
+    },
+    {
+     "s": "All employees must comply ____ the revised travel policy by July 1.",
+     "ok": "with",
+     "w1": "to",
+     "w2": "by",
+     "w3": "at",
+     "fr": "comply with = se conformer à"
+    }
+   ]
+  },
+  "options": [
+   {
+    "t": "{C.ok}",
+    "ok": true
+   },
+   {
+    "t": "{C.w1}",
+    "why": "Préposition non idiomatique ici (souvent un calque du français)."
+   },
+   {
+    "t": "{C.w2}",
+    "why": "Préposition non idiomatique dans cette collocation."
+   },
+   {
+    "t": "{C.w3}",
+    "why": "Préposition non idiomatique dans cette collocation."
+   }
+  ],
+  "exp": "Collocation figée : {C.fr}. Au niveau C1, ces prépositions dépendantes se mémorisent par blocs.",
+  "vocab": [
+   [
+    "{C.fr}",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "t5-rel",
+  "part": 5,
+  "tag": "Pronom relatif",
+  "frame": "Following the merger, {ORG} gained {N} {P.x}, most of ____ {P.c}.",
+  "slots": {
+   "ORG": [
+    "the group",
+    "our parent company",
+    "the consortium",
+    "the holding company"
+   ],
+   "N": [
+    "twelve",
+    "fifteen",
+    "nine",
+    "twenty"
+   ],
+   "P": [
+    {
+     "x": "former employees of a rival start-up",
+     "r": "whom",
+     "w": "which",
+     "c": "had previously worked on autonomous vehicles",
+     "why": "personnes"
+    },
+    {
+     "x": "warehouses",
+     "r": "which",
+     "w": "whom",
+     "c": "are located near major ports",
+     "why": "choses"
+    },
+    {
+     "x": "patents",
+     "r": "which",
+     "w": "whom",
+     "c": "relate to battery technology",
+     "why": "choses"
+    },
+    {
+     "x": "independent retailers",
+     "r": "whom",
+     "w": "which",
+     "c": "have kept their original store names",
+     "why": "personnes (ou entités assimilées)"
+    }
+   ]
+  },
+  "options": [
+   {
+    "t": "{P.r}",
+    "ok": true
+   },
+   {
+    "t": "{P.w}",
+    "why": "Mauvais type d'antécédent : l'antécédent désigne ici des {P.why}."
+   },
+   {
+    "t": "them",
+    "why": "Pronom personnel : crée deux propositions juxtaposées par une virgule (comma splice)."
+   },
+   {
+    "t": "that",
+    "why": "« That » est interdit après une préposition et dans une relative non déterminative."
+   }
+  ],
+  "exp": "Quantificateur + of + relatif : most of whom (personnes), most of which (choses). Ici l'antécédent désigne des {P.why}.",
+  "vocab": [
+   [
+    "merger",
+    "fusion"
+   ],
+   [
+    "patent",
+    "brevet"
+   ],
+   [
+    "to oversee",
+    "superviser"
+   ]
+  ]
+ },
+ {
+  "id": "t5-lex",
+  "part": 5,
+  "tag": "Lexique C1",
+  "frame": "{C.s}",
+  "slots": {
+   "WHO": [
+    "Ms. Okafor",
+    "Mr. Lindgren",
+    "Dr. Hassan",
+    "Ms. Moreau"
+   ],
+   "C": [
+    {
+     "s": "{WHO} was praised for the ability to ____ complex regulations into practical guidelines.",
+     "ok": "distill",
+     "w1": "dilute",
+     "w2": "distort",
+     "w3": "dispel",
+     "fr": "distill = condenser, extraire l'essentiel",
+     "y1": "dilute = diluer, affaiblir",
+     "y2": "distort = déformer",
+     "y3": "dispel = dissiper (une rumeur, un doute)"
+    },
+    {
+     "s": "The merger is expected to yield significant cost savings, ____ through shared logistics.",
+     "ok": "primarily",
+     "w1": "primitively",
+     "w2": "premiumly",
+     "w3": "presumptuously",
+     "fr": "primarily = principalement",
+     "y1": "primitively = de façon primitive",
+     "y2": "premiumly n'existe pas",
+     "y3": "presumptuously = avec présomption"
+    },
+    {
+     "s": "Despite fierce competition, the firm has managed to ____ its market share in Southeast Asia.",
+     "ok": "consolidate",
+     "w1": "console",
+     "w2": "consult",
+     "w3": "contemplate",
+     "fr": "consolidate = consolider, renforcer",
+     "y1": "console = consoler",
+     "y2": "consult = consulter",
+     "y3": "contemplate = envisager"
+    },
+    {
+     "s": "{WHO} asked the vendor to ____ the terms of the agreement before signing.",
+     "ok": "clarify",
+     "w1": "classify",
+     "w2": "clarion",
+     "w3": "clamor",
+     "fr": "clarify = clarifier, préciser",
+     "y1": "classify = classer, classifier",
+     "y2": "clarion est un nom (clairon)",
+     "y3": "clamor = réclamer à grands cris"
+    },
+    {
+     "s": "The report highlights a ____ gap between projected and actual revenue.",
+     "ok": "substantial",
+     "w1": "substantive",
+     "w2": "substitute",
+     "w3": "subsidiary",
+     "fr": "substantial = considérable",
+     "y1": "substantive = de fond (débat, question)",
+     "y2": "substitute = remplaçant",
+     "y3": "subsidiary = filiale, secondaire"
+    },
+    {
+     "s": "Customers who ____ their subscription before the trial ends will not be charged.",
+     "ok": "cancel",
+     "w1": "cancelled",
+     "w2": "conceal",
+     "w3": "counsel",
+     "fr": "cancel = annuler, résilier",
+     "y1": "cancelled : prétérit incompatible avec « will not be charged »",
+     "y2": "conceal = dissimuler",
+     "y3": "counsel = conseiller"
+    }
+   ]
+  },
+  "options": [
+   {
+    "t": "{C.ok}",
+    "ok": true
+   },
+   {
+    "t": "{C.w1}",
+    "why": "{C.y1}."
+   },
+   {
+    "t": "{C.w2}",
+    "why": "{C.y2}."
+   },
+   {
+    "t": "{C.w3}",
+    "why": "{C.y3}."
+   }
+  ],
+  "exp": "{C.fr}. Les distracteurs sont des paronymes (même début de mot) : lisez le mot en entier avant de répondre.",
+  "vocab": [
+   [
+    "{C.fr}",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "t5-should",
+  "part": 5,
+  "tag": "Inversion conditionnelle (Should)",
+  "frame": "____ you {V} any {PROBLEM} with your {ITEM}, please contact our support team {WHEN}.",
+  "slots": {
+   "V": [
+    "experience",
+    "encounter",
+    "notice",
+    "detect"
+   ],
+   "PROBLEM": [
+    "issues",
+    "discrepancies",
+    "malfunctions",
+    "difficulties"
+   ],
+   "ITEM": [
+    "new account",
+    "subscription",
+    "device",
+    "latest invoice"
+   ],
+   "WHEN": [
+    "immediately",
+    "within 48 hours",
+    "at your earliest convenience",
+    "without delay"
+   ]
+  },
+  "options": [
+   {
+    "t": "Should",
+    "ok": true
+   },
+   {
+    "t": "Had",
+    "why": "« Had » exigerait un participe passé et un conditionnel passé."
+   },
+   {
+    "t": "Were",
+    "why": "« Were you to {V} » serait possible, mais « Were you {V} » est agrammatical."
+   },
+   {
+    "t": "Unless",
+    "why": "Sens inverse (à moins que) : absurde ici."
+   }
+  ],
+  "exp": "« Should you {V}… » = « If you {V}… » en registre formel. Très fréquent dans les courriers commerciaux.",
+  "vocab": [
+   [
+    "discrepancy",
+    "écart, incohérence"
+   ],
+   [
+    "at your earliest convenience",
+    "dans les meilleurs délais"
+   ]
+  ]
+ },
+ {
+  "id": "t5-essential",
+  "part": 5,
+  "tag": "Subjonctif (négation)",
+  "frame": "It is {ADJ} that the {DOC} ____ disclosed to {PARTY} before {WHEN}.",
+  "slots": {
+   "ADJ": [
+    "essential",
+    "imperative",
+    "vital",
+    "crucial"
+   ],
+   "DOC": [
+    "acquisition terms",
+    "pricing strategy",
+    "audit findings",
+    "product roadmap"
+   ],
+   "PARTY": [
+    "the press",
+    "competitors",
+    "external partners",
+    "suppliers"
+   ],
+   "WHEN": [
+    "the official announcement",
+    "the shareholders' meeting",
+    "the deal closes",
+    "the launch"
+   ]
+  },
+  "options": [
+   {
+    "t": "not be",
+    "ok": true
+   },
+   {
+    "t": "is not",
+    "why": "Indicatif : l'anglais formel exige le subjonctif après « It is {ADJ} that »."
+   },
+   {
+    "t": "will not be",
+    "why": "Pas de futur au subjonctif."
+   },
+   {
+    "t": "not being",
+    "why": "Forme en -ing : pas de verbe conjugué."
+   }
+  ],
+  "exp": "Subjonctif négatif : not + be (sans auxiliaire do). « It is {ADJ} that X not be disclosed. »",
+  "vocab": [
+   [
+    "to disclose",
+    "divulguer"
+   ],
+   [
+    "roadmap",
+    "feuille de route"
+   ],
+   [
+    "findings",
+    "conclusions, constatations"
+   ]
+  ]
+ },
+ {
+  "id": "t2-when",
+  "part": 2,
+  "tag": "Réponse indirecte (When)",
+  "slots": {
+   "SPK": [
+    "M",
+    "W"
+   ],
+   "E": [
+    {
+     "n": "safety training",
+     "p": "The train leaves at six.",
+     "pw": "Paronyme training / train."
+    },
+    {
+     "n": "client presentation",
+     "p": "It was a lovely present.",
+     "pw": "Paronyme presentation / present."
+    },
+    {
+     "n": "product demonstration",
+     "p": "The demonstrators left the square.",
+     "pw": "Paronyme demonstration / demonstrators."
+    },
+    {
+     "n": "budget review",
+     "p": "The reviews were very positive.",
+     "pw": "Polysémie review (examen / critique)."
+    }
+   ],
+   "C": [
+    "Not until the director gets back from Tokyo.",
+    "It's been pushed back to next week.",
+    "Check the updated agenda on the intranet.",
+    "Nobody has confirmed a time yet."
+   ],
+   "ROOM": [
+    "B",
+    "4",
+    "C",
+    "12"
+   ]
+  },
+  "unit": {
+   "script": [
+    {
+     "s": "{SPK}",
+     "t": "When is the {E.n} supposed to start?"
+    }
+   ],
+   "questions": [
+    {
+     "options": [
+      {
+       "t": "{C}",
+       "ok": true
+      },
+      {
+       "t": "In Conference Room {ROOM}.",
+       "why": "Répond à Where, pas à When."
+      },
+      {
+       "t": "{E.p}",
+       "why": "{E.pw}"
+      }
+     ],
+     "exp": "Réponse indirecte typique du niveau C1 : au lieu d'une heure précise, on donne une information qui renseigne sur le moment (report, source, incertitude)."
+    }
+   ],
+   "vocab": [
+    [
+     "to push back",
+     "repousser, reporter"
+    ],
+    [
+     "agenda",
+     "ordre du jour"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t2-who",
+  "part": 2,
+  "tag": "Réponse indirecte (Who)",
+  "slots": {
+   "SPK": [
+    "W",
+    "M"
+   ],
+   "T": [
+    {
+     "n": "ordering office supplies",
+     "p": "The supplies are in the cabinet.",
+     "pw": "Répète supplies sans répondre."
+    },
+    {
+     "n": "updating the client database",
+     "p": "It's a date in May.",
+     "pw": "Paronyme database / date."
+    },
+    {
+     "n": "organizing the year-end party",
+     "p": "The party was held downtown.",
+     "pw": "Répète party, au passé, hors sujet."
+    },
+    {
+     "n": "approving overtime requests",
+     "p": "It's time to go home.",
+     "pw": "Associe overtime à time."
+    }
+   ],
+   "C": [
+    "That changed after the reorganization.",
+    "Ask Mr. Grant, he'll know.",
+    "It depends on the department.",
+    "We're still deciding."
+   ]
+  },
+  "unit": {
+   "script": [
+    {
+     "s": "{SPK}",
+     "t": "Who's in charge of {T.n} now?"
+    }
+   ],
+   "questions": [
+    {
+     "options": [
+      {
+       "t": "{C}",
+       "ok": true
+      },
+      {
+       "t": "Yes, I'm in charge.",
+       "why": "On ne répond pas par Yes à une question en Who."
+      },
+      {
+       "t": "{T.p}",
+       "why": "{T.pw}"
+      }
+     ],
+     "exp": "À une question en Who, la bonne réponse C1 n'est souvent pas un nom : elle renvoie vers quelqu'un, une condition ou une décision en cours."
+    }
+   ],
+   "vocab": [
+    [
+     "in charge of",
+     "responsable de"
+    ],
+    [
+     "reorganization",
+     "réorganisation"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t2-suggest",
+  "part": 2,
+  "tag": "Suggestion (Why don't we)",
+  "slots": {
+   "SPK": [
+    "M",
+    "W"
+   ],
+   "A": [
+    {
+     "n": "hire a temporary assistant for the busy season",
+     "p": "The season starts in June.",
+     "pw": "Répète season avec une information hors sujet."
+    },
+    {
+     "n": "move the meeting to the larger room",
+     "p": "The movers arrive at noon.",
+     "pw": "Paronyme move / movers."
+    },
+    {
+     "n": "send the proposal by courier",
+     "p": "I'm taking two courses this term.",
+     "pw": "Paronyme courier / courses."
+    },
+    {
+     "n": "ask the vendor for a discount",
+     "p": "Because it was discounted.",
+     "pw": "Because répond à une demande de cause, pas à une suggestion."
+    }
+   ],
+   "C": [
+    "That's worth a try.",
+    "We already did, last month.",
+    "The budget won't allow it, unfortunately.",
+    "Let me check with finance first."
+   ]
+  },
+  "unit": {
+   "script": [
+    {
+     "s": "{SPK}",
+     "t": "Why don't we {A.n}?"
+    }
+   ],
+   "questions": [
+    {
+     "options": [
+      {
+       "t": "{C}",
+       "ok": true
+      },
+      {
+       "t": "Because we did it yesterday.",
+       "why": "Why don't we est une suggestion : Because est le piège classique."
+      },
+      {
+       "t": "{A.p}",
+       "why": "{A.pw}"
+      }
+     ],
+     "exp": "Why don't we… est une suggestion : on y répond par une acceptation, un refus motivé ou une réserve."
+    }
+   ],
+   "vocab": [
+    [
+     "worth a try",
+     "ça vaut le coup d'essayer"
+    ],
+    [
+     "vendor",
+     "fournisseur"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t2-neg",
+  "part": 2,
+  "tag": "Question négative",
+  "slots": {
+   "SPK": [
+    "W",
+    "M"
+   ],
+   "D": [
+    {
+     "v": "submitted",
+     "n": "expense report",
+     "p": "The reporters left early.",
+     "pw": "Paronyme report / reporters."
+    },
+    {
+     "v": "finished",
+     "n": "market analysis",
+     "p": "The market opens at eight.",
+     "pw": "Répète market au sens de marché physique."
+    },
+    {
+     "v": "signed",
+     "n": "lease agreement",
+     "p": "The sign is on the door.",
+     "pw": "Paronyme signed / sign."
+    },
+    {
+     "v": "reviewed",
+     "n": "draft contract",
+     "p": "There's a draft in here.",
+     "pw": "Polysémie draft (brouillon / courant d'air)."
+    }
+   ],
+   "C": [
+    "I'm waiting for Legal's comments.",
+    "I'll have it done by noon.",
+    "My manager asked me to hold off.",
+    "It wasn't due until Friday, was it?"
+   ]
+  },
+  "unit": {
+   "script": [
+    {
+     "s": "{SPK}",
+     "t": "Haven't you {D.v} the {D.n} yet?"
+    }
+   ],
+   "questions": [
+    {
+     "options": [
+      {
+       "t": "{C}",
+       "ok": true
+      },
+      {
+       "t": "Yes, I haven't.",
+       "why": "Réponse incohérente : Yes et négation se contredisent."
+      },
+      {
+       "t": "{D.p}",
+       "why": "{D.pw}"
+      }
+     ],
+     "exp": "Face à une question négative, la bonne réponse explique la situation (attente, délai, consigne) au lieu d'un simple oui ou non."
+    }
+   ],
+   "vocab": [
+    [
+     "to hold off",
+     "attendre, différer"
+    ],
+    [
+     "due",
+     "attendu, à rendre"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t2-alt",
+  "part": 2,
+  "tag": "Question alternative",
+  "slots": {
+   "SPK": [
+    "M",
+    "W"
+   ],
+   "X": [
+    {
+     "a": "by train",
+     "b": "drive",
+     "q": "Should we go to the trade fair by train or drive?",
+     "p": "The training is mandatory.",
+     "pw": "Paronyme train / training."
+    },
+    {
+     "a": "Tuesday",
+     "b": "Thursday",
+     "q": "Would Tuesday or Thursday work better for the interview?",
+     "p": "It works on batteries.",
+     "pw": "Reprend work au sens de fonctionner."
+    },
+    {
+     "a": "printed",
+     "b": "digital",
+     "q": "Do you want printed brochures or a digital version?",
+     "p": "The printer is out of ink.",
+     "pw": "Paronyme printed / printer."
+    },
+    {
+     "a": "in-house",
+     "b": "outsourced",
+     "q": "Should the translation be done in-house or outsourced?",
+     "p": "My house is near here.",
+     "pw": "Reprend house au sens littéral."
+    }
+   ],
+   "C": [
+    "Whichever is cheaper.",
+    "Either is fine with me.",
+    "Let's ask the team what they prefer.",
+    "I don't have a strong preference."
+   ]
+  },
+  "unit": {
+   "script": [
+    {
+     "s": "{SPK}",
+     "t": "{X.q}"
+    }
+   ],
+   "questions": [
+    {
+     "options": [
+      {
+       "t": "{C}",
+       "ok": true
+      },
+      {
+       "t": "Yes, I would.",
+       "why": "On ne répond pas par Yes ou No à une question alternative."
+      },
+      {
+       "t": "{X.p}",
+       "why": "{X.pw}"
+      }
+     ],
+     "exp": "Question alternative : la réponse peut choisir, refuser de choisir ou poser un critère. Elle ne commence jamais par Yes ou No."
+    }
+   ],
+   "vocab": [
+    [
+     "in-house",
+     "en interne"
+    ],
+    [
+     "to outsource",
+     "externaliser"
+    ],
+    [
+     "whichever",
+     "quel que soit celui qui"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t2-where",
+  "part": 2,
+  "tag": "Réponse indirecte (Where)",
+  "slots": {
+   "SPK": [
+    "W",
+    "M"
+   ],
+   "I": [
+    {
+     "n": "the extra chairs for the seminar",
+     "p": "Please take a seat.",
+     "pw": "Associe chairs à s'asseoir."
+    },
+    {
+     "n": "the new employee badges",
+     "p": "That's not a bad idea.",
+     "pw": "Paronyme badges / bad."
+    },
+    {
+     "n": "the boxes of brochures",
+     "p": "She's the boss.",
+     "pw": "Paronyme boxes / boss."
+    },
+    {
+     "n": "the spare projector",
+     "p": "The project is on schedule.",
+     "pw": "Paronyme projector / project."
+    }
+   ],
+   "C": [
+    "Facilities should know.",
+    "Wherever there's space, for now.",
+    "They haven't been delivered yet.",
+    "Ask at the front desk."
+   ]
+  },
+  "unit": {
+   "script": [
+    {
+     "s": "{SPK}",
+     "t": "Where should I put {I.n}?"
+    }
+   ],
+   "questions": [
+    {
+     "options": [
+      {
+       "t": "{C}",
+       "ok": true
+      },
+      {
+       "t": "Around three o'clock.",
+       "why": "Répond à When, pas à Where."
+      },
+      {
+       "t": "{I.p}",
+       "why": "{I.pw}"
+      }
+     ],
+     "exp": "À une question en Where, la bonne réponse peut renvoyer vers quelqu'un ou signaler un obstacle au lieu de nommer un endroit."
+    }
+   ],
+   "vocab": [
+    [
+     "facilities",
+     "services généraux"
+    ],
+    [
+     "spare",
+     "de rechange"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t5-neithernor",
+  "part": 5,
+  "tag": "Accord sujet-verbe",
+  "frame": "Neither the {A} nor the {B} ____ informed about the {CHANGE} in advance.",
+  "slots": {
+   "A": [
+    "director",
+    "supervisor",
+    "chief engineer",
+    "head of sales"
+   ],
+   "B": [
+    "interns",
+    "contractors",
+    "technicians",
+    "sales representatives"
+   ],
+   "CHANGE": [
+    "schedule change",
+    "budget cut",
+    "office relocation",
+    "new reporting procedure"
+   ]
+  },
+  "options": [
+   {
+    "t": "were",
+    "ok": true
+   },
+   {
+    "t": "was",
+    "why": "Avec neither… nor, le verbe s'accorde avec le sujet le plus proche : {B} (pluriel)."
+   },
+   {
+    "t": "has been",
+    "why": "Singulier : l'accord se fait avec {B}, pluriel."
+   },
+   {
+    "t": "being",
+    "why": "Pas de verbe conjugué."
+   }
+  ],
+  "exp": "Neither A nor B : accord avec B, le plus proche du verbe. « The {B} » est pluriel, donc « were ».",
+  "vocab": [
+   [
+    "in advance",
+    "à l'avance"
+   ],
+   [
+    "relocation",
+    "déménagement"
+   ]
+  ]
+ },
+ {
+  "id": "t5-gerund",
+  "part": 5,
+  "tag": "Gérondif après préposition",
+  "frame": "{ORG} is {PHR} ____ {V.o} over the next five years.",
+  "slots": {
+   "ORG": [
+    "Our company",
+    "The group",
+    "The airline",
+    "The city council"
+   ],
+   "PHR": [
+    "committed to",
+    "dedicated to",
+    "focused on",
+    "devoted to"
+   ],
+   "V": [
+    {
+     "ing": "reducing",
+     "b": "reduce",
+     "pp": "reduced",
+     "s": "reduces",
+     "o": "its carbon footprint"
+    },
+    {
+     "ing": "expanding",
+     "b": "expand",
+     "pp": "expanded",
+     "s": "expands",
+     "o": "its presence in Latin America"
+    },
+    {
+     "ing": "improving",
+     "b": "improve",
+     "pp": "improved",
+     "s": "improves",
+     "o": "customer satisfaction"
+    },
+    {
+     "ing": "modernizing",
+     "b": "modernize",
+     "pp": "modernized",
+     "s": "modernizes",
+     "o": "its digital infrastructure"
+    }
+   ]
+  },
+  "options": [
+   {
+    "t": "{V.ing}",
+    "ok": true
+   },
+   {
+    "t": "{V.b}",
+    "why": "« {PHR} » se termine par une préposition : il faut un gérondif, pas une base verbale."
+   },
+   {
+    "t": "{V.pp}",
+    "why": "Participe passé impossible après une préposition."
+   },
+   {
+    "t": "{V.s}",
+    "why": "Verbe conjugué impossible après une préposition."
+   }
+  ],
+  "exp": "Après une préposition (to dans committed to, dedicated to, on dans focused on), le verbe prend la forme -ing.",
+  "vocab": [
+   [
+    "carbon footprint",
+    "empreinte carbone"
+   ],
+   [
+    "committed to",
+    "engagé à"
+   ]
+  ]
+ },
+ {
+  "id": "t5-causative",
+  "part": 5,
+  "tag": "Causatif",
+  "frame": "The {BOSS} had the {DOC} ____ by an external {EXPERT} before {WHEN}.",
+  "slots": {
+   "BOSS": [
+    "managing partner",
+    "finance director",
+    "project lead",
+    "plant manager"
+   ],
+   "DOC": [
+    "financial statements",
+    "user manual",
+    "safety procedures",
+    "sales contract"
+   ],
+   "EXPERT": [
+    "consultant",
+    "specialist",
+    "firm",
+    "auditor"
+   ],
+   "WHEN": [
+    "the board meeting",
+    "the product launch",
+    "the inspection",
+    "the merger closed"
+   ],
+   "V": [
+    {
+     "pp": "reviewed",
+     "ing": "reviewing",
+     "b": "review"
+    },
+    {
+     "pp": "checked",
+     "ing": "checking",
+     "b": "check"
+    },
+    {
+     "pp": "verified",
+     "ing": "verifying",
+     "b": "verify"
+    },
+    {
+     "pp": "assessed",
+     "ing": "assessing",
+     "b": "assess"
+    }
+   ]
+  },
+  "options": [
+   {
+    "t": "{V.pp}",
+    "ok": true
+   },
+   {
+    "t": "{V.ing}",
+    "why": "Have + objet + -ing signifie laisser ou tolérer une action : sens faux, et « by » impose le passif."
+   },
+   {
+    "t": "to {V.b}",
+    "why": "Have + objet + to : construction impossible."
+   },
+   {
+    "t": "{V.b}",
+    "why": "Have + personne + base verbale existe, mais ici l'objet est une chose, et « by » impose le participe passé."
+   }
+  ],
+  "exp": "Have something done (by someone) : faire faire quelque chose par quelqu'un. Le complément d'agent « by an external {EXPERT} » confirme le participe passé.",
+  "vocab": [
+   [
+    "financial statements",
+    "états financiers"
+   ],
+   [
+    "to assess",
+    "évaluer"
+   ]
+  ]
+ },
+ {
+  "id": "t5-until",
+  "part": 5,
+  "tag": "Prépositions de temps",
+  "frame": "During the holiday season, the {STORE} will remain open ____ {TIME} every night.",
+  "slots": {
+   "STORE": [
+    "flagship store",
+    "pharmacy",
+    "shopping center",
+    "customer service desk"
+   ],
+   "TIME": [
+    "10 P.M.",
+    "midnight",
+    "9 P.M.",
+    "11 P.M."
+   ]
+  },
+  "options": [
+   {
+    "t": "until",
+    "ok": true
+   },
+   {
+    "t": "by",
+    "why": "By indique une échéance (au plus tard), pas une durée continue."
+   },
+   {
+    "t": "within",
+    "why": "Within se construit avec une durée (within two hours), pas une heure."
+   },
+   {
+    "t": "since",
+    "why": "Since indique un point de départ dans le passé."
+   }
+  ],
+  "exp": "Remain open until + heure : l'action dure jusqu'à ce point. Comparez : submit it by 10 P.M. (échéance).",
+  "vocab": [
+   [
+    "flagship store",
+    "magasin phare"
+   ],
+   [
+    "holiday season",
+    "période des fêtes"
+   ]
+  ]
+ },
+ {
+  "id": "t5-despite",
+  "part": 5,
+  "tag": "Connecteurs logiques",
+  "frame": "____ {PROBLEM}, the {EVENT} went ahead as planned.",
+  "slots": {
+   "PROBLEM": [
+    "the heavy rain",
+    "the last-minute cancellations",
+    "a power outage in the morning",
+    "the transport strike"
+   ],
+   "EVENT": [
+    "product launch",
+    "shareholders' meeting",
+    "outdoor concert",
+    "charity run"
+   ]
+  },
+  "options": [
+   {
+    "t": "Despite",
+    "ok": true
+   },
+   {
+    "t": "Although",
+    "why": "Although exige une proposition avec sujet et verbe, pas un groupe nominal."
+   },
+   {
+    "t": "Because of",
+    "why": "Lien de cause illogique : l'obstacle n'explique pas que l'événement ait eu lieu."
+   },
+   {
+    "t": "However",
+    "why": "Adverbe de liaison : ne peut pas introduire un groupe nominal."
+   }
+  ],
+  "exp": "Despite (ou in spite of) + nom exprime une concession : malgré {PROBLEM}, l'événement a eu lieu.",
+  "vocab": [
+   [
+    "to go ahead",
+    "avoir lieu comme prévu"
+   ],
+   [
+    "power outage",
+    "coupure de courant"
+   ]
+  ]
+ },
+ {
+  "id": "t5-numberof",
+  "part": 5,
+  "tag": "Accord sujet-verbe",
+  "frame": "The number of {X} ____ risen sharply since {Y}.",
+  "slots": {
+   "X": [
+    "online orders",
+    "customer complaints",
+    "remote workers",
+    "job applications"
+   ],
+   "Y": [
+    "last year",
+    "the merger",
+    "2020",
+    "the product launch"
+   ]
+  },
+  "options": [
+   {
+    "t": "has",
+    "ok": true
+   },
+   {
+    "t": "have",
+    "why": "The number of est singulier ; c'est « a number of » qui serait pluriel."
+   },
+   {
+    "t": "are",
+    "why": "Pluriel, et be ne forme pas le present perfect de rise."
+   },
+   {
+    "t": "having",
+    "why": "Pas de verbe conjugué."
+   }
+  ],
+  "exp": "The number of + nom pluriel = singulier (le nombre). A number of + nom pluriel = pluriel (plusieurs).",
+  "vocab": [
+   [
+    "sharply",
+    "fortement"
+   ],
+   [
+    "remote worker",
+    "télétravailleur"
+   ]
+  ]
+ }
+]

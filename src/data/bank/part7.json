@@ -1,0 +1,1921 @@
+[
+ {
+  "id": "p7-001",
+  "part": 7,
+  "format": "single",
+  "tag": "Avis / règlement",
+  "passages": [
+   {
+    "kind": "Avis",
+    "title": "Ashford Public Library: Changes to Digital Lending",
+    "body": "Effective April 1, cardholders will be able to borrow up to ten e-books and five audiobooks at a time, up from six and three respectively. The expansion follows a successful pilot program funded by a regional arts grant.\n\nPlease note that loan periods for new releases will be shortened from 21 to 14 days in order to reduce waiting lists, which in some cases had stretched to over four months. Titles may still be renewed once, provided no other patron has placed a hold.\n\nCardholders who have not yet activated their online account can do so at any branch information desk or by calling 555-0148 during opening hours. A valid photo ID is required."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the notice?",
+    "options": [
+     {
+      "t": "To announce changes to a borrowing policy",
+      "ok": true
+     },
+     {
+      "t": "To advertise a regional arts grant",
+      "why": "La subvention est un détail de contexte."
+     },
+     {
+      "t": "To announce the opening of a new branch",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To recruit volunteers",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Le titre et le premier paragraphe annoncent de nouvelles règles de prêt numérique."
+   },
+   {
+    "q": "What is indicated about new releases?",
+    "options": [
+     {
+      "t": "They cannot be renewed.",
+      "why": "Faux : renouvelables une fois, si personne ne les a réservées."
+     },
+     {
+      "t": "They will be available for a shorter loan period.",
+      "ok": true
+     },
+     {
+      "t": "They are only available as audiobooks.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "They are reserved for pilot participants.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Loan periods for new releases will be shortened from 21 to 14 days »."
+   },
+   {
+    "q": "The word “stretched” in paragraph 2, line 2, is closest in meaning to",
+    "tag": "Synonyme en contexte",
+    "options": [
+     {
+      "t": "exercised",
+      "why": "Sens sportif de « stretch » (s'étirer) : hors contexte."
+     },
+     {
+      "t": "flattened",
+      "why": "Sens sans rapport."
+     },
+     {
+      "t": "extended",
+      "ok": true
+     },
+     {
+      "t": "tightened",
+      "why": "Sens contraire."
+     }
+    ],
+    "exp": "Les listes d'attente « s'étaient allongées » jusqu'à quatre mois : stretched = extended."
+   }
+  ],
+  "vocab": [
+   [
+    "cardholder",
+    "titulaire d'une carte"
+   ],
+   [
+    "patron",
+    "usager, client"
+   ],
+   [
+    "to place a hold",
+    "réserver (un document)"
+   ],
+   [
+    "respectively",
+    "respectivement"
+   ]
+  ]
+ },
+ {
+  "id": "p7-002",
+  "part": 7,
+  "format": "single",
+  "tag": "Messagerie instantanée",
+  "passages": [
+   {
+    "kind": "Chat",
+    "title": "Online chat discussion",
+    "body": "Priya Raman [10:38 A.M.]: Hi Tom, the client from Dupont Interiors just called. They want to move tomorrow's walkthrough from 2 P.M. to 9 A.M.\nTom Wexler [10:40 A.M.]: 9? The electricians won't have finished the lighting by then.\nPriya Raman [10:41 A.M.]: I mentioned that. They said they mainly want to check the flooring before the furniture arrives on Thursday.\nTom Wexler [10:42 A.M.]: In that case, fair enough.\nPriya Raman [10:43 A.M.]: Great. Can you let the site foreman know? I'll send the client a confirmation.\nTom Wexler [10:45 A.M.]: Will do. I'll also ask the electricians to cover the unfinished fixtures."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why did the client call?",
+    "options": [
+     {
+      "t": "To cancel a furniture delivery",
+      "why": "Le mobilier arrive bien jeudi."
+     },
+     {
+      "t": "To complain about the lighting",
+      "why": "C'est Tom qui évoque l'éclairage."
+     },
+     {
+      "t": "To reschedule an inspection",
+      "ok": true
+     },
+     {
+      "t": "To request new flooring",
+      "why": "Le client veut vérifier le sol, pas en changer."
+     }
+    ],
+    "exp": "« Move tomorrow's walkthrough from 2 P.M. to 9 A.M. » : walkthrough = visite d'inspection."
+   },
+   {
+    "q": "At 10:42 A.M., what does Mr. Wexler most likely mean when he writes, “In that case, fair enough”?",
+    "tag": "Sens implicite",
+    "options": [
+     {
+      "t": "He accepts the earlier time because the lighting is not the client's focus.",
+      "ok": true
+     },
+     {
+      "t": "He thinks the flooring is not finished.",
+      "why": "Rien ne l'indique."
+     },
+     {
+      "t": "He wants to postpone the furniture delivery.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "He disagrees with the client's request.",
+      "why": "Contresens : il donne son accord."
+     }
+    ],
+    "exp": "Son objection portait sur l'éclairage ; comme le client veut surtout voir le sol, il accepte."
+   },
+   {
+    "q": "What will Ms. Raman do next?",
+    "options": [
+     {
+      "t": "Contact the site foreman",
+      "why": "C'est Tom qui s'en charge (Will do)."
+     },
+     {
+      "t": "Call the electricians",
+      "why": "C'est Tom qui leur parlera."
+     },
+     {
+      "t": "Order new fixtures",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Confirm the change with the client",
+      "ok": true
+     }
+    ],
+    "exp": "« I'll send the client a confirmation »."
+   }
+  ],
+  "vocab": [
+   [
+    "walkthrough",
+    "visite (de chantier, d'inspection)"
+   ],
+   [
+    "site foreman",
+    "chef de chantier"
+   ],
+   [
+    "fixture",
+    "luminaire, installation fixe"
+   ]
+  ]
+ },
+ {
+  "id": "p7-003",
+  "part": 7,
+  "format": "double",
+  "tag": "Double passage : recoupement",
+  "passages": [
+   {
+    "kind": "Offre d'emploi",
+    "title": "Brightwater Analytics: Senior Data Consultant (Lisbon)",
+    "body": "Brightwater Analytics is seeking a Senior Data Consultant for its Lisbon office. Responsibilities include leading client workshops, designing forecasting models, and mentoring junior analysts.\n\nRequirements: at least five years of experience in predictive modeling; fluency in English and Portuguese; willingness to travel up to 30 percent of the time. Experience with supply-chain data is a strong advantage.\n\nApplications, including a cover letter and two references, must be submitted through our careers portal by May 9. Shortlisted candidates will be invited to complete a case study."
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Elena Sousa · To: Recruitment team · Date: May 12 · Subject: Senior Data Consultant position",
+    "body": "Dear Hiring Team,\n\nI am writing to ask whether my application for the Senior Data Consultant role can still be considered. I attempted to submit it through your portal last week, but the upload failed repeatedly, and I was traveling without reliable internet access until yesterday.\n\nOver the past seven years, I have built demand-forecasting models for retail and logistics clients, most recently for a pan-European grocery chain. I am a native Portuguese speaker and have worked in English throughout my career.\n\nI have attached my CV and cover letter; my references are available on request.\n\nKind regards,\nElena Sousa"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is NOT mentioned as a responsibility of the position?",
+    "options": [
+     {
+      "t": "Leading workshops",
+      "why": "Mentionné : leading client workshops."
+     },
+     {
+      "t": "Recruiting new employees",
+      "ok": true
+     },
+     {
+      "t": "Mentoring junior staff",
+      "why": "Mentionné : mentoring junior analysts."
+     },
+     {
+      "t": "Designing models",
+      "why": "Mentionné : designing forecasting models."
+     }
+    ],
+    "exp": "Question NOT : éliminer les trois options présentes dans le texte."
+   },
+   {
+    "q": "Why did Ms. Sousa write the e-mail?",
+    "tag": "Recoupement",
+    "options": [
+     {
+      "t": "To accept a job offer",
+      "why": "Elle n'a pas encore été retenue."
+     },
+     {
+      "t": "To submit a case study",
+      "why": "L'étude de cas est réservée aux présélectionnés."
+     },
+     {
+      "t": "To ask for consideration despite missing a deadline",
+      "ok": true
+     },
+     {
+      "t": "To ask about travel requirements",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Recoupement : date limite le 9 mai (offre), e-mail envoyé le 12 mai. Elle demande si sa candidature peut encore être étudiée."
+   },
+   {
+    "q": "Which application requirement has Ms. Sousa NOT fulfilled?",
+    "tag": "Recoupement",
+    "options": [
+     {
+      "t": "Including a cover letter",
+      "why": "Elle l'a jointe."
+     },
+     {
+      "t": "Speaking Portuguese",
+      "why": "Elle est de langue maternelle portugaise."
+     },
+     {
+      "t": "Having five years of experience",
+      "why": "Elle en a sept."
+     },
+     {
+      "t": "Providing two references",
+      "ok": true
+     }
+    ],
+    "exp": "L'offre exige deux références ; elle écrit « available on request », donc elle ne les a pas fournies."
+   }
+  ],
+  "vocab": [
+   [
+    "shortlisted",
+    "présélectionné"
+   ],
+   [
+    "predictive modeling",
+    "modélisation prédictive"
+   ],
+   [
+    "available on request",
+    "disponible sur demande"
+   ],
+   [
+    "cover letter",
+    "lettre de motivation"
+   ]
+  ]
+ },
+ {
+  "id": "p7-004",
+  "part": 7,
+  "format": "double",
+  "tag": "Double passage : facture",
+  "passages": [
+   {
+    "kind": "Facture",
+    "title": "Greenleaf Catering, Invoice GC-2291 · Client: Morrow & Pike LLP · Event: Partners' Retreat, June 18",
+    "body": "Payment is due within 30 days. A 2% discount applies to payments received within 10 days of the invoice date.",
+    "table": {
+     "head": [
+      "Item",
+      "Qty",
+      "Amount"
+     ],
+     "rows": [
+      [
+       "Buffet lunch",
+       "40",
+       "$1,600"
+      ],
+      [
+       "Afternoon coffee service",
+       "40",
+       "$320"
+      ],
+      [
+       "Vegetarian option upgrade",
+       "12",
+       "$144"
+      ],
+      [
+       "Delivery and setup",
+       "1",
+       "$150"
+      ],
+      [
+       "Total",
+       "",
+       "$2,214"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Daniel Okoro, Office Manager · To: Greenleaf Catering · Subject: Invoice GC-2291",
+    "body": "Hello,\n\nWe received invoice GC-2291 for the retreat, thank you. The food was excellent, and several partners have already asked for your contact details.\n\nHowever, I noticed one discrepancy. As confirmed in my e-mail of June 2, the final head count was 36, not 40, since four partners were unable to attend. The vegetarian upgrade and delivery charges look correct.\n\nCould you please send a revised invoice? We would like to settle it this week so that we can take advantage of your early-payment discount.\n\nBest,\nDaniel Okoro"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is suggested about Morrow & Pike LLP?",
+    "options": [
+     {
+      "t": "It was pleased with the catering.",
+      "ok": true
+     },
+     {
+      "t": "It canceled the retreat.",
+      "why": "L'événement a eu lieu (la nourriture était excellente)."
+     },
+     {
+      "t": "It disputes the vegetarian charge.",
+      "why": "Faux : il la juge correcte."
+     },
+     {
+      "t": "It has already paid the invoice.",
+      "why": "Il veut la régler cette semaine, après correction."
+     }
+    ],
+    "exp": "« The food was excellent, and several partners have already asked for your contact details »."
+   },
+   {
+    "q": "Which items will most likely be revised?",
+    "tag": "Recoupement",
+    "options": [
+     {
+      "t": "The vegetarian upgrade and delivery",
+      "why": "Explicitement jugés corrects."
+     },
+     {
+      "t": "The delivery charge only",
+      "why": "Jugé correct."
+     },
+     {
+      "t": "The buffet lunch and coffee service",
+      "ok": true
+     },
+     {
+      "t": "The early-payment discount only",
+      "why": "La remise n'est pas contestée."
+     }
+    ],
+    "exp": "Recoupement : seules les lignes facturées pour 40 personnes (buffet et café) dépendent du nombre de convives, ramené à 36."
+   },
+   {
+    "q": "What does Mr. Okoro intend to do?",
+    "options": [
+     {
+      "t": "Book another event",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Pay quickly enough to receive a discount",
+      "ok": true
+     },
+     {
+      "t": "Recommend the caterer to other firms",
+      "why": "Ce sont les associés qui demandent les coordonnées."
+     },
+     {
+      "t": "Cancel the vegetarian option",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Settle it this week so that we can take advantage of your early-payment discount » (2 % sous 10 jours)."
+   }
+  ],
+  "vocab": [
+   [
+    "discrepancy",
+    "écart, incohérence"
+   ],
+   [
+    "head count",
+    "nombre de personnes"
+   ],
+   [
+    "to settle (an invoice)",
+    "régler (une facture)"
+   ]
+  ]
+ },
+ {
+  "id": "p7-005",
+  "part": 7,
+  "format": "triple",
+  "tag": "Triple passage : recoupement",
+  "passages": [
+   {
+    "kind": "Programme",
+    "title": "Northern Retail Summit: Day 2 Program (Hall B)",
+    "body": "Workshop seating is limited to 40; registration is required at the help desk.",
+    "table": {
+     "head": [
+      "Time",
+      "Session",
+      "Speaker"
+     ],
+     "rows": [
+      [
+       "9:00",
+       "Keynote: The Future of Cashierless Stores",
+       "Amara Lindqvist"
+      ],
+      [
+       "10:30",
+       "Panel: Loyalty Programs That Actually Work",
+       "Various"
+      ],
+      [
+       "1:00",
+       "Workshop: Pricing Psychology",
+       "Rafael Ortiz"
+      ],
+      [
+       "3:00",
+       "Case Study: Scaling a Pop-Up into a Chain",
+       "Mei Chen"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Summit Operations · To: Day 2 speakers",
+    "body": "Due to a scheduling conflict, Ms. Lindqvist's keynote and Ms. Chen's case study will swap time slots. All other sessions remain unchanged. As the printed programs were finalized before this change, please mention it at the start of your session."
+   },
+   {
+    "kind": "Formulaire",
+    "title": "Session feedback",
+    "body": "Name: Jordan Blake\nSession attended: 9:00 A.M., Hall B\nComments: Fascinating session. I had originally come for the cashierless technology talk, but the story of growing a temporary shop into twenty locations was even more inspiring. My only complaint is that the room was so full that some of us had to stand.\nRating: 5/5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which session did Mr. Blake attend?",
+    "tag": "Recoupement",
+    "options": [
+     {
+      "t": "The keynote",
+      "why": "Piège : c'est la session prévue à 9 h dans le programme imprimé, mais elle a été déplacée."
+     },
+     {
+      "t": "The panel",
+      "why": "À 10 h 30."
+     },
+     {
+      "t": "The workshop",
+      "why": "À 13 h."
+     },
+     {
+      "t": "The case study",
+      "ok": true
+     }
+    ],
+    "exp": "Triple recoupement : l'e-mail inverse keynote et étude de cas ; à 9 h a donc eu lieu l'étude de cas de Mei Chen, confirmée par le commentaire (temporary shop → twenty locations)."
+   },
+   {
+    "q": "Why was the e-mail sent?",
+    "options": [
+     {
+      "t": "To cancel a session",
+      "why": "Aucune session annulée."
+     },
+     {
+      "t": "To announce a schedule change",
+      "ok": true
+     },
+     {
+      "t": "To request presentation slides",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To announce a change of room",
+      "why": "Seuls les horaires changent."
+     }
+    ],
+    "exp": "« Will swap time slots » = échanger leurs créneaux."
+   },
+   {
+    "q": "What is suggested about the 9:00 A.M. session?",
+    "options": [
+     {
+      "t": "It required registration at the help desk.",
+      "why": "C'est l'atelier qui l'exige."
+     },
+     {
+      "t": "It was presented by Ms. Lindqvist.",
+      "why": "Faux après l'échange de créneaux."
+     },
+     {
+      "t": "It attracted more people than there were seats.",
+      "ok": true
+     },
+     {
+      "t": "It took place in a different hall.",
+      "why": "Toujours dans le Hall B."
+     }
+    ],
+    "exp": "« The room was so full that some of us had to stand »."
+   }
+  ],
+  "vocab": [
+   [
+    "to swap",
+    "échanger, intervertir"
+   ],
+   [
+    "time slot",
+    "créneau horaire"
+   ],
+   [
+    "pop-up (store)",
+    "boutique éphémère"
+   ],
+   [
+    "cashierless",
+    "sans caisse"
+   ]
+  ]
+ },
+ {
+  "id": "p7-006",
+  "part": 7,
+  "format": "single",
+  "tag": "E-mail professionnel",
+  "vocab": [
+   [
+    "slot",
+    "créneau"
+   ],
+   [
+    "to anticipate",
+    "prévoir"
+   ],
+   [
+    "justification",
+    "justification"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "E-mail",
+    "title": "From: Owen Brask · To: All project leads · Subject: Quarterly review meetings",
+    "body": "Hi all,\n\nAs in previous quarters, I'll be meeting individually with each project lead to review progress, budgets, and staffing needs. This time, however, the meetings will be held by video call, since several of you are traveling to client sites over the next two weeks.\n\nPlease book a 45-minute slot through the scheduling link on the intranet by Wednesday. Before your meeting, upload your updated budget tracker to the shared drive so I can review it in advance. Those who do not will be asked to reschedule.\n\nFinally, if you anticipate needing additional staff next quarter, include a short justification in your tracker. Requests submitted after the review meetings will be considered only in the following quarter.\n\nThanks,\nOwen"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the e-mail?",
+    "options": [
+     {
+      "t": "To announce a new budget policy",
+      "why": "Le budget est un sujet de la réunion, pas une nouvelle règle."
+     },
+     {
+      "t": "To explain arrangements for upcoming meetings",
+      "ok": true
+     },
+     {
+      "t": "To introduce new project leads",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To report on client visits",
+      "why": "Les visites justifient le format vidéo."
+     }
+    ],
+    "exp": "Organisation des réunions trimestrielles : format, réservation, préparation."
+   },
+   {
+    "q": "Why will the meetings be held by video call?",
+    "options": [
+     {
+      "t": "The office is being renovated.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Owen will be on vacation.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Some participants will be away.",
+      "ok": true
+     },
+     {
+      "t": "Video calls are shorter.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Several of you are traveling to client sites."
+   },
+   {
+    "q": "What will happen to project leads who do not upload their tracker beforehand?",
+    "options": [
+     {
+      "t": "They will lose their budget.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Their meeting will be moved.",
+      "ok": true
+     },
+     {
+      "t": "Their staffing requests will be approved later.",
+      "why": "Concerne les demandes tardives, pas le tracker."
+     },
+     {
+      "t": "They will receive a warning.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Those who do not will be asked to reschedule."
+   }
+  ]
+ },
+ {
+  "id": "p7-007",
+  "part": 7,
+  "format": "single",
+  "tag": "Article de presse",
+  "vocab": [
+   [
+    "mixed-use",
+    "à usage mixte"
+   ],
+   [
+    "to revitalize",
+    "redynamiser"
+   ],
+   [
+    "affordable unit",
+    "logement abordable"
+   ],
+   [
+    "vacant",
+    "inoccupé"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Article",
+    "title": "Harborton Approves Waterfront Redevelopment",
+    "body": "The Harborton city council voted 7 to 2 on Tuesday to approve a $240 million plan to redevelop the city's former shipyard into a mixed-use district. The plan, proposed by developer Calloway Partners, includes 900 apartments, a public park along the waterfront, and space for small businesses.\n\nSupporters argued the project would revitalize an area that has been largely vacant since the shipyard closed in 2004. Opponents, however, raised concerns about traffic and questioned whether the proposed number of affordable units, 15 percent of the total, was sufficient.\n\nIn response, Calloway agreed to fund a study of traffic patterns before construction begins. Work on the first phase, which focuses on the park and infrastructure, is expected to start next spring."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the article mainly about?",
+    "options": [
+     {
+      "t": "The approval of a construction project",
+      "ok": true
+     },
+     {
+      "t": "The closure of a shipyard",
+      "why": "Événement passé mentionné comme contexte."
+     },
+     {
+      "t": "An election for city council",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A new transportation policy",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Vote du conseil pour réaménager l'ancien chantier naval."
+   },
+   {
+    "q": "What is indicated about the former shipyard area?",
+    "options": [
+     {
+      "t": "It is currently a public park.",
+      "why": "Le parc est prévu."
+     },
+     {
+      "t": "It has been mostly unused for years.",
+      "ok": true
+     },
+     {
+      "t": "It belongs to the city council.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It was recently sold to a bank.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Largely vacant since the shipyard closed in 2004."
+   },
+   {
+    "q": "According to the article, what will happen before construction begins?",
+    "options": [
+     {
+      "t": "The number of apartments will be reduced.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A second vote will be held.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "An analysis of traffic will be conducted.",
+      "ok": true
+     },
+     {
+      "t": "Small businesses will be consulted.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Calloway agreed to fund a study of traffic patterns."
+   }
+  ]
+ },
+ {
+  "id": "p7-008",
+  "part": 7,
+  "format": "single",
+  "tag": "Formulaire et politique",
+  "vocab": [
+   [
+    "to freeze",
+    "geler, suspendre"
+   ],
+   [
+    "retroactively",
+    "rétroactivement"
+   ],
+   [
+    "doctor's note",
+    "certificat médical"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Politique",
+    "title": "Greystone Fitness: Membership Freeze Policy",
+    "body": "Members may freeze their membership for a minimum of one month and a maximum of three months per calendar year. During a freeze, no monthly fees will be charged, although a one-time administrative fee of $10 applies.\n\nRequests must be submitted at least seven days before the desired start date, either at the front desk or through the member portal. Freezes cannot be applied retroactively.\n\nMembers who freeze for medical reasons may extend the freeze beyond three months by providing a doctor's note. Please note that personal training sessions purchased in advance remain valid during a freeze and will not expire."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the information?",
+    "options": [
+     {
+      "t": "To advertise a new gym",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To explain a membership option",
+      "ok": true
+     },
+     {
+      "t": "To announce a price increase",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To introduce personal trainers",
+      "why": "Les séances sont un détail."
+     }
+    ],
+    "exp": "Politique de suspension de l'abonnement."
+   },
+   {
+    "q": "What is true about a membership freeze?",
+    "options": [
+     {
+      "t": "It is free of charge.",
+      "why": "Faux : frais de 10 dollars."
+     },
+     {
+      "t": "It can start on the day it is requested.",
+      "why": "Faux : sept jours de préavis."
+     },
+     {
+      "t": "It cannot be backdated.",
+      "ok": true
+     },
+     {
+      "t": "It can last up to six months for anyone.",
+      "why": "Trois mois maximum, sauf raison médicale."
+     }
+    ],
+    "exp": "Freezes cannot be applied retroactively = pas de rétroactivité."
+   },
+   {
+    "q": "The word \"applied\" in paragraph 2, line 3, is closest in meaning to",
+    "options": [
+     {
+      "t": "requested",
+      "why": "Sens différent : on parle de la mise en œuvre de la suspension."
+     },
+     {
+      "t": "put into effect",
+      "ok": true
+     },
+     {
+      "t": "written",
+      "why": "Sens différent."
+     },
+     {
+      "t": "dedicated",
+      "why": "Sens différent."
+     }
+    ],
+    "tag": "Synonyme en contexte",
+    "exp": "Applied retroactively = mis en application rétroactivement."
+   }
+  ]
+ },
+ {
+  "id": "p7-009",
+  "part": 7,
+  "format": "single",
+  "tag": "Messagerie instantanée",
+  "vocab": [
+   [
+    "caterer",
+    "traiteur"
+   ],
+   [
+    "to label",
+    "étiqueter"
+   ],
+   [
+    "I can live with that",
+    "ça me va, je m'en accommode"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Chat",
+    "title": "Text message chain",
+    "body": "Mina Cho [2:14 P.M.]: Hi Raj, the caterer just told me they can't do the vegan option for Friday's lunch. Their chef is out sick.\nRaj Patel [2:16 P.M.]: That's a problem. Eight of the visiting engineers requested vegan meals.\nMina Cho [2:17 P.M.]: I know. I could order from Greenleaf Kitchen instead, just for those eight. They deliver.\nRaj Patel [2:19 P.M.]: Their food is good, but it'll cost more.\nMina Cho [2:20 P.M.]: About $60 extra in total.\nRaj Patel [2:21 P.M.]: I can live with that.\nMina Cho [2:22 P.M.]: Perfect. I'll place the order now and ask them to label each box."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What problem does Ms. Cho mention?",
+    "options": [
+     {
+      "t": "A caterer cannot provide a certain meal.",
+      "ok": true
+     },
+     {
+      "t": "A delivery arrived late.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Some engineers canceled their visit.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The lunch was moved to another day.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "The caterer can't do the vegan option."
+   },
+   {
+    "q": "At 2:21 P.M., what does Mr. Patel most likely mean when he writes, \"I can live with that\"?",
+    "options": [
+     {
+      "t": "He prefers to keep the original caterer.",
+      "why": "Contresens."
+     },
+     {
+      "t": "He accepts the additional expense.",
+      "ok": true
+     },
+     {
+      "t": "He will eat at home.",
+      "why": "Interprétation littérale absurde."
+     },
+     {
+      "t": "He wants a lower price.",
+      "why": "Contresens."
+     }
+    ],
+    "tag": "Sens implicite",
+    "exp": "Il accepte le surcoût de 60 dollars."
+   },
+   {
+    "q": "What will Ms. Cho ask Greenleaf Kitchen to do?",
+    "options": [
+     {
+      "t": "Deliver on Thursday",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Reduce the price",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Mark each meal clearly",
+      "ok": true
+     },
+     {
+      "t": "Cook for all the guests",
+      "why": "Seulement pour les huit."
+     }
+    ],
+    "exp": "Ask them to label each box."
+   }
+  ]
+ },
+ {
+  "id": "p7-010",
+  "part": 7,
+  "format": "double",
+  "tag": "Double passage : recoupement",
+  "vocab": [
+   [
+    "term",
+    "trimestre, semestre"
+   ],
+   [
+    "eligible",
+    "admissible"
+   ],
+   [
+    "recording",
+    "enregistrement"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Annonce",
+    "title": "Northfield Community College: Evening Business Courses (Spring term)",
+    "body": "All courses run for ten weeks, from 6:30 to 8:30 P.M. Employees of partner companies receive a 20% discount. Registration closes one week before each course begins.",
+    "table": {
+     "head": [
+      "Course",
+      "Day",
+      "Start date",
+      "Fee"
+     ],
+     "rows": [
+      [
+       "Accounting Basics",
+       "Monday",
+       "Feb 3",
+       "$320"
+      ],
+      [
+       "Digital Marketing",
+       "Tuesday",
+       "Feb 4",
+       "$380"
+      ],
+      [
+       "Negotiation Skills",
+       "Wednesday",
+       "Feb 5",
+       "$290"
+      ],
+      [
+       "Project Management",
+       "Thursday",
+       "Feb 6",
+       "$410"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Tomás Rivera · To: Northfield registration office · Date: January 30",
+    "body": "Hello,\n\nI would like to register for the Thursday course this spring. My employer, Calder Industries, is one of your partner companies, so I understand I am eligible for the discount. Could you also tell me whether course materials are included in the fee? I travel for work on some Thursdays and may miss two or three sessions, so I would also like to know whether recordings are available.\n\nBest regards,\nTomás Rivera"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is indicated about all the courses?",
+    "options": [
+     {
+      "t": "They take place in the evening.",
+      "ok": true
+     },
+     {
+      "t": "They last six weeks.",
+      "why": "Dix semaines."
+     },
+     {
+      "t": "They are held online.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "They have the same fee.",
+      "why": "Les tarifs varient."
+     }
+    ],
+    "exp": "From 6:30 to 8:30 P.M."
+   },
+   {
+    "q": "How much will Mr. Rivera most likely pay for his course?",
+    "options": [
+     {
+      "t": "$410",
+      "why": "Il bénéficie de la remise partenaire."
+     },
+     {
+      "t": "$328",
+      "ok": true
+     },
+     {
+      "t": "$290",
+      "why": "Tarif d'un autre cours."
+     },
+     {
+      "t": "$380",
+      "why": "Tarif d'un autre cours."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Recoupement : le cours du jeudi coûte 410 dollars, moins 20 % de remise partenaire, soit 328 dollars."
+   },
+   {
+    "q": "What concern does Mr. Rivera express?",
+    "options": [
+     {
+      "t": "The course might be full.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "He may not be able to attend every session.",
+      "ok": true
+     },
+     {
+      "t": "The fee is too high.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "His employer may not pay.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "He may miss two or three sessions."
+   }
+  ]
+ },
+ {
+  "id": "p7-011",
+  "part": 7,
+  "format": "double",
+  "tag": "Double passage : recoupement",
+  "vocab": [
+   [
+    "mobility issues",
+    "problèmes de mobilité"
+   ],
+   [
+    "relocation",
+    "relogement"
+   ],
+   [
+    "surgery",
+    "opération chirurgicale"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Avis",
+    "title": "Pinecrest Apartments: Elevator Modernization",
+    "body": "Starting Monday, March 10, the elevators in Tower A will be replaced one at a time. Each elevator will be out of service for approximately three weeks. During this period, residents may experience longer waiting times. Residents with mobility issues may request temporary relocation to a ground-floor guest suite in Tower B, free of charge, by contacting the management office. Suites are limited and will be assigned in order of request."
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Helen Park · To: Pinecrest management · Date: March 12 · Subject: Guest suite request",
+    "body": "Dear Management,\n\nI live on the fourteenth floor of Tower A and recently had knee surgery. My doctor has advised me to avoid stairs for at least a month. I read the notice about the elevator work and would like to request one of the guest suites. I understand that I may be too late, as I only returned from the hospital yesterday. If no suite is available, could you tell me whether residents can be placed on a waiting list?\n\nThank you,\nHelen Park"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the notice?",
+    "options": [
+     {
+      "t": "To announce new rental fees",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To inform residents about maintenance work",
+      "ok": true
+     },
+     {
+      "t": "To advertise guest suites",
+      "why": "Les suites sont une solution temporaire."
+     },
+     {
+      "t": "To ask for volunteers",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Remplacement des ascenseurs."
+   },
+   {
+    "q": "Why might Ms. Park not receive a suite?",
+    "options": [
+     {
+      "t": "She lives in Tower B.",
+      "why": "Elle vit dans la tour A."
+     },
+     {
+      "t": "She has not paid the fee.",
+      "why": "C'est gratuit."
+     },
+     {
+      "t": "She submitted her request after the work began.",
+      "ok": true
+     },
+     {
+      "t": "She does not have mobility issues.",
+      "why": "Elle sort d'une opération du genou."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Recoupement : travaux depuis le 10 mars, e-mail du 12 mars ; les suites sont attribuées par ordre de demande."
+   },
+   {
+    "q": "What does Ms. Park ask about?",
+    "options": [
+     {
+      "t": "Being added to a waiting list",
+      "ok": true
+     },
+     {
+      "t": "Moving to another building permanently",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Getting a refund",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Postponing the work",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Whether residents can be placed on a waiting list."
+   }
+  ]
+ },
+ {
+  "id": "p7-012",
+  "part": 7,
+  "format": "double",
+  "tag": "Double passage : facture",
+  "vocab": [
+   [
+    "out of stock",
+    "en rupture de stock"
+   ],
+   [
+    "goodwill gesture",
+    "geste commercial"
+   ],
+   [
+    "to waive",
+    "renoncer à facturer"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Bon de commande",
+    "title": "Order confirmation, Brightline Office Supply · Customer: Kessler Law Group · Order date: June 2",
+    "body": "Orders over $750 ship free. Standard delivery: 3 to 5 business days. Express delivery: next business day, $25.",
+    "table": {
+     "head": [
+      "Item",
+      "Qty",
+      "Unit price"
+     ],
+     "rows": [
+      [
+       "Printer paper (box)",
+       "10",
+       "$32"
+      ],
+      [
+       "Toner cartridge, black",
+       "4",
+       "$85"
+      ],
+      [
+       "Desk organizer",
+       "6",
+       "$18"
+      ],
+      [
+       "Whiteboard markers (pack)",
+       "5",
+       "$9"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Brightline Customer Care · To: Ruth Kessler · Date: June 4",
+    "body": "Dear Ms. Kessler,\n\nThank you for your order. Unfortunately, the desk organizers you selected are out of stock until the end of the month. We have removed them from your order, and the rest of your items will be shipped today.\n\nPlease note that, following this change, your order no longer qualifies for free shipping. As a goodwill gesture, however, we have waived the standard delivery charge. If you would still like the organizers, you may reorder them once they are back in stock.\n\nSincerely,\nBrightline Customer Care"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the total value of the items that will be shipped?",
+    "options": [
+     {
+      "t": "$813",
+      "why": "Total initial, organiseurs compris."
+     },
+     {
+      "t": "$705",
+      "ok": true
+     },
+     {
+      "t": "$660",
+      "why": "Oubli des marqueurs."
+     },
+     {
+      "t": "$750",
+      "why": "Seuil de la livraison gratuite."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Recoupement : papier 320 + toner 340 + marqueurs 45 = 705 dollars, les organiseurs (108 dollars) étant retirés."
+   },
+   {
+    "q": "Why does the order no longer qualify for free shipping?",
+    "options": [
+     {
+      "t": "It will be sent by express delivery.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Its value has changed.",
+      "ok": true
+     },
+     {
+      "t": "It was placed too late.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It contains heavy items.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Le retrait des organiseurs modifie le montant de la commande."
+   },
+   {
+    "q": "What did Brightline do for Ms. Kessler?",
+    "options": [
+     {
+      "t": "It sent the organizers separately.",
+      "why": "Ils sont en rupture."
+     },
+     {
+      "t": "It offered a discount on toner.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It did not charge for delivery.",
+      "ok": true
+     },
+     {
+      "t": "It upgraded her to express shipping.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "We have waived the standard delivery charge."
+   }
+  ]
+ },
+ {
+  "id": "p7-013",
+  "part": 7,
+  "format": "double",
+  "tag": "Double passage : recoupement",
+  "vocab": [
+   [
+    "call for speakers",
+    "appel à intervenants"
+   ],
+   [
+    "nonprofit",
+    "à but non lucratif"
+   ],
+   [
+    "to draw on",
+    "s'appuyer sur"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Annonce",
+    "title": "Call for speakers: Urban Mobility Forum 2027 (Copenhagen, September 18-19)",
+    "body": "We invite proposals for 20-minute talks on topics including cycling infrastructure, electric public transport, and data-driven traffic management. Proposals should include a title, a 200-word summary, and a short speaker biography. The deadline is May 31. Selected speakers will receive free registration and two nights of accommodation. Travel costs are not covered, except for speakers from nonprofit organizations."
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Ingrid Solberg, Oslo Cycling Alliance (nonprofit) · To: Forum organizers · Date: May 28",
+    "body": "Dear organizers,\n\nPlease find attached my proposal, \"Winter-Proof Bike Lanes: Lessons from Oslo,\" along with a summary and my biography. My talk would draw on a three-year study our alliance conducted with the city of Oslo.\n\nAs I would be traveling from Norway, I would appreciate confirmation of which expenses would be covered if my proposal is accepted. I would also like to know whether a projector will be available, as my talk includes several short videos.\n\nKind regards,\nIngrid Solberg"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is NOT a required part of a proposal?",
+    "options": [
+     {
+      "t": "A title",
+      "why": "Exigé."
+     },
+     {
+      "t": "A summary",
+      "why": "Exigé."
+     },
+     {
+      "t": "A letter of recommendation",
+      "ok": true
+     },
+     {
+      "t": "A biography",
+      "why": "Exigé."
+     }
+    ],
+    "exp": "Seuls le titre, le résumé et la biographie sont demandés."
+   },
+   {
+    "q": "Which expenses will most likely be covered for Ms. Solberg if she is selected?",
+    "options": [
+     {
+      "t": "Accommodation only",
+      "why": "Elle représente une association à but non lucratif."
+     },
+     {
+      "t": "Registration only",
+      "why": "Idem."
+     },
+     {
+      "t": "Registration, accommodation, and travel",
+      "ok": true
+     },
+     {
+      "t": "Travel only",
+      "why": "L'inscription et l'hébergement sont aussi offerts."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Recoupement : les intervenants d'organisations à but non lucratif voient aussi leur voyage pris en charge."
+   },
+   {
+    "q": "What does Ms. Solberg's talk focus on?",
+    "options": [
+     {
+      "t": "Cycling infrastructure in cold weather",
+      "ok": true
+     },
+     {
+      "t": "Electric buses",
+      "why": "Thème proposé par l'appel, pas le sien."
+     },
+     {
+      "t": "Traffic data",
+      "why": "Idem."
+     },
+     {
+      "t": "Urban parking",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Winter-proof bike lanes."
+   }
+  ]
+ },
+ {
+  "id": "p7-014",
+  "part": 7,
+  "format": "double",
+  "tag": "Double passage : avis client",
+  "vocab": [
+   [
+    "locally sourced",
+    "d'origine locale"
+   ],
+   [
+    "lukewarm",
+    "tiède"
+   ],
+   [
+    "on the bright side",
+    "point positif"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Annonce",
+    "title": "The Copper Kettle: Now Open for Weekend Brunch",
+    "body": "Join us every Saturday and Sunday from 9 A.M. to 2 P.M. for our new brunch menu, featuring locally sourced ingredients. Reservations are recommended for groups of six or more. Live jazz on Sundays from 11 A.M. Children under 10 eat free with each adult entrée."
+   },
+   {
+    "kind": "Avis",
+    "title": "Online review by Marcus Lindell · Rating: 4/5",
+    "body": "My family and I tried the brunch at The Copper Kettle last weekend. The food was outstanding, especially the smoked salmon benedict, and my two kids (ages 7 and 12) enjoyed their pancakes. We hadn't booked, and since there were seven of us, we had to wait almost forty minutes for a table, so learn from my mistake. On the bright side, the music made the wait more pleasant. I'm taking off one star only because the coffee was lukewarm."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is suggested about Mr. Lindell's visit?",
+    "options": [
+     {
+      "t": "It took place on a Saturday.",
+      "why": "La musique jazz n'a lieu que le dimanche."
+     },
+     {
+      "t": "It took place on a Sunday.",
+      "ok": true
+     },
+     {
+      "t": "It lasted until 3 P.M.",
+      "why": "Le brunch finit à 14 h."
+     },
+     {
+      "t": "It took place on a weekday.",
+      "why": "Le brunch n'a lieu que le week-end."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Recoupement : il mentionne la musique, et le jazz n'est joué que le dimanche."
+   },
+   {
+    "q": "What mistake does Mr. Lindell refer to?",
+    "options": [
+     {
+      "t": "Not making a reservation for a large group",
+      "ok": true
+     },
+     {
+      "t": "Ordering the wrong dish",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Arriving after closing time",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Bringing too many children",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Sept personnes, sans réservation : il fallait réserver à partir de six."
+   },
+   {
+    "q": "How many of Mr. Lindell's children most likely ate for free?",
+    "options": [
+     {
+      "t": "None",
+      "why": "Un enfant a moins de 10 ans."
+     },
+     {
+      "t": "One",
+      "ok": true
+     },
+     {
+      "t": "Two",
+      "why": "L'aîné a 12 ans."
+     },
+     {
+      "t": "Three",
+      "why": "Il a deux enfants."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Seul l'enfant de 7 ans remplit la condition des moins de 10 ans."
+   }
+  ]
+ },
+ {
+  "id": "p7-015",
+  "part": 7,
+  "format": "triple",
+  "tag": "Triple passage : recoupement",
+  "vocab": [
+   [
+    "proficiency",
+    "maîtrise"
+   ],
+   [
+    "to wrap up",
+    "terminer"
+   ],
+   [
+    "to brief",
+    "mettre au courant"
+   ],
+   [
+    "a great fit",
+    "parfaitement adapté"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Annonce",
+    "title": "Arden Technologies: Internal Job Posting (Data Analyst, Customer Insights team)",
+    "body": "Requirements: two years at Arden; proficiency in SQL; experience with survey data preferred. Applicants must obtain their current manager's approval before applying. Interviews will take place the week of November 10. Apply via the HR portal by November 1."
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Yusuf Demir · To: Leila Haddad (manager) · Date: October 27",
+    "body": "Hi Leila,\n\nI'd like to apply for the Data Analyst position on the Customer Insights team. As you know, I've been with Arden for almost three years and I've used SQL daily on the logistics dashboard project. I'd be grateful for your approval. I'd also understand if you'd prefer that I wait until the dashboard project wraps up in December.\n\nYusuf"
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Leila Haddad · To: Yusuf Demir · Date: October 28",
+    "body": "Yusuf,\n\nYou have my full support. It's a great fit for you. Don't worry about the dashboard: Ana can take over the remaining tasks, and you can brief her before you move. One suggestion: mention the customer survey you helped analyze last spring. It's exactly the kind of experience they're looking for.\n\nLeila"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is suggested about Mr. Demir?",
+    "options": [
+     {
+      "t": "He meets the minimum time requirement.",
+      "ok": true
+     },
+     {
+      "t": "He has no experience with SQL.",
+      "why": "Il l'utilise quotidiennement."
+     },
+     {
+      "t": "He works on the Customer Insights team.",
+      "why": "Il postule pour y entrer."
+     },
+     {
+      "t": "He applied after the deadline.",
+      "why": "Il écrit le 27 octobre, avant le 1er novembre."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Presque trois ans chez Arden, pour deux ans exigés."
+   },
+   {
+    "q": "Why does Ms. Haddad mention the customer survey?",
+    "options": [
+     {
+      "t": "To ask Mr. Demir to finish it",
+      "why": "Elle date du printemps dernier."
+     },
+     {
+      "t": "To point out experience that the job posting values",
+      "ok": true
+     },
+     {
+      "t": "To assign it to Ana",
+      "why": "C'est le tableau de bord qu'Ana reprendra."
+     },
+     {
+      "t": "To explain a delay",
+      "why": "Non mentionné."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Recoupement : l'annonce précise que l'expérience des données d'enquête est un plus."
+   },
+   {
+    "q": "What will Ana most likely do?",
+    "options": [
+     {
+      "t": "Apply for the same position",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Approve Mr. Demir's application",
+      "why": "C'est Ms. Haddad qui approuve."
+     },
+     {
+      "t": "Complete work on the dashboard project",
+      "ok": true
+     },
+     {
+      "t": "Conduct interviews in November",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Ana can take over the remaining tasks."
+   }
+  ]
+ },
+ {
+  "id": "p7-016",
+  "part": 7,
+  "format": "triple",
+  "tag": "Triple passage : recoupement",
+  "vocab": [
+   [
+    "one-way rental",
+    "location aller simple"
+   ],
+   [
+    "drop-off fee",
+    "frais de restitution"
+   ],
+   [
+    "to seat",
+    "accueillir (en places assises)"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Brochure",
+    "title": "Bellmont Car Rental: Rates (per day)",
+    "body": "Business account holders receive a 10% discount. One-way rentals incur a $40 drop-off fee.",
+    "table": {
+     "head": [
+      "Category",
+      "Example model",
+      "Weekday",
+      "Weekend"
+     ],
+     "rows": [
+      [
+       "Economy",
+       "Kia Rio",
+       "$42",
+       "$55"
+      ],
+      [
+       "Compact",
+       "Toyota Corolla",
+       "$48",
+       "$62"
+      ],
+      [
+       "SUV",
+       "Honda CR-V",
+       "$70",
+       "$88"
+      ],
+      [
+       "Van",
+       "Ford Transit",
+       "$95",
+       "$110"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "Réservation",
+    "title": "Booking confirmation #BR-5521",
+    "body": "Customer: Priya Nair (business account: Halcyon Media) · Vehicle category: SUV · Pick-up: Denver Airport, Tuesday, 9:00 A.M. · Return: Boulder office, Thursday, 6:00 P.M."
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Priya Nair · To: Bellmont Car Rental · Subject: Booking BR-5521",
+    "body": "Hello,\n\nMy team has grown, and I will now be traveling with six colleagues instead of three. Could you please change my booking to a vehicle that seats eight? All other details remain the same. I also wanted to confirm that the corporate discount still applies after the change.\n\nThank you,\nPriya Nair"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is indicated about Ms. Nair's original booking?",
+    "options": [
+     {
+      "t": "It includes an additional fee.",
+      "ok": true
+     },
+     {
+      "t": "It is for a weekend.",
+      "why": "Du mardi au jeudi : semaine."
+     },
+     {
+      "t": "It was made without a discount.",
+      "why": "Elle a un compte entreprise."
+     },
+     {
+      "t": "It is for an economy car.",
+      "why": "Catégorie SUV."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Recoupement : prise à l'aéroport de Denver, retour au bureau de Boulder : location aller simple, donc frais de 40 dollars."
+   },
+   {
+    "q": "What vehicle category will Ms. Nair most likely be given?",
+    "options": [
+     {
+      "t": "Compact",
+      "why": "Trop petit."
+     },
+     {
+      "t": "SUV",
+      "why": "Catégorie initiale, insuffisante pour sept personnes."
+     },
+     {
+      "t": "Van",
+      "ok": true
+     },
+     {
+      "t": "Economy",
+      "why": "Trop petit."
+     }
+    ],
+    "exp": "Sept personnes au total : seul le van convient."
+   },
+   {
+    "q": "What is the daily rate for her new vehicle before the discount?",
+    "options": [
+     {
+      "t": "$70",
+      "why": "Tarif semaine du SUV."
+     },
+     {
+      "t": "$95",
+      "ok": true
+     },
+     {
+      "t": "$110",
+      "why": "Tarif week-end."
+     },
+     {
+      "t": "$88",
+      "why": "Tarif week-end du SUV."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Van en semaine : 95 dollars par jour."
+   }
+  ]
+ },
+ {
+  "id": "p7-017",
+  "part": 7,
+  "format": "triple",
+  "tag": "Triple passage : planning",
+  "vocab": [
+   [
+    "patron",
+    "usager"
+   ],
+   [
+    "to reach capacity",
+    "être complet"
+   ],
+   [
+    "signed copy",
+    "exemplaire dédicacé"
+   ]
+  ],
+  "passages": [
+   {
+    "kind": "Programme",
+    "title": "Westgate Library: Author Talks, Autumn Series (Main Hall, 7 P.M.)",
+    "body": "Admission is free, but seating is limited to 120. Signed copies are sold after each talk.",
+    "table": {
+     "head": [
+      "Date",
+      "Author",
+      "Book"
+     ],
+     "rows": [
+      [
+       "Oct 2",
+       "Nadia Brooks",
+       "The Quiet Harbor"
+      ],
+      [
+       "Oct 16",
+       "Samuel Ortega",
+       "Iron Roads"
+      ],
+      [
+       "Oct 30",
+       "Mei-Lin Ross",
+       "Counting Stars"
+      ],
+      [
+       "Nov 13",
+       "James Adeyemi",
+       "Market Days"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "E-mail",
+    "title": "From: Westgate Library Events · To: Mailing list · Date: October 20",
+    "body": "Dear patrons,\n\nDue to a family emergency, Ms. Ross is unable to join us on her scheduled date. We are delighted to announce that she will instead give her talk on November 27. Mr. Adeyemi's talk is unaffected. Because of high demand for the October 16 event, which reached capacity, we will move all remaining talks to the larger Garden Pavilion, which seats 250."
+   },
+   {
+    "kind": "Formulaire",
+    "title": "Registration form",
+    "body": "Name: Carla Benson · Number of seats: 3 · Event: Counting Stars talk · Comments: My book club is reading this novel. Will we be able to buy signed copies?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is indicated about the October 16 talk?",
+    "options": [
+     {
+      "t": "It was canceled.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "All seats were taken.",
+      "ok": true
+     },
+     {
+      "t": "It was moved to the Garden Pavilion.",
+      "why": "Le déménagement concerne les conférences restantes."
+     },
+     {
+      "t": "It was given by Ms. Ross.",
+      "why": "Mr. Ortega."
+     }
+    ],
+    "exp": "Which reached capacity."
+   },
+   {
+    "q": "When will Ms. Benson most likely attend a talk?",
+    "options": [
+     {
+      "t": "October 30",
+      "why": "Date initiale, annulée."
+     },
+     {
+      "t": "November 13",
+      "why": "Conférence d'Adeyemi."
+     },
+     {
+      "t": "November 27",
+      "ok": true
+     },
+     {
+      "t": "October 16",
+      "why": "Ortega."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Recoupement : Counting Stars est le livre de Ms. Ross, reportée au 27 novembre."
+   },
+   {
+    "q": "Where will Ms. Benson's event take place?",
+    "options": [
+     {
+      "t": "In the Main Hall",
+      "why": "Lieu initial, changé."
+     },
+     {
+      "t": "In the Garden Pavilion",
+      "ok": true
+     },
+     {
+      "t": "At a bookstore",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "At the author's home",
+      "why": "Non mentionné."
+     }
+    ],
+    "tag": "Recoupement",
+    "exp": "Toutes les conférences restantes déménagent au Garden Pavilion."
+   }
+  ]
+ }
+]

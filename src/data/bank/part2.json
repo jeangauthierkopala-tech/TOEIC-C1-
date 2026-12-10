@@ -1,0 +1,1938 @@
+[
+ {
+  "id": "p2-001",
+  "part": 2,
+  "tag": "Réponse indirecte",
+  "script": [
+   {
+    "s": "W",
+    "t": "Who's going to take over the Henderson account now that Paul has left?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Management hasn't decided yet.",
+      "ok": true
+     },
+     {
+      "t": "He left around five o'clock.",
+      "why": "Reprend « left » dans le sens « quitter le bureau » au lieu de « quitter l'entreprise »."
+     },
+     {
+      "t": "The account balance is in the report.",
+      "why": "Répétition du mot « account » avec un autre sens (solde bancaire) : piège de répétition."
+     }
+    ],
+    "exp": "À une question en Who, la réponse C1 typique n'est pas un nom mais une esquive plausible : « personne n'a encore décidé »."
+   }
+  ],
+  "vocab": [
+   [
+    "to take over",
+    "reprendre (un dossier, un poste)"
+   ],
+   [
+    "account",
+    "client, compte client"
+   ]
+  ]
+ },
+ {
+  "id": "p2-002",
+  "part": 2,
+  "tag": "Question négative",
+  "script": [
+   {
+    "s": "M",
+    "t": "Shouldn't we have received the revised contract by now?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Legal is still reviewing a few clauses.",
+      "ok": true
+     },
+     {
+      "t": "The contractor arrived early.",
+      "why": "Paronyme : contract / contractor (entrepreneur)."
+     },
+     {
+      "t": "By the end of last year.",
+      "why": "Répondrait à « When », et le passé lointain est incohérent avec « by now »."
+     }
+    ],
+    "exp": "La réponse explique le retard sans dire oui ou non : c'est la stratégie la plus fréquente face à une question négative."
+   }
+  ],
+  "vocab": [
+   [
+    "revised",
+    "révisé, modifié"
+   ],
+   [
+    "Legal (department)",
+    "le service juridique"
+   ],
+   [
+    "clause",
+    "clause"
+   ]
+  ]
+ },
+ {
+  "id": "p2-003",
+  "part": 2,
+  "tag": "Question alternative",
+  "script": [
+   {
+    "s": "W",
+    "t": "Would you rather present the figures yourself or have Ms. Tanaka do it?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Yes, I'd like that.",
+      "why": "On ne répond pas par Yes/No à une question alternative (A or B)."
+     },
+     {
+      "t": "She knows them better than I do.",
+      "ok": true
+     },
+     {
+      "t": "It's a lovely present, thank you.",
+      "why": "Homonyme : present (présenter) / present (cadeau)."
+     }
+    ],
+    "exp": "Le choix est fait implicitement : « elle les connaît mieux que moi » signifie « qu'elle s'en charge »."
+   }
+  ],
+  "vocab": [
+   [
+    "would rather",
+    "préférer"
+   ],
+   [
+    "figures",
+    "chiffres"
+   ],
+   [
+    "to have someone do something",
+    "faire faire quelque chose à quelqu'un"
+   ]
+  ]
+ },
+ {
+  "id": "p2-004",
+  "part": 2,
+  "tag": "Affirmation + question",
+  "script": [
+   {
+    "s": "M",
+    "t": "The shipment from Rotterdam has been held up at customs again."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Do we know which documents are missing?",
+      "ok": true
+     },
+     {
+      "t": "Hold it up a little higher, please.",
+      "why": "« Hold up » au sens littéral (lever) au lieu de « retenir, bloquer »."
+     },
+     {
+      "t": "Customers seem satisfied.",
+      "why": "Paronyme : customs (douane) / customers (clients)."
+     }
+    ],
+    "exp": "Une affirmation appelle souvent une réaction sous forme de question pertinente : ici, chercher la cause du blocage."
+   }
+  ],
+  "vocab": [
+   [
+    "to be held up",
+    "être retenu, bloqué"
+   ],
+   [
+    "customs",
+    "la douane"
+   ],
+   [
+    "shipment",
+    "cargaison, envoi"
+   ]
+  ]
+ },
+ {
+  "id": "p2-005",
+  "part": 2,
+  "tag": "Suggestion (Why don't we)",
+  "script": [
+   {
+    "s": "W",
+    "t": "Why don't we postpone the launch until the beta testing is complete?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Because it launched in March.",
+      "why": "« Why don't we » est une suggestion, pas une demande de cause : « Because » est le piège classique."
+     },
+     {
+      "t": "The client's deadline is non-negotiable, I'm afraid.",
+      "ok": true
+     },
+     {
+      "t": "The lunch menu looks great.",
+      "why": "Paronyme : launch / lunch."
+     }
+    ],
+    "exp": "La réponse rejette poliment la suggestion en donnant une contrainte."
+   }
+  ],
+  "vocab": [
+   [
+    "to postpone",
+    "reporter"
+   ],
+   [
+    "launch",
+    "lancement"
+   ],
+   [
+    "non-negotiable",
+    "non négociable"
+   ]
+  ]
+ },
+ {
+  "id": "p2-006",
+  "part": 2,
+  "tag": "Question négative",
+  "script": [
+   {
+    "s": "M",
+    "t": "Hasn't the quarterly audit been scheduled yet?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "It was moved to the second week of May.",
+      "ok": true
+     },
+     {
+      "t": "The auditorium seats three hundred.",
+      "why": "Paronyme : audit / auditorium."
+     },
+     {
+      "t": "Quarterly, I believe.",
+      "why": "Répétition du mot de la question ; répondrait à « How often »."
+     }
+    ],
+    "exp": "La réponse confirme implicitement que l'audit est planifié en donnant sa nouvelle date."
+   }
+  ],
+  "vocab": [
+   [
+    "audit",
+    "audit, contrôle des comptes"
+   ],
+   [
+    "quarterly",
+    "trimestriel"
+   ],
+   [
+    "to schedule",
+    "planifier"
+   ]
+  ]
+ },
+ {
+  "id": "p2-007",
+  "part": 2,
+  "tag": "Offre",
+  "script": [
+   {
+    "s": "W",
+    "t": "I can forward you the minutes from yesterday's meeting if you missed it."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "It lasted about ninety minutes.",
+      "why": "Polysémie : minutes (compte rendu) / minutes (durée)."
+     },
+     {
+      "t": "Go forward, then turn left.",
+      "why": "« Forward » au sens de direction, pas de transfert d'e-mail."
+     },
+     {
+      "t": "That would be really helpful.",
+      "ok": true
+     }
+    ],
+    "exp": "Une offre appelle une acceptation ou un refus poli : « That would be helpful » est l'acceptation type."
+   }
+  ],
+  "vocab": [
+   [
+    "minutes",
+    "procès-verbal, compte rendu"
+   ],
+   [
+    "to forward",
+    "transférer (un e-mail)"
+   ]
+  ]
+ },
+ {
+  "id": "p2-008",
+  "part": 2,
+  "tag": "Question en Which",
+  "script": [
+   {
+    "s": "M",
+    "t": "Which supplier did we end up going with for the packaging?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Packing should take about two hours.",
+      "why": "Paronyme : packaging (emballage) / packing (préparation des colis)."
+     },
+     {
+      "t": "The one that offered the shortest lead time.",
+      "ok": true
+     },
+     {
+      "t": "Yes, I'll go with you.",
+      "why": "Question ouverte en Which : pas de Yes/No. Et « go with » est repris au sens « accompagner »."
+     }
+    ],
+    "exp": "« The one that… » identifie le fournisseur par une caractéristique : réponse indirecte mais complète."
+   }
+  ],
+  "vocab": [
+   [
+    "to end up doing",
+    "finir par faire"
+   ],
+   [
+    "to go with (a supplier)",
+    "choisir (un fournisseur)"
+   ],
+   [
+    "lead time",
+    "délai de livraison"
+   ]
+  ]
+ },
+ {
+  "id": "p2-009",
+  "part": 2,
+  "tag": "Réponse indirecte",
+  "script": [
+   {
+    "s": "W",
+    "t": "When are the new hires supposed to start?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Human Resources is still finalizing their contracts.",
+      "ok": true
+     },
+     {
+      "t": "They were hired last spring.",
+      "why": "Reprend hire au passé et répond à côté."
+     },
+     {
+      "t": "At the main entrance.",
+      "why": "Répond à Where, pas à When."
+     }
+    ],
+    "exp": "Une esquive plausible (les contrats ne sont pas prêts) répond implicitement : la date n'est pas fixée."
+   }
+  ],
+  "vocab": [
+   [
+    "new hire",
+    "nouvelle recrue"
+   ],
+   [
+    "to finalize",
+    "finaliser"
+   ]
+  ]
+ },
+ {
+  "id": "p2-010",
+  "part": 2,
+  "tag": "Question en Where",
+  "script": [
+   {
+    "s": "M",
+    "t": "Where can I find the updated price list?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Marta just e-mailed it to everyone.",
+      "ok": true
+     },
+     {
+      "t": "The prices went up in May.",
+      "why": "Reprend price avec une information hors sujet."
+     },
+     {
+      "t": "I'd find it hard to believe.",
+      "why": "Reprend find au sens figuré."
+     }
+    ],
+    "exp": "Répondre en indiquant une source (un e-mail) plutôt qu'un lieu est une réponse C1 typique."
+   }
+  ],
+  "vocab": [
+   [
+    "price list",
+    "liste de prix, tarifs"
+   ]
+  ]
+ },
+ {
+  "id": "p2-011",
+  "part": 2,
+  "tag": "Question en Why",
+  "script": [
+   {
+    "s": "W",
+    "t": "Why was the client dinner moved to Thursday?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "The CEO's flight was rescheduled.",
+      "ok": true
+     },
+     {
+      "t": "At the Italian place downtown.",
+      "why": "Répond à Where."
+     },
+     {
+      "t": "Thanks, I'm already full.",
+      "why": "Associe dinner et manger : piège lexical."
+     }
+    ],
+    "exp": "Une cause concrète (le vol du PDG) répond directement au Why."
+   }
+  ],
+  "vocab": [
+   [
+    "to reschedule",
+    "reprogrammer"
+   ]
+  ]
+ },
+ {
+  "id": "p2-012",
+  "part": 2,
+  "tag": "Question en How",
+  "script": [
+   {
+    "s": "M",
+    "t": "How did the negotiations with the supplier go?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Better than we expected, actually.",
+      "ok": true
+     },
+     {
+      "t": "By train, mostly.",
+      "why": "How au sens du moyen de transport."
+     },
+     {
+      "t": "The supplies are in the storeroom.",
+      "why": "Paronyme supplier / supplies."
+     }
+    ],
+    "exp": "How did it go appelle une appréciation."
+   }
+  ],
+  "vocab": [
+   [
+    "supplier",
+    "fournisseur"
+   ],
+   [
+    "supplies",
+    "fournitures"
+   ]
+  ]
+ },
+ {
+  "id": "p2-013",
+  "part": 2,
+  "tag": "Question tag",
+  "script": [
+   {
+    "s": "W",
+    "t": "You've reviewed the quarterly forecast, haven't you?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "I'm halfway through it.",
+      "ok": true
+     },
+     {
+      "t": "It's forecast to rain tomorrow.",
+      "why": "Polysémie : forecast (prévision financière / météo)."
+     },
+     {
+      "t": "Every quarter, yes.",
+      "why": "Répète quarterly sans répondre."
+     }
+    ],
+    "exp": "Réponse nuancée ni oui ni non : j'en suis à la moitié."
+   }
+  ],
+  "vocab": [
+   [
+    "forecast",
+    "prévisions"
+   ],
+   [
+    "halfway through",
+    "à mi-chemin"
+   ]
+  ]
+ },
+ {
+  "id": "p2-014",
+  "part": 2,
+  "tag": "Suggestion",
+  "script": [
+   {
+    "s": "M",
+    "t": "Why don't we ask the design team for input?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "They're swamped with the rebrand this week.",
+      "ok": true
+     },
+     {
+      "t": "Because the input was incorrect.",
+      "why": "Because est le piège typique face à une suggestion."
+     },
+     {
+      "t": "The team won the design award.",
+      "why": "Répète team et design."
+     }
+    ],
+    "exp": "Refus implicite de la suggestion avec une raison."
+   }
+  ],
+  "vocab": [
+   [
+    "swamped",
+    "débordé"
+   ],
+   [
+    "input",
+    "avis, contribution"
+   ]
+  ]
+ },
+ {
+  "id": "p2-015",
+  "part": 2,
+  "tag": "Demande polie",
+  "script": [
+   {
+    "s": "W",
+    "t": "Could you cover the front desk while I'm at lunch?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Sure, just let me save this file first.",
+      "ok": true
+     },
+     {
+      "t": "The desk was delivered yesterday.",
+      "why": "Répète desk."
+     },
+     {
+      "t": "I usually have a sandwich.",
+      "why": "Associe lunch à un sujet hors propos."
+     }
+    ],
+    "exp": "Acceptation avec une condition : réponse naturelle et fréquente."
+   }
+  ],
+  "vocab": [
+   [
+    "to cover",
+    "remplacer, assurer"
+   ]
+  ]
+ },
+ {
+  "id": "p2-016",
+  "part": 2,
+  "tag": "Question alternative",
+  "script": [
+   {
+    "s": "M",
+    "t": "Should we hold the training session in person or online?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Half the team works remotely, so online makes sense.",
+      "ok": true
+     },
+     {
+      "t": "Yes, we should.",
+      "why": "Pas de oui/non à une question alternative."
+     },
+     {
+      "t": "I'll hold the door for you.",
+      "why": "Hold au sens de tenir."
+     }
+    ],
+    "exp": "Le choix est fait et justifié."
+   }
+  ],
+  "vocab": [
+   [
+    "remotely",
+    "à distance"
+   ],
+   [
+    "to hold a session",
+    "organiser une session"
+   ]
+  ]
+ },
+ {
+  "id": "p2-017",
+  "part": 2,
+  "tag": "Question en Who",
+  "script": [
+   {
+    "s": "W",
+    "t": "Who's in charge of approving travel expenses?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "It depends on the amount.",
+      "ok": true
+     },
+     {
+      "t": "I traveled there last year.",
+      "why": "Reprend travel."
+     },
+     {
+      "t": "Yes, they're quite expensive.",
+      "why": "Paronyme expenses / expensive, et Yes impossible."
+     }
+    ],
+    "exp": "Réponse conditionnelle : à C1, la réponse attendue n'est pas toujours un nom."
+   }
+  ],
+  "vocab": [
+   [
+    "travel expenses",
+    "frais de déplacement"
+   ],
+   [
+    "to approve",
+    "approuver"
+   ]
+  ]
+ },
+ {
+  "id": "p2-018",
+  "part": 2,
+  "tag": "Affirmation",
+  "script": [
+   {
+    "s": "M",
+    "t": "The elevator on the east side is out of order again."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "I'll call maintenance right away.",
+      "ok": true
+     },
+     {
+      "t": "Please put them in alphabetical order.",
+      "why": "Order au sens d'ordre de classement."
+     },
+     {
+      "t": "The east coast office is larger.",
+      "why": "Répète east."
+     }
+    ],
+    "exp": "Réaction pertinente à un constat : proposer une action."
+   }
+  ],
+  "vocab": [
+   [
+    "out of order",
+    "en panne"
+   ],
+   [
+    "maintenance",
+    "service d'entretien"
+   ]
+  ]
+ },
+ {
+  "id": "p2-019",
+  "part": 2,
+  "tag": "Question négative",
+  "script": [
+   {
+    "s": "W",
+    "t": "Didn't Mr. Patel approve the budget yesterday?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Only part of it.",
+      "ok": true
+     },
+     {
+      "t": "He's a very patient man.",
+      "why": "Paronyme Patel / patient."
+     },
+     {
+      "t": "The budget meeting is on Monday.",
+      "why": "Information hors sujet."
+     }
+    ],
+    "exp": "Réponse partielle et précise à une question négative."
+   }
+  ],
+  "vocab": [
+   [
+    "to approve",
+    "approuver"
+   ]
+  ]
+ },
+ {
+  "id": "p2-020",
+  "part": 2,
+  "tag": "Question en When",
+  "script": [
+   {
+    "s": "M",
+    "t": "When will the renovation work be completed?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "The contractor hasn't given us a date.",
+      "ok": true
+     },
+     {
+      "t": "It's very complete, thanks.",
+      "why": "Paronyme completed / complete."
+     },
+     {
+      "t": "On the third floor.",
+      "why": "Répond à Where."
+     }
+    ],
+    "exp": "Esquive par manque d'information : très fréquent en Part 2."
+   }
+  ],
+  "vocab": [
+   [
+    "contractor",
+    "entrepreneur"
+   ]
+  ]
+ },
+ {
+  "id": "p2-021",
+  "part": 2,
+  "tag": "Offre",
+  "script": [
+   {
+    "s": "W",
+    "t": "Would you like me to book a meeting room for the interviews?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Ms. Lee already reserved one.",
+      "ok": true
+     },
+     {
+      "t": "I've read that book.",
+      "why": "Polysémie : book (réserver / livre)."
+     },
+     {
+      "t": "About ten candidates.",
+      "why": "Répond à How many."
+     }
+    ],
+    "exp": "La réponse indique que c'est inutile, sans dire non."
+   }
+  ],
+  "vocab": [
+   [
+    "to book",
+    "réserver"
+   ],
+   [
+    "candidate",
+    "candidat"
+   ]
+  ]
+ },
+ {
+  "id": "p2-022",
+  "part": 2,
+  "tag": "Question en Which",
+  "script": [
+   {
+    "s": "M",
+    "t": "Which of these logos do you prefer?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Neither really stands out.",
+      "ok": true
+     },
+     {
+      "t": "The logo was printed in blue.",
+      "why": "Répète logo sans répondre."
+     },
+     {
+      "t": "I prefer to walk.",
+      "why": "Reprend prefer hors contexte."
+     }
+    ],
+    "exp": "Neither = aucun des deux : rejeter toutes les options est une réponse valable."
+   }
+  ],
+  "vocab": [
+   [
+    "to stand out",
+    "se démarquer"
+   ]
+  ]
+ },
+ {
+  "id": "p2-023",
+  "part": 2,
+  "tag": "Question en How long",
+  "script": [
+   {
+    "s": "W",
+    "t": "How long has the store been closed for renovations?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Since the beginning of the month.",
+      "ok": true
+     },
+     {
+      "t": "About twelve meters.",
+      "why": "Long au sens de longueur."
+     },
+     {
+      "t": "It closes at nine.",
+      "why": "Heure de fermeture et non durée."
+     }
+    ],
+    "exp": "How long + present perfect appelle une durée ou un point de départ (since)."
+   }
+  ],
+  "vocab": [
+   [
+    "renovation",
+    "rénovation"
+   ]
+  ]
+ },
+ {
+  "id": "p2-024",
+  "part": 2,
+  "tag": "Question en How much",
+  "script": [
+   {
+    "s": "M",
+    "t": "How much will it cost to upgrade the software?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "The vendor is sending a quote this afternoon.",
+      "ok": true
+     },
+     {
+      "t": "It's much softer now.",
+      "why": "Paronyme software / softer."
+     },
+     {
+      "t": "Twice a year.",
+      "why": "Répond à How often."
+     }
+    ],
+    "exp": "Pas de chiffre mais une source d'information : réponse indirecte."
+   }
+  ],
+  "vocab": [
+   [
+    "vendor",
+    "fournisseur"
+   ],
+   [
+    "quote",
+    "devis"
+   ]
+  ]
+ },
+ {
+  "id": "p2-025",
+  "part": 2,
+  "tag": "Affirmation",
+  "script": [
+   {
+    "s": "W",
+    "t": "I don't think the shipment will arrive before the trade show."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Then we'd better bring samples from the office.",
+      "ok": true
+     },
+     {
+      "t": "The show was a great success.",
+      "why": "Répète show avec un temps incompatible."
+     },
+     {
+      "t": "It shipped from Busan.",
+      "why": "Répète ship sans réagir au problème."
+     }
+    ],
+    "exp": "Réaction logique : une solution de repli."
+   }
+  ],
+  "vocab": [
+   [
+    "sample",
+    "échantillon"
+   ],
+   [
+    "trade show",
+    "salon professionnel"
+   ]
+  ]
+ },
+ {
+  "id": "p2-026",
+  "part": 2,
+  "tag": "Question indirecte",
+  "script": [
+   {
+    "s": "M",
+    "t": "Do you know if the parking garage is open on weekends?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Only on Saturdays.",
+      "ok": true
+     },
+     {
+      "t": "Yes, I parked there.",
+      "why": "Le Yes reprend la forme mais ne répond pas à la question."
+     },
+     {
+      "t": "It's a large garage.",
+      "why": "Répète garage."
+     }
+    ],
+    "exp": "Do you know if appelle l'information elle-même, pas oui ou non."
+   }
+  ],
+  "vocab": [
+   [
+    "parking garage",
+    "parking couvert"
+   ]
+  ]
+ },
+ {
+  "id": "p2-027",
+  "part": 2,
+  "tag": "Question en Why",
+  "script": [
+   {
+    "s": "W",
+    "t": "Why are there so many boxes in the hallway?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "We're moving to the fifth floor tomorrow.",
+      "ok": true
+     },
+     {
+      "t": "Yes, there are plenty.",
+      "why": "Yes impossible avec Why."
+     },
+     {
+      "t": "In the hallway closet.",
+      "why": "Répète hallway."
+     }
+    ],
+    "exp": "Cause directe et plausible."
+   }
+  ],
+  "vocab": [
+   [
+    "hallway",
+    "couloir"
+   ]
+  ]
+ },
+ {
+  "id": "p2-028",
+  "part": 2,
+  "tag": "Demande",
+  "script": [
+   {
+    "s": "M",
+    "t": "Can you send me the slides before the meeting?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "I'm still making a few changes.",
+      "ok": true
+     },
+     {
+      "t": "The slide in the park is new.",
+      "why": "Polysémie slide (diapositive / toboggan)."
+     },
+     {
+      "t": "It's in Meeting Room B.",
+      "why": "Répète meeting."
+     }
+    ],
+    "exp": "Réponse qui signale un délai sans refuser."
+   }
+  ],
+  "vocab": [
+   [
+    "slide",
+    "diapositive"
+   ]
+  ]
+ },
+ {
+  "id": "p2-029",
+  "part": 2,
+  "tag": "Question négative",
+  "script": [
+   {
+    "s": "W",
+    "t": "Isn't the conference in Lisbon this year?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "It was moved to Porto at the last minute.",
+      "ok": true
+     },
+     {
+      "t": "I've never been to a conference.",
+      "why": "Répète conference hors sujet."
+     },
+     {
+      "t": "Yes, last year was great.",
+      "why": "Yes puis contradiction temporelle."
+     }
+    ],
+    "exp": "Correction de l'information présupposée par la question."
+   }
+  ],
+  "vocab": [
+   [
+    "at the last minute",
+    "au dernier moment"
+   ]
+  ]
+ },
+ {
+  "id": "p2-030",
+  "part": 2,
+  "tag": "Question en What",
+  "script": [
+   {
+    "s": "M",
+    "t": "What time does the keynote begin?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Check the program on the app.",
+      "ok": true
+     },
+     {
+      "t": "It's the key to the office.",
+      "why": "Paronyme keynote / key."
+     },
+     {
+      "t": "About an hour long.",
+      "why": "Répond à How long."
+     }
+    ],
+    "exp": "Renvoyer à une source est une réponse indirecte acceptable."
+   }
+  ],
+  "vocab": [
+   [
+    "keynote",
+    "discours d'ouverture"
+   ]
+  ]
+ },
+ {
+  "id": "p2-031",
+  "part": 2,
+  "tag": "Affirmation",
+  "script": [
+   {
+    "s": "W",
+    "t": "The new hire seems to be settling in well."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Yes, the team really likes her.",
+      "ok": true
+     },
+     {
+      "t": "We settled the bill already.",
+      "why": "Polysémie settle (s'installer / régler)."
+     },
+     {
+      "t": "I'll hire a car.",
+      "why": "Répète hire."
+     }
+    ],
+    "exp": "Réaction d'accord qui développe l'affirmation."
+   }
+  ],
+  "vocab": [
+   [
+    "to settle in",
+    "s'adapter, s'installer"
+   ]
+  ]
+ },
+ {
+  "id": "p2-032",
+  "part": 2,
+  "tag": "Question alternative",
+  "script": [
+   {
+    "s": "M",
+    "t": "Do you want the report printed or sent electronically?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A PDF would be fine.",
+      "ok": true
+     },
+     {
+      "t": "Yes, please.",
+      "why": "Pas de oui/non à une question alternative."
+     },
+     {
+      "t": "It's an electric car.",
+      "why": "Paronyme electronically / electric."
+     }
+    ],
+    "exp": "PDF = choix de l'envoi électronique, exprimé indirectement."
+   }
+  ],
+  "vocab": [
+   [
+    "electronically",
+    "par voie électronique"
+   ]
+  ]
+ },
+ {
+  "id": "p2-033",
+  "part": 2,
+  "tag": "Question en Who",
+  "script": [
+   {
+    "s": "W",
+    "t": "Who's going to lead the training for the new interns?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Whoever is less busy next week.",
+      "ok": true
+     },
+     {
+      "t": "The interns arrive Monday.",
+      "why": "Répète interns."
+     },
+     {
+      "t": "It's made of lead.",
+      "why": "Polysémie lead (diriger / plomb)."
+     }
+    ],
+    "exp": "Réponse indéfinie (whoever) : la personne n'est pas encore choisie."
+   }
+  ],
+  "vocab": [
+   [
+    "intern",
+    "stagiaire"
+   ],
+   [
+    "whoever",
+    "quiconque"
+   ]
+  ]
+ },
+ {
+  "id": "p2-034",
+  "part": 2,
+  "tag": "Suggestion",
+  "script": [
+   {
+    "s": "M",
+    "t": "Let's take a short break before we discuss the budget."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Good idea, I need some coffee.",
+      "ok": true
+     },
+     {
+      "t": "It broke last week.",
+      "why": "Paronyme break / broke."
+     },
+     {
+      "t": "The budget was approved.",
+      "why": "Information hors sujet."
+     }
+    ],
+    "exp": "Acceptation d'une suggestion."
+   }
+  ],
+  "vocab": [
+   [
+    "break",
+    "pause"
+   ]
+  ]
+ },
+ {
+  "id": "p2-035",
+  "part": 2,
+  "tag": "Question en Where",
+  "script": [
+   {
+    "s": "W",
+    "t": "Where did you put the signed contracts?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "They're in the top drawer of my desk.",
+      "ok": true
+     },
+     {
+      "t": "I signed up for the course.",
+      "why": "Reprend sign avec un autre sens."
+     },
+     {
+      "t": "Around noon.",
+      "why": "Répond à When."
+     }
+    ],
+    "exp": "Réponse directe et précise."
+   }
+  ],
+  "vocab": [
+   [
+    "drawer",
+    "tiroir"
+   ],
+   [
+    "to sign up",
+    "s'inscrire"
+   ]
+  ]
+ },
+ {
+  "id": "p2-036",
+  "part": 2,
+  "tag": "Question en How often",
+  "script": [
+   {
+    "s": "M",
+    "t": "How often do you update the inventory records?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Every Friday afternoon.",
+      "ok": true
+     },
+     {
+      "t": "About fifty items.",
+      "why": "Répond à How many."
+     },
+     {
+      "t": "It's recorded in the system.",
+      "why": "Répète record."
+     }
+    ],
+    "exp": "How often appelle une fréquence."
+   }
+  ],
+  "vocab": [
+   [
+    "inventory records",
+    "registre des stocks"
+   ]
+  ]
+ },
+ {
+  "id": "p2-037",
+  "part": 2,
+  "tag": "Demande polie",
+  "script": [
+   {
+    "s": "W",
+    "t": "Would you mind closing the window?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Not at all.",
+      "ok": true
+     },
+     {
+      "t": "It's a window seat.",
+      "why": "Répète window."
+     },
+     {
+      "t": "My mind is made up.",
+      "why": "Reprend mind au sens d'esprit."
+     }
+    ],
+    "exp": "Would you mind…? Not at all = j'accepte. Piège : répondre Yes signifierait que cela dérange."
+   }
+  ],
+  "vocab": [
+   [
+    "would you mind",
+    "cela vous dérangerait-il"
+   ]
+  ]
+ },
+ {
+  "id": "p2-038",
+  "part": 2,
+  "tag": "Affirmation",
+  "script": [
+   {
+    "s": "M",
+    "t": "Our biggest competitor just lowered its prices."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "We should review our pricing strategy, then.",
+      "ok": true
+     },
+     {
+      "t": "The price tag is missing.",
+      "why": "Répète price."
+     },
+     {
+      "t": "He's the lowest bidder.",
+      "why": "Associe lower à lowest bidder."
+     }
+    ],
+    "exp": "Réaction stratégique pertinente."
+   }
+  ],
+  "vocab": [
+   [
+    "competitor",
+    "concurrent"
+   ],
+   [
+    "pricing strategy",
+    "stratégie tarifaire"
+   ]
+  ]
+ },
+ {
+  "id": "p2-039",
+  "part": 2,
+  "tag": "Question tag",
+  "script": [
+   {
+    "s": "W",
+    "t": "The deadline for the proposal is Friday, isn't it?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "It's been extended to Monday.",
+      "ok": true
+     },
+     {
+      "t": "It's a very dead line of business.",
+      "why": "Jeu de mots sur deadline."
+     },
+     {
+      "t": "Yes, I proposed it.",
+      "why": "Répète propose."
+     }
+    ],
+    "exp": "La réponse corrige l'information."
+   }
+  ],
+  "vocab": [
+   [
+    "deadline",
+    "date limite"
+   ],
+   [
+    "to extend",
+    "prolonger"
+   ]
+  ]
+ },
+ {
+  "id": "p2-040",
+  "part": 2,
+  "tag": "Question en Why",
+  "script": [
+   {
+    "s": "M",
+    "t": "Why hasn't the invoice been paid yet?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "It's waiting for the director's signature.",
+      "ok": true
+     },
+     {
+      "t": "I paid for lunch.",
+      "why": "Répète pay."
+     },
+     {
+      "t": "In voice mail.",
+      "why": "Paronyme invoice / in voice."
+     }
+    ],
+    "exp": "Cause directe d'un retard."
+   }
+  ],
+  "vocab": [
+   [
+    "invoice",
+    "facture"
+   ]
+  ]
+ },
+ {
+  "id": "p2-041",
+  "part": 2,
+  "tag": "Question négative",
+  "script": [
+   {
+    "s": "W",
+    "t": "Shouldn't we confirm the hotel booking?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "I did that this morning.",
+      "ok": true
+     },
+     {
+      "t": "The hotel has a pool.",
+      "why": "Information hors sujet."
+     },
+     {
+      "t": "We should go to bed.",
+      "why": "Associe hôtel et dormir."
+     }
+    ],
+    "exp": "Réponse qui rend la question sans objet."
+   }
+  ],
+  "vocab": [
+   [
+    "booking",
+    "réservation"
+   ]
+  ]
+ },
+ {
+  "id": "p2-042",
+  "part": 2,
+  "tag": "Question en How",
+  "script": [
+   {
+    "s": "M",
+    "t": "How are we going to get to the airport?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "The company is sending a car.",
+      "ok": true
+     },
+     {
+      "t": "At six thirty.",
+      "why": "Répond à When."
+     },
+     {
+      "t": "I'm going there next year.",
+      "why": "Reprend going."
+     }
+    ],
+    "exp": "Moyen de transport donné indirectement."
+   }
+  ],
+  "vocab": [
+   [
+    "to send a car",
+    "envoyer une voiture"
+   ]
+  ]
+ },
+ {
+  "id": "p2-043",
+  "part": 2,
+  "tag": "Demande",
+  "script": [
+   {
+    "s": "W",
+    "t": "Can I borrow your charger for a moment?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "It's in the side pocket of my bag.",
+      "ok": true
+     },
+     {
+      "t": "They charged me twice.",
+      "why": "Polysémie charge (recharger / facturer)."
+     },
+     {
+      "t": "A moment of silence.",
+      "why": "Répète moment."
+     }
+    ],
+    "exp": "Accord implicite : il indique où le trouver."
+   }
+  ],
+  "vocab": [
+   [
+    "charger",
+    "chargeur"
+   ],
+   [
+    "to charge",
+    "facturer"
+   ]
+  ]
+ },
+ {
+  "id": "p2-044",
+  "part": 2,
+  "tag": "Question en When",
+  "script": [
+   {
+    "s": "M",
+    "t": "When did you last back up the files?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "The system does it automatically every night.",
+      "ok": true
+     },
+     {
+      "t": "I'll be back at three.",
+      "why": "Paronyme back up / be back."
+     },
+     {
+      "t": "About two hundred files.",
+      "why": "Répond à How many."
+     }
+    ],
+    "exp": "Réponse indirecte : la sauvegarde est automatique."
+   }
+  ],
+  "vocab": [
+   [
+    "to back up",
+    "sauvegarder"
+   ]
+  ]
+ },
+ {
+  "id": "p2-045",
+  "part": 2,
+  "tag": "Affirmation",
+  "script": [
+   {
+    "s": "W",
+    "t": "I heard the merger talks have stalled."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "That's what the press is reporting too.",
+      "ok": true
+     },
+     {
+      "t": "The stall is near the exit.",
+      "why": "Polysémie stall (piétiner / stand)."
+     },
+     {
+      "t": "They merged into one lane.",
+      "why": "Répète merge au sens routier."
+     }
+    ],
+    "exp": "Confirmation de l'information par une source."
+   }
+  ],
+  "vocab": [
+   [
+    "to stall",
+    "piétiner, être au point mort"
+   ],
+   [
+    "merger",
+    "fusion"
+   ]
+  ]
+ },
+ {
+  "id": "p2-046",
+  "part": 2,
+  "tag": "Question en Who",
+  "script": [
+   {
+    "s": "M",
+    "t": "Who should I talk to about getting a parking permit?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Security handles that.",
+      "ok": true
+     },
+     {
+      "t": "I'll talk to you later.",
+      "why": "Répète talk."
+     },
+     {
+      "t": "It's permitted on weekends.",
+      "why": "Paronyme permit / permitted."
+     }
+    ],
+    "exp": "Réponse par un service au lieu d'une personne."
+   }
+  ],
+  "vocab": [
+   [
+    "parking permit",
+    "badge de stationnement"
+   ],
+   [
+    "to handle",
+    "gérer"
+   ]
+  ]
+ },
+ {
+  "id": "p2-047",
+  "part": 2,
+  "tag": "Offre",
+  "script": [
+   {
+    "s": "W",
+    "t": "I can give you a ride to the station if you'd like."
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "That's kind of you, but my wife's picking me up.",
+      "ok": true
+     },
+     {
+      "t": "The ride was quite bumpy.",
+      "why": "Répète ride."
+     },
+     {
+      "t": "The station has three platforms.",
+      "why": "Information hors sujet."
+     }
+    ],
+    "exp": "Refus poli d'une offre, avec une raison."
+   }
+  ],
+  "vocab": [
+   [
+    "to give someone a ride",
+    "déposer quelqu'un"
+   ],
+   [
+    "to pick up",
+    "venir chercher"
+   ]
+  ]
+ },
+ {
+  "id": "p2-048",
+  "part": 2,
+  "tag": "Question en Which",
+  "script": [
+   {
+    "s": "M",
+    "t": "Which flight are you taking to Seoul?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "The overnight one, to save a day.",
+      "ok": true
+     },
+     {
+      "t": "It takes about twelve hours.",
+      "why": "Reprend take au sens de durée."
+     },
+     {
+      "t": "I'm afraid of flying.",
+      "why": "Associe flight à la peur de l'avion."
+     }
+    ],
+    "exp": "Réponse par une caractéristique (the overnight one)."
+   }
+  ],
+  "vocab": [
+   [
+    "overnight",
+    "de nuit"
+   ]
+  ]
+ },
+ {
+  "id": "p2-049",
+  "part": 2,
+  "tag": "Question en What",
+  "script": [
+   {
+    "s": "W",
+    "t": "What did the board decide about the expansion?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "They're postponing it until next year.",
+      "ok": true
+     },
+     {
+      "t": "The board is made of oak.",
+      "why": "Polysémie board (conseil / planche)."
+     },
+     {
+      "t": "Yes, they decided.",
+      "why": "Yes impossible avec What."
+     }
+    ],
+    "exp": "Réponse directe et précise."
+   }
+  ],
+  "vocab": [
+   [
+    "board",
+    "conseil d'administration"
+   ],
+   [
+    "to postpone",
+    "reporter"
+   ]
+  ]
+ },
+ {
+  "id": "p2-050",
+  "part": 2,
+  "tag": "Question indirecte",
+  "script": [
+   {
+    "s": "M",
+    "t": "Could you tell me where the shipping department is?"
+   }
+  ],
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "I'm heading there myself; follow me.",
+      "ok": true
+     },
+     {
+      "t": "The ship departs at noon.",
+      "why": "Paronyme shipping / ship."
+     },
+     {
+      "t": "Yes, I could.",
+      "why": "Réponse littérale sans information."
+     }
+    ],
+    "exp": "Réponse indirecte et serviable."
+   }
+  ],
+  "vocab": [
+   [
+    "shipping department",
+    "service des expéditions"
+   ],
+   [
+    "to head",
+    "se diriger"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,973 @@
+[
+ {
+  "id": "p4-001",
+  "part": 4,
+  "tag": "Annonce interne",
+  "script": [
+   {
+    "s": "N",
+    "t": "Good morning, everyone. Before we start today's all-hands meeting, a quick update on the move to our new headquarters. Contrary to what was announced last month, the relocation won't take place over a single weekend. Instead, departments will move in three phases, beginning with Finance and Legal on March third. Each team will receive a detailed schedule from its department head by Friday. I'd also like to remind you that personal items left in the current building after March twentieth will be donated or recycled, so please plan accordingly. Finally, for those of you concerned about the commute, the new building is a five-minute walk from Riverside station, and the company will be offering subsidized monthly transit passes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the main purpose of the talk?",
+    "options": [
+     {
+      "t": "To announce a merger",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To update staff on a relocation plan",
+      "ok": true
+     },
+     {
+      "t": "To introduce a new department head",
+      "why": "Les chefs de service sont cités, aucun n'est présenté."
+     },
+     {
+      "t": "To explain a recycling policy",
+      "why": "Détail secondaire, pas l'objectif."
+     }
+    ],
+    "exp": "« A quick update on the move to our new headquarters » donne l'objet dès le début : c'est souvent dans la 1re ou 2e phrase."
+   },
+   {
+    "q": "What has changed since last month?",
+    "options": [
+     {
+      "t": "The move has been postponed to next year.",
+      "why": "Aucune date repoussée."
+     },
+     {
+      "t": "The new building's location has changed.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The move will take place in stages.",
+      "ok": true
+     },
+     {
+      "t": "Finance will be the last department to move.",
+      "why": "Contresens : Finance déménage en premier."
+     }
+    ],
+    "exp": "« Contrary to what was announced… departments will move in three phases » : phases = stages."
+   },
+   {
+    "q": "What will the company provide?",
+    "options": [
+     {
+      "t": "Moving boxes",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Parking spaces",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Free lunches",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Discounted transit passes",
+      "ok": true
+     }
+    ],
+    "exp": "« Subsidized monthly transit passes » : subsidized = partiellement payé par l'entreprise, donc discounted."
+   }
+  ],
+  "vocab": [
+   [
+    "all-hands meeting",
+    "réunion plénière"
+   ],
+   [
+    "relocation",
+    "déménagement (d'entreprise)"
+   ],
+   [
+    "subsidized",
+    "subventionné"
+   ],
+   [
+    "commute",
+    "trajet domicile-travail"
+   ],
+   [
+    "plan accordingly",
+    "s'organiser en conséquence"
+   ]
+  ]
+ },
+ {
+  "id": "p4-002",
+  "part": 4,
+  "tag": "Actualité économique",
+  "script": [
+   {
+    "s": "N",
+    "t": "In business news, shares of Northwind Logistics rose nearly eight percent today after the company announced it would acquire regional carrier BlueRoute for an undisclosed sum. Analysts had long speculated that Northwind, which has struggled to compete on last-mile delivery, would look to expand through acquisition rather than build its own network from scratch. The deal is still subject to regulatory approval, which could take up to a year given recent scrutiny of consolidation in the freight sector. Northwind's chief executive told reporters that no layoffs are planned, though she acknowledged that some overlapping roles would be reviewed. We'll have more on this story after the weather."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What did Northwind Logistics announce?",
+    "options": [
+     {
+      "t": "It will purchase another company.",
+      "ok": true
+     },
+     {
+      "t": "It will cut jobs.",
+      "why": "Contresens : aucun licenciement n'est prévu."
+     },
+     {
+      "t": "It has appointed a new CEO.",
+      "why": "La PDG s'exprime, mais rien n'indique une nomination."
+     },
+     {
+      "t": "It will build its own delivery network.",
+      "why": "C'est précisément l'option écartée (from scratch)."
+     }
+    ],
+    "exp": "« Acquire » = purchase. Le montant est « undisclosed » (non divulgué)."
+   },
+   {
+    "q": "According to the speaker, what could delay the deal?",
+    "options": [
+     {
+      "t": "Opposition from shareholders",
+      "why": "Les actions ont monté : les actionnaires semblent favorables."
+     },
+     {
+      "t": "A review by regulators",
+      "ok": true
+     },
+     {
+      "t": "Difficulty securing financing",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A labor strike",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Subject to regulatory approval, which could take up to a year »."
+   },
+   {
+    "q": "What does the speaker imply about Northwind?",
+    "options": [
+     {
+      "t": "It is the largest carrier in the region.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Its share price fell this week.",
+      "why": "Contresens : +8 %."
+     },
+     {
+      "t": "It has had difficulty with final-stage deliveries.",
+      "ok": true
+     },
+     {
+      "t": "It recently lost its chief executive.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Has struggled to compete on last-mile delivery » : le dernier kilomètre = final-stage deliveries."
+   }
+  ],
+  "vocab": [
+   [
+    "undisclosed",
+    "non divulgué"
+   ],
+   [
+    "last-mile delivery",
+    "livraison du dernier kilomètre"
+   ],
+   [
+    "scrutiny",
+    "examen minutieux"
+   ],
+   [
+    "overlapping roles",
+    "postes redondants"
+   ],
+   [
+    "from scratch",
+    "à partir de zéro"
+   ]
+  ]
+ },
+ {
+  "id": "p4-003",
+  "part": 4,
+  "tag": "Visite guidée",
+  "script": [
+   {
+    "s": "N",
+    "t": "Welcome to the Halvorsen Glassworks. I'm Ingrid, and I'll be guiding you through the factory floor this afternoon. Before we begin, please make sure you're wearing the safety glasses we handed out at reception. The furnaces reach over a thousand degrees, and sparks are not unusual. Now, many visitors expect to see machines doing all the work. Well, you might be surprised. About two thirds of what we produce is still shaped entirely by hand, using techniques that have barely changed in two centuries. At the end of the tour, you'll have the chance to try blowing a simple glass ornament yourselves. And yes, you're welcome to take it home, once it has cooled down overnight, that is. We'll ship it to you free of charge."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who most likely is the speaker?",
+    "options": [
+     {
+      "t": "A safety inspector",
+      "why": "Elle rappelle les consignes de sécurité, mais pour guider la visite."
+     },
+     {
+      "t": "A tour guide",
+      "ok": true
+     },
+     {
+      "t": "A receptionist",
+      "why": "Les lunettes ont été distribuées à l'accueil, elle n'y travaille pas."
+     },
+     {
+      "t": "A glass collector",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« I'll be guiding you through the factory floor »."
+   },
+   {
+    "q": "Why does the speaker say, “Well, you might be surprised”?",
+    "options": [
+     {
+      "t": "To warn about high temperatures",
+      "why": "L'avertissement précède cette phrase et concerne autre chose."
+     },
+     {
+      "t": "To announce a price reduction",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To indicate that most products are made by hand",
+      "ok": true
+     },
+     {
+      "t": "To introduce some new machines",
+      "why": "Contresens : la surprise est justement l'absence de machines."
+     }
+    ],
+    "exp": "La phrase contredit l'attente du public (des machines partout) et introduit l'information : deux tiers sont faits à la main."
+   },
+   {
+    "q": "What does the speaker say the company will do?",
+    "options": [
+     {
+      "t": "Send visitors the item they make",
+      "ok": true
+     },
+     {
+      "t": "Let visitors keep their safety glasses",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Offer a discount at the gift shop",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Provide overnight accommodation",
+      "why": "« Overnight » concerne le refroidissement du verre."
+     }
+    ],
+    "exp": "« We'll ship it to you free of charge » : ship = expédier."
+   }
+  ],
+  "vocab": [
+   [
+    "furnace",
+    "four (industriel)"
+   ],
+   [
+    "spark",
+    "étincelle"
+   ],
+   [
+    "ornament",
+    "objet décoratif"
+   ],
+   [
+    "to ship",
+    "expédier"
+   ],
+   [
+    "barely",
+    "à peine"
+   ]
+  ]
+ },
+ {
+  "id": "p4-004",
+  "part": 4,
+  "tag": "Message téléphonique",
+  "vocab": [
+   [
+    "to discontinue",
+    "arrêter la fabrication"
+   ],
+   [
+    "bulk discount",
+    "remise sur quantité"
+   ],
+   [
+    "showroom",
+    "salle d'exposition"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Hello, this message is for Ms. Haddad. This is Leo from Crestline Office Furniture, returning your call about the standing desks. Unfortunately, the model you asked about, the Elevate Pro, has been discontinued by the manufacturer. However, its replacement, the Elevate Max, is in stock and, frankly, it's a better desk. It has a wider surface and a quieter motor. It is about fifteen percent more expensive, but since you mentioned you need twenty units, I can apply our bulk discount, which would bring the price down to roughly what you budgeted. I'll e-mail you the specifications this afternoon. If you'd like to see one in person, our showroom on Fifth Avenue is open until seven every weekday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the speaker calling?",
+    "options": [
+     {
+      "t": "To respond to an inquiry",
+      "ok": true
+     },
+     {
+      "t": "To confirm a delivery",
+      "why": "Aucune commande n'est passée."
+     },
+     {
+      "t": "To announce a sale",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To request a payment",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Returning your call about the standing desks : il répond à une demande."
+   },
+   {
+    "q": "What does the speaker say about the Elevate Max?",
+    "options": [
+     {
+      "t": "It is cheaper than the Elevate Pro.",
+      "why": "Faux : 15 % plus cher."
+     },
+     {
+      "t": "It has a larger work surface.",
+      "ok": true
+     },
+     {
+      "t": "It is temporarily out of stock.",
+      "why": "Il est en stock."
+     },
+     {
+      "t": "It requires assembly.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "It has a wider surface."
+   },
+   {
+    "q": "Why does the speaker mention the number of units?",
+    "options": [
+     {
+      "t": "To correct an error",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To explain a price reduction",
+      "ok": true
+     },
+     {
+      "t": "To suggest a smaller order",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To ask about delivery dates",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Vingt unités donnent droit à la remise sur volume."
+   }
+  ]
+ },
+ {
+  "id": "p4-005",
+  "part": 4,
+  "tag": "Annonce d'aéroport",
+  "vocab": [
+   [
+    "connecting flight",
+    "correspondance"
+   ],
+   [
+    "to rebook",
+    "modifier la réservation"
+   ],
+   [
+    "meal voucher",
+    "bon de repas"
+   ],
+   [
+    "goodwill",
+    "bonne volonté"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Attention, passengers on Coastal Air flight 418 to Vancouver. Due to a mechanical inspection, this flight will now depart from Gate C14 instead of Gate B7. The new departure time is ten forty-five, about an hour later than scheduled. We apologize for the inconvenience. Passengers with connecting flights in Vancouver should speak with an agent at the transfer desk near Gate C10, who can rebook you if necessary. As a gesture of goodwill, meal vouchers worth fifteen dollars are available at the gate. Please have your boarding pass ready to collect yours. Thank you for your patience."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the reason for the delay?",
+    "options": [
+     {
+      "t": "Bad weather",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "An aircraft inspection",
+      "ok": true
+     },
+     {
+      "t": "A crew shortage",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Heavy air traffic",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Due to a mechanical inspection."
+   },
+   {
+    "q": "What are passengers with connecting flights asked to do?",
+    "options": [
+     {
+      "t": "Board the plane first",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Call the airline",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Speak to an agent at a specific desk",
+      "ok": true
+     },
+     {
+      "t": "Go to Gate B7",
+      "why": "C'est l'ancienne porte."
+     }
+    ],
+    "exp": "Speak with an agent at the transfer desk near Gate C10."
+   },
+   {
+    "q": "What must passengers show to receive a voucher?",
+    "options": [
+     {
+      "t": "An identity card",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A boarding pass",
+      "ok": true
+     },
+     {
+      "t": "A receipt",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A luggage tag",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Have your boarding pass ready to collect yours."
+   }
+  ]
+ },
+ {
+  "id": "p4-006",
+  "part": 4,
+  "tag": "Discours de remerciement",
+  "vocab": [
+   [
+    "to retire",
+    "prendre sa retraite"
+   ],
+   [
+    "patent",
+    "brevet"
+   ],
+   [
+    "to frame",
+    "encadrer"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Good evening, and thank you all for being here. Tonight we're honoring Rosa Delgado, who retires this month after twenty-two years leading our research laboratory. When Rosa joined us, the lab had four people and one microscope. Today it employs over sixty scientists and holds eleven patents. But if you ask anyone on her team, they won't talk about patents. They'll talk about how she made time for every junior researcher, no matter how busy she was. Before Rosa says a few words, I'd like to show a short video her colleagues put together. And please don't leave without signing the guest book by the door. It's going to be framed for her."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the event?",
+    "options": [
+     {
+      "t": "To celebrate a retirement",
+      "ok": true
+     },
+     {
+      "t": "To announce a merger",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To open a laboratory",
+      "why": "Le laboratoire existe depuis longtemps."
+     },
+     {
+      "t": "To present a research award",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Rosa Delgado, who retires this month."
+   },
+   {
+    "q": "What does the speaker emphasize about Ms. Delgado?",
+    "options": [
+     {
+      "t": "Her academic publications",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Her fundraising success",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Her support for younger colleagues",
+      "ok": true
+     },
+     {
+      "t": "Her international experience",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "She made time for every junior researcher."
+   },
+   {
+    "q": "What will most likely happen next?",
+    "options": [
+     {
+      "t": "Ms. Delgado will give a speech.",
+      "why": "Elle parlera, mais après la vidéo."
+     },
+     {
+      "t": "A video will be shown.",
+      "ok": true
+     },
+     {
+      "t": "Guests will sign a book.",
+      "why": "À faire avant de partir."
+     },
+     {
+      "t": "Dinner will be served.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "I'd like to show a short video before Rosa says a few words."
+   }
+  ]
+ },
+ {
+  "id": "p4-007",
+  "part": 4,
+  "tag": "Sens implicite",
+  "vocab": [
+   [
+    "clearance sale",
+    "liquidation, soldes"
+   ],
+   [
+    "register",
+    "caisse"
+   ],
+   [
+    "to stagger",
+    "échelonner"
+   ],
+   [
+    "to queue",
+    "faire la queue"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Hi everyone, quick update before we open the doors. As you know, we're expecting large crowds today because of the clearance sale. Last year, the checkout lines stretched all the way to the shoe department. So this year, we're opening two extra registers near the entrance, and Tomás and Priya will be roaming the floor with handheld scanners so customers can pay without queuing. Now, I know some of you were scheduled for a lunch break at noon. Well, that's when we expect the biggest rush. So we'll be staggering breaks. Check the updated schedule in the staff room. And remember, items marked with a red sticker cannot be returned."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who most likely are the listeners?",
+    "options": [
+     {
+      "t": "Customers",
+      "why": "Le message s'adresse à ceux qui ouvrent les portes."
+     },
+     {
+      "t": "Store employees",
+      "ok": true
+     },
+     {
+      "t": "Delivery drivers",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Security guards",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Staff room, breaks, registers : ce sont des employés du magasin."
+   },
+   {
+    "q": "Why does the speaker say, \"that's when we expect the biggest rush\"?",
+    "options": [
+     {
+      "t": "To explain a change to lunch breaks",
+      "ok": true
+     },
+     {
+      "t": "To ask for volunteers to work overtime",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To recommend eating early",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To praise last year's sales",
+      "why": "Non mentionné."
+     }
+    ],
+    "tag": "Sens implicite",
+    "exp": "Le pic de clientèle à midi justifie l'étalement des pauses."
+   },
+   {
+    "q": "What does the speaker say about items with a red sticker?",
+    "options": [
+     {
+      "t": "They are half price.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "They must be scanned twice.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "They are not eligible for return.",
+      "ok": true
+     },
+     {
+      "t": "They are sold out.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Items marked with a red sticker cannot be returned."
+   }
+  ]
+ },
+ {
+  "id": "p4-008",
+  "part": 4,
+  "tag": "Rapport météo et trafic",
+  "vocab": [
+   [
+    "tow crew",
+    "dépanneuse, équipe de remorquage"
+   ],
+   [
+    "commuter",
+    "navetteur"
+   ],
+   [
+    "ferry",
+    "bac, ferry"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "This is Jenna Moore with your morning traffic report. If you're heading downtown on Route 9, expect delays of up to thirty minutes. A delivery truck has broken down in the left lane near the Harbor Bridge, and tow crews are still on their way. Commuters might want to consider the ferry this morning, which is running on its regular schedule. Meanwhile, the city has announced that the Elm Street tunnel will be closed overnight for the rest of the week for lighting repairs. It will reopen each morning at five. And looking ahead to the weekend, organizers of the Riverside Marathon remind drivers that several streets will be closed from six A.M. until early afternoon on Sunday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What has caused the delays on Route 9?",
+    "options": [
+     {
+      "t": "A disabled vehicle",
+      "ok": true
+     },
+     {
+      "t": "Road construction",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A traffic light failure",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Heavy snowfall",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "A delivery truck has broken down : véhicule en panne."
+   },
+   {
+    "q": "What does the speaker suggest?",
+    "options": [
+     {
+      "t": "Leaving home earlier",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Using another means of transportation",
+      "ok": true
+     },
+     {
+      "t": "Taking the Elm Street tunnel",
+      "why": "Fermé la nuit, et non suggéré."
+     },
+     {
+      "t": "Working from home",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Consider the ferry."
+   },
+   {
+    "q": "What will happen on Sunday?",
+    "options": [
+     {
+      "t": "A bridge will reopen.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A ferry will stop running.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A sporting event will take place.",
+      "ok": true
+     },
+     {
+      "t": "Lighting repairs will begin.",
+      "why": "Elles ont lieu cette semaine."
+     }
+    ],
+    "exp": "Riverside Marathon : un événement sportif."
+   }
+  ]
+ },
+ {
+  "id": "p4-009",
+  "part": 4,
+  "tag": "Publicité",
+  "vocab": [
+   [
+    "to juggle",
+    "jongler avec"
+   ],
+   [
+    "workload",
+    "charge de travail"
+   ],
+   [
+    "to sync",
+    "synchroniser"
+   ],
+   [
+    "one-on-one",
+    "individuel"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Tired of juggling spreadsheets to track your team's projects? Meet TaskHarbor, the planning tool trusted by over twelve thousand small businesses. With TaskHarbor, you can assign tasks, set deadlines, and see your entire team's workload on one screen. What makes us different? Unlike other tools, TaskHarbor works offline, so your team can keep updating tasks on flights or at remote job sites, and everything syncs automatically once you're back online. Sign up this month and get your first three months free, plus a one-on-one setup session with one of our specialists. Visit taskharbor dot com to get started."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is being advertised?",
+    "options": [
+     {
+      "t": "A travel service",
+      "why": "Les vols sont un exemple d'usage."
+     },
+     {
+      "t": "Project management software",
+      "ok": true
+     },
+     {
+      "t": "An accounting firm",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A spreadsheet course",
+      "why": "Les tableurs sont ce que l'outil remplace."
+     }
+    ],
+    "exp": "Planning tool to assign tasks and set deadlines."
+   },
+   {
+    "q": "According to the speaker, what distinguishes the product from competitors?",
+    "options": [
+     {
+      "t": "Its low price",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Its number of users",
+      "why": "Argument cité, mais pas comme différence."
+     },
+     {
+      "t": "It can be used without an Internet connection.",
+      "ok": true
+     },
+     {
+      "t": "It includes video calls.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Unlike other tools, TaskHarbor works offline."
+   },
+   {
+    "q": "What is offered to customers who sign up this month?",
+    "options": [
+     {
+      "t": "A free laptop",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A personal setup session",
+      "ok": true
+     },
+     {
+      "t": "A lifetime discount",
+      "why": "Trois mois gratuits seulement."
+     },
+     {
+      "t": "Access to a conference",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "A one-on-one setup session with one of our specialists."
+   }
+  ]
+ },
+ {
+  "id": "p4-010",
+  "part": 4,
+  "tag": "Réunion d'équipe",
+  "vocab": [
+   [
+    "help desk",
+    "support technique"
+   ],
+   [
+    "spike",
+    "pic"
+   ],
+   [
+    "to rotate",
+    "tourner, se relayer"
+   ],
+   [
+    "to sort out",
+    "régler"
+   ]
+  ],
+  "script": [
+   {
+    "s": "N",
+    "t": "Okay team, let's get started. First, congratulations: customer satisfaction scores for the help desk rose to ninety-one percent last quarter, our highest ever. That said, average response time for e-mail tickets went up to nine hours, mainly because of the spike in requests after the software update. Starting Monday, we're trying something new. Each morning, two agents will handle e-mail exclusively, rotating daily, while everyone else focuses on phone and chat. We'll run this for a month and then compare the numbers. Kenji has posted the rotation on the shared calendar. If you have a scheduling conflict, sort it out with him by Friday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does the speaker congratulate the team on?",
+    "options": [
+     {
+      "t": "Reducing response times",
+      "why": "Au contraire, ils ont augmenté."
+     },
+     {
+      "t": "Achieving a record satisfaction score",
+      "ok": true
+     },
+     {
+      "t": "Launching a software update",
+      "why": "Non mentionné comme succès."
+     },
+     {
+      "t": "Hiring new agents",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Ninety-one percent, our highest ever."
+   },
+   {
+    "q": "What caused the increase in response time?",
+    "options": [
+     {
+      "t": "A rise in customer requests",
+      "ok": true
+     },
+     {
+      "t": "A staff shortage",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A system outage",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A new e-mail platform",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "The spike in requests after the software update."
+   },
+   {
+    "q": "What should listeners with a scheduling conflict do?",
+    "options": [
+     {
+      "t": "Post it on the calendar",
+      "why": "Kenji a publié le planning."
+     },
+     {
+      "t": "E-mail the speaker",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Talk to a colleague",
+      "ok": true
+     },
+     {
+      "t": "Wait a month",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Sort it out with him (Kenji) by Friday."
+   }
+  ]
+ }
+]

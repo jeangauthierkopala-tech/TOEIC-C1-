@@ -1,0 +1,960 @@
+[
+ {
+  "id": "p6-001",
+  "part": 6,
+  "tag": "Cohésion (e-mail interne)",
+  "passage": {
+   "kind": "E-mail",
+   "title": "To: All staff · From: Facilities Management · Subject: Parking garage renovation",
+   "body": "Starting Monday, June 2, the east wing of the parking garage will be closed for structural repairs. The work is expected to last approximately six weeks, [1] the contractor has warned that heavy rain could extend this timeline.\n\nDuring the renovation, employees who normally park in the east wing [2] to use the overflow lot on Barker Street. A shuttle will run every ten minutes between the lot and the main entrance from 7:00 A.M. to 7:00 P.M.\n\n[3] We appreciate your patience and apologize for any inconvenience."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "tag": "Connecteurs logiques",
+    "options": [
+     {
+      "t": "although",
+      "ok": true
+     },
+     {
+      "t": "because",
+      "why": "Pas de lien de cause : la pluie ne justifie pas la durée de six semaines."
+     },
+     {
+      "t": "so that",
+      "why": "Exprime un but : incohérent."
+     },
+     {
+      "t": "unless",
+      "why": "Condition négative : ne relie pas logiquement les deux idées."
+     }
+    ],
+    "exp": "Opposition entre une durée prévue (six semaines) et un risque d'allongement : on attend une concession (although = bien que)."
+   },
+   {
+    "q": "Blank [2]",
+    "tag": "Voix passive",
+    "options": [
+     {
+      "t": "asked",
+      "why": "Participe passé sans auxiliaire : pas de verbe conjugué."
+     },
+     {
+      "t": "are asked",
+      "ok": true
+     },
+     {
+      "t": "have asked",
+      "why": "Voix active : ce seraient les employés qui demandent."
+     },
+     {
+      "t": "asking",
+      "why": "Forme en -ing seule : pas de verbe principal."
+     }
+    ],
+    "exp": "Les employés reçoivent la consigne : passif (are asked to use). Le présent sert ici pour une organisation programmée."
+   },
+   {
+    "q": "Blank [3] : choose the sentence that best fits.",
+    "tag": "Insertion de phrase",
+    "options": [
+     {
+      "t": "The garage was originally built in 1985.",
+      "why": "Information historique sans lien avec ce paragraphe de consignes."
+     },
+     {
+      "t": "Therefore, the shuttle service will be discontinued.",
+      "why": "Contradiction : le paragraphe précédent annonce la navette."
+     },
+     {
+      "t": "Those who require accessible parking should contact Facilities to reserve a space in the west wing.",
+      "ok": true
+     },
+     {
+      "t": "Please return your completed survey by Friday.",
+      "why": "Hors sujet : aucun questionnaire n'est évoqué."
+     }
+    ],
+    "exp": "La phrase complète les consignes pratiques (cas particulier des places PMR) avant la formule de clôture."
+   }
+  ],
+  "vocab": [
+   [
+    "overflow lot",
+    "parking de délestage"
+   ],
+   [
+    "structural repairs",
+    "réparations structurelles"
+   ],
+   [
+    "inconvenience",
+    "désagrément, gêne"
+   ]
+  ]
+ },
+ {
+  "id": "p6-002",
+  "part": 6,
+  "tag": "Cohésion (article)",
+  "passage": {
+   "kind": "Article",
+   "title": "Sustainability Becomes a Boardroom Priority",
+   "body": "A growing number of mid-sized manufacturers are appointing dedicated sustainability officers, a role [1] was once found almost exclusively at multinational corporations. [2], many firms now see emissions reporting not as a regulatory burden but as a competitive advantage when bidding for contracts with large buyers. [3] Analysts expect the trend to accelerate as disclosure requirements tighten across Europe and North America."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "tag": "Pronom relatif",
+    "options": [
+     {
+      "t": "who",
+      "why": "« Role » est une chose (une fonction), pas une personne."
+     },
+     {
+      "t": "what",
+      "why": "« What » ne prend pas d'antécédent ; ici l'antécédent est « a role »."
+     },
+     {
+      "t": "where",
+      "why": "Exige un lieu et une proposition complète."
+     },
+     {
+      "t": "that",
+      "ok": true
+     }
+    ],
+    "exp": "Relatif sujet renvoyant à une chose : that ou which."
+   },
+   {
+    "q": "Blank [2]",
+    "tag": "Connecteurs logiques",
+    "options": [
+     {
+      "t": "Indeed",
+      "ok": true
+     },
+     {
+      "t": "Nevertheless",
+      "why": "Introduit une opposition absente ici."
+     },
+     {
+      "t": "Otherwise",
+      "why": "Exprime une condition (sinon) : incohérent."
+     },
+     {
+      "t": "In contrast",
+      "why": "Pas de contraste : la phrase renforce la précédente."
+     }
+    ],
+    "exp": "La phrase confirme et développe l'idée précédente : « Indeed » (en effet)."
+   },
+   {
+    "q": "Blank [3] : choose the sentence that best fits.",
+    "tag": "Insertion de phrase",
+    "options": [
+     {
+      "t": "A recent survey found that 62 percent of procurement managers now weigh a supplier's environmental record.",
+      "ok": true
+     },
+     {
+      "t": "The company's headquarters relocated last year.",
+      "why": "« The company » n'a pas d'antécédent : l'article parle d'entreprises en général."
+     },
+     {
+      "t": "However, few manufacturers produce goods in Europe.",
+      "why": "Opposition sans rapport avec l'argument."
+     },
+     {
+      "t": "As a result, emissions reporting has been abolished in most countries.",
+      "why": "Contradiction avec le durcissement des obligations annoncé ensuite."
+     }
+    ],
+    "exp": "La phrase apporte une preuve chiffrée à l'idée d'avantage concurrentiel auprès des grands acheteurs."
+   }
+  ],
+  "vocab": [
+   [
+    "to bid for a contract",
+    "répondre à un appel d'offres"
+   ],
+   [
+    "disclosure requirements",
+    "obligations de publication"
+   ],
+   [
+    "burden",
+    "fardeau, charge"
+   ],
+   [
+    "procurement",
+    "achats, approvisionnement"
+   ]
+  ]
+ },
+ {
+  "id": "p6-003",
+  "part": 6,
+  "tag": "Cohésion (lettre client)",
+  "passage": {
+   "kind": "Lettre",
+   "title": "Dear Mr. Abernathy,",
+   "body": "Thank you for your recent order (#48213). Unfortunately, the ergonomic chair model you selected [1] by its manufacturer, and our remaining stock sold out before your order could be processed.\n\n[2] We would be happy to offer you the upgraded Model X7 at the same price, which features adjustable lumbar support and a ten-year warranty. Alternatively, we can issue a full refund to your original payment method.\n\nPlease let us know your preference [3] March 15. If we do not hear from you by then, a refund will be processed automatically."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "tag": "Voix passive et temps",
+    "options": [
+     {
+      "t": "has been discontinued",
+      "ok": true
+     },
+     {
+      "t": "is discontinuing",
+      "why": "Voix active : la chaise ne retire rien de la vente."
+     },
+     {
+      "t": "discontinued",
+      "why": "Voix active au prétérit : même problème de sens."
+     },
+     {
+      "t": "will be discontinued",
+      "why": "Futur incohérent : le stock est déjà épuisé."
+     }
+    ],
+    "exp": "Passif (by its manufacturer) au present perfect : action passée aux conséquences présentes."
+   },
+   {
+    "q": "Blank [2] : choose the sentence that best fits.",
+    "tag": "Insertion de phrase",
+    "options": [
+     {
+      "t": "Your chair has been shipped today.",
+      "why": "Contradiction : la chaise n'est plus disponible."
+     },
+     {
+      "t": "We sincerely apologize for this inconvenience.",
+      "ok": true
+     },
+     {
+      "t": "We have received your refund request.",
+      "why": "Le client n'a encore rien demandé."
+     },
+     {
+      "t": "Our store will be closed on public holidays.",
+      "why": "Hors sujet."
+     }
+    ],
+    "exp": "Après une mauvaise nouvelle, la lettre s'excuse avant de proposer des solutions."
+   },
+   {
+    "q": "Blank [3]",
+    "tag": "Prépositions de temps",
+    "options": [
+     {
+      "t": "until",
+      "why": "« Until » exprime une durée continue (attendre jusqu'à), pas une échéance."
+     },
+     {
+      "t": "since",
+      "why": "Point de départ dans le passé : incohérent."
+     },
+     {
+      "t": "by",
+      "ok": true
+     },
+     {
+      "t": "within",
+      "why": "« Within » se construit avec une durée (within ten days), pas une date."
+     }
+    ],
+    "exp": "« By + date » = au plus tard à cette date (deadline)."
+   }
+  ],
+  "vocab": [
+   [
+    "to discontinue",
+    "arrêter (la production)"
+   ],
+   [
+    "lumbar support",
+    "soutien lombaire"
+   ],
+   [
+    "warranty",
+    "garantie"
+   ],
+   [
+    "to issue a refund",
+    "effectuer un remboursement"
+   ]
+  ]
+ },
+ {
+  "id": "p6-004",
+  "part": 6,
+  "tag": "Cohésion (annonce)",
+  "vocab": [
+   [
+    "tenant",
+    "locataire"
+   ],
+   [
+    "to shut off",
+    "couper"
+   ],
+   [
+    "aging",
+    "vétuste"
+   ]
+  ],
+  "passage": {
+   "kind": "Avis",
+   "title": "Notice to all tenants of Marlow Business Park",
+   "body": "Please be advised that the main water supply to Buildings A and B will be shut off on Saturday, October 12, from 8:00 A.M. to 2:00 P.M. [1] this time, restrooms and kitchen facilities in both buildings will be unavailable.\n\nThe interruption is necessary so that the city can replace an aging pipe beneath Marlow Avenue. [2]\n\nTenants who plan to work on Saturday are encouraged to use the facilities in Building C, which [3] by the shutdown."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "During",
+      "ok": true
+     },
+     {
+      "t": "While",
+      "why": "While exige une proposition avec un verbe."
+     },
+     {
+      "t": "Since",
+      "why": "Point de départ, sens faux."
+     },
+     {
+      "t": "Until",
+      "why": "Exprime une limite, pas la période."
+     }
+    ],
+    "tag": "Prépositions de temps",
+    "exp": "During + nom = pendant."
+   },
+   {
+    "q": "Blank [2] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "Rent payments are due on the first of each month.",
+      "why": "Hors sujet."
+     },
+     {
+      "t": "The work is expected to improve water pressure throughout the park.",
+      "ok": true
+     },
+     {
+      "t": "Building C was renovated in 2019.",
+      "why": "Information sans lien avec les travaux."
+     },
+     {
+      "t": "Please submit your parking permit application.",
+      "why": "Hors sujet."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "La phrase prolonge l'explication des travaux sur la canalisation."
+   },
+   {
+    "q": "Blank [3]",
+    "options": [
+     {
+      "t": "does not affect",
+      "why": "Voix active : c'est le bâtiment qui serait la cause."
+     },
+     {
+      "t": "has not affected",
+      "why": "Present perfect incohérent avec un événement futur."
+     },
+     {
+      "t": "will not be affected",
+      "ok": true
+     },
+     {
+      "t": "was not affecting",
+      "why": "Passé incohérent."
+     }
+    ],
+    "tag": "Voix passive et temps",
+    "exp": "Le bâtiment C subira (ou non) la coupure à venir : passif au futur."
+   }
+  ]
+ },
+ {
+  "id": "p6-005",
+  "part": 6,
+  "tag": "Cohésion (e-mail commercial)",
+  "vocab": [
+   [
+    "upcoming",
+    "à venir"
+   ],
+   [
+    "front desk",
+    "réception"
+   ],
+   [
+    "to activate",
+    "activer"
+   ]
+  ],
+  "passage": {
+   "kind": "E-mail",
+   "title": "To: Ms. Farah Idris · From: Sunline Travel · Subject: Your upcoming trip to Kyoto",
+   "body": "Dear Ms. Idris,\n\nThank you for booking your trip with Sunline Travel. We are pleased to confirm your reservation at the Hotel Sagano for five nights, [1] on April 3.\n\nPlease note that the hotel has recently introduced a new check-in system. Guests will receive a digital key on their phone [2] than collecting one at the front desk. [3] You will receive the link 48 hours before your arrival.\n\nWe wish you a pleasant journey."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "beginning",
+      "ok": true
+     },
+     {
+      "t": "begins",
+      "why": "Verbe conjugué impossible après une virgule sans sujet."
+     },
+     {
+      "t": "began",
+      "why": "Prétérit incohérent avec un séjour futur."
+     },
+     {
+      "t": "to begin",
+      "why": "Infinitif de but : sens faux."
+     }
+    ],
+    "tag": "Participe",
+    "exp": "Participe présent apposé : à compter du 3 avril."
+   },
+   {
+    "q": "Blank [2]",
+    "options": [
+     {
+      "t": "other",
+      "why": "Other than = sauf : sens faux."
+     },
+     {
+      "t": "rather",
+      "ok": true
+     },
+     {
+      "t": "better",
+      "why": "Better than ne convient pas."
+     },
+     {
+      "t": "more",
+      "why": "More than = plus que : sens faux."
+     }
+    ],
+    "tag": "Expressions figées",
+    "exp": "Rather than = au lieu de."
+   },
+   {
+    "q": "Blank [3] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "The hotel restaurant serves traditional cuisine.",
+      "why": "Hors sujet dans ce paragraphe."
+     },
+     {
+      "t": "Kyoto is famous for its temples.",
+      "why": "Information générale sans lien."
+     },
+     {
+      "t": "To activate it, simply download the hotel's app from the link we will send you.",
+      "ok": true
+     },
+     {
+      "t": "Your flight has been canceled.",
+      "why": "Contradiction avec la confirmation."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "La phrase explique comment obtenir la clé numérique et annonce le lien mentionné ensuite."
+   }
+  ]
+ },
+ {
+  "id": "p6-006",
+  "part": 6,
+  "tag": "Cohésion (article)",
+  "vocab": [
+   [
+    "word-of-mouth",
+    "bouche-à-oreille"
+   ],
+   [
+    "storefront",
+    "devanture, boutique"
+   ],
+   [
+    "loan",
+    "prêt"
+   ]
+  ],
+  "passage": {
+   "kind": "Article",
+   "title": "Local Bakery Expands Beyond City Limits",
+   "body": "Hollis Bread Company, a family-run bakery that opened in a small storefront on Pine Street in 2011, announced on Monday that it will open three new locations in neighboring towns. [1] the bakery has relied mainly on word-of-mouth, its popularity has grown steadily.\n\nOwner Clara Hollis said the expansion was made possible by a loan from the regional development fund. [2]\n\nThe first new shop is scheduled to open in Westbrook in June, [3] the other two following later in the year."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "Because",
+      "why": "La cause n'explique pas la popularité ici : la tournure attendue est une concession."
+     },
+     {
+      "t": "Although",
+      "ok": true
+     },
+     {
+      "t": "Unless",
+      "why": "Condition : sens illogique."
+     },
+     {
+      "t": "So that",
+      "why": "But : sens illogique."
+     }
+    ],
+    "tag": "Connecteurs logiques",
+    "exp": "Bien qu'elle repose sur le bouche-à-oreille, sa popularité a crû : concession."
+   },
+   {
+    "q": "Blank [2] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "The fund supports small businesses that create local jobs.",
+      "ok": true
+     },
+     {
+      "t": "Bread prices have risen sharply this year.",
+      "why": "Hors sujet."
+     },
+     {
+      "t": "The bakery will close on Mondays.",
+      "why": "Sans lien avec le prêt."
+     },
+     {
+      "t": "Pine Street was recently repaved.",
+      "why": "Hors sujet."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "La phrase précise la nature du fonds mentionné juste avant."
+   },
+   {
+    "q": "Blank [3]",
+    "options": [
+     {
+      "t": "with",
+      "ok": true
+     },
+     {
+      "t": "and",
+      "why": "And exigerait un verbe conjugué (and the other two will follow)."
+     },
+     {
+      "t": "which",
+      "why": "Which ne peut introduire the other two."
+     },
+     {
+      "t": "whereas",
+      "why": "Opposition, illogique."
+     }
+    ],
+    "tag": "Structures absolues",
+    "exp": "With + nom + -ing : construction absolue (les deux autres suivant plus tard)."
+   }
+  ]
+ },
+ {
+  "id": "p6-007",
+  "part": 6,
+  "tag": "Cohésion (note interne)",
+  "vocab": [
+   [
+    "phishing",
+    "hameçonnage"
+   ],
+   [
+    "to reuse",
+    "réutiliser"
+   ],
+   [
+    "extension",
+    "poste (téléphonique)"
+   ]
+  ],
+  "passage": {
+   "kind": "Mémo",
+   "title": "To: All staff · From: IT Department · Re: Password policy update",
+   "body": "Effective next Monday, all employees will be required to change their network passwords every 90 days. This change [1] in response to a recent increase in phishing attempts targeting our industry.\n\nNew passwords must contain at least twelve characters, including one number and one symbol. [2], passwords cannot be reused within a year.\n\n[3] If you need assistance, contact the help desk at extension 4410."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "is introducing",
+      "why": "Voix active : le changement n'introduit rien."
+     },
+     {
+      "t": "is being introduced",
+      "ok": true
+     },
+     {
+      "t": "introduces",
+      "why": "Voix active, sens faux."
+     },
+     {
+      "t": "has introduced",
+      "why": "Voix active, sens faux."
+     }
+    ],
+    "tag": "Voix passive",
+    "exp": "Passif progressif : le changement est mis en place."
+   },
+   {
+    "q": "Blank [2]",
+    "options": [
+     {
+      "t": "However",
+      "why": "Pas d'opposition."
+     },
+     {
+      "t": "Otherwise",
+      "why": "Sens de sinon, illogique."
+     },
+     {
+      "t": "In addition",
+      "ok": true
+     },
+     {
+      "t": "Instead",
+      "why": "Sens de à la place, illogique."
+     }
+    ],
+    "tag": "Connecteurs logiques",
+    "exp": "Ajout d'une nouvelle règle : In addition."
+   },
+   {
+    "q": "Blank [3] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "Our office will be closed next Monday.",
+      "why": "Contradiction avec la mise en place lundi."
+     },
+     {
+      "t": "You will receive an automatic reminder five days before your password expires.",
+      "ok": true
+     },
+     {
+      "t": "Phishing is a type of online fraud.",
+      "why": "Définition superflue à cet endroit."
+     },
+     {
+      "t": "The IT department has hired two new technicians.",
+      "why": "Hors sujet."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "La phrase complète les modalités pratiques avant l'offre d'assistance."
+   }
+  ]
+ },
+ {
+  "id": "p6-008",
+  "part": 6,
+  "tag": "Cohésion (lettre de réclamation)",
+  "vocab": [
+   [
+    "to leak",
+    "fuir"
+   ],
+   [
+    "warranty",
+    "garantie"
+   ],
+   [
+    "at your earliest convenience",
+    "dans les meilleurs délais"
+   ]
+  ],
+  "passage": {
+   "kind": "Lettre",
+   "title": "Dear Customer Service Team,",
+   "body": "I am writing to express my disappointment with the coffee machine I purchased from your online store on May 4. [1] two weeks of use, the machine started leaking water from its base.\n\nI contacted your support line twice, but on both occasions I was told that a technician would call me back. [2] has done so yet.\n\n[3] I would therefore appreciate a full refund or a replacement unit at your earliest convenience."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "Since",
+      "why": "Since + durée est incorrect (since + point de départ)."
+     },
+     {
+      "t": "After",
+      "ok": true
+     },
+     {
+      "t": "Before",
+      "why": "Illogique : la panne survient après usage."
+     },
+     {
+      "t": "While",
+      "why": "Exige une proposition."
+     }
+    ],
+    "tag": "Prépositions de temps",
+    "exp": "After two weeks of use = au bout de deux semaines."
+   },
+   {
+    "q": "Blank [2]",
+    "options": [
+     {
+      "t": "No one",
+      "ok": true
+     },
+     {
+      "t": "Anyone",
+      "why": "Anyone has done so yet : il faudrait une négation."
+     },
+     {
+      "t": "Someone",
+      "why": "Contredit la plainte."
+     },
+     {
+      "t": "Everyone",
+      "why": "Sens absurde."
+     }
+    ],
+    "tag": "Pronoms indéfinis",
+    "exp": "No one has done so yet = personne ne l'a encore fait."
+   },
+   {
+    "q": "Blank [3] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "I am very happy with the coffee it makes.",
+      "why": "Contradiction avec la plainte."
+     },
+     {
+      "t": "The machine is still under warranty.",
+      "ok": true
+     },
+     {
+      "t": "I would like to order a second machine.",
+      "why": "Illogique."
+     },
+     {
+      "t": "My kitchen is quite small.",
+      "why": "Hors sujet."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "La garantie justifie la demande de remboursement introduite par therefore."
+   }
+  ]
+ },
+ {
+  "id": "p6-009",
+  "part": 6,
+  "tag": "Cohésion (offre d'emploi)",
+  "vocab": [
+   [
+    "temperature-controlled",
+    "sous température dirigée"
+   ],
+   [
+    "cold chain",
+    "chaîne du froid"
+   ],
+   [
+    "night shift",
+    "poste de nuit"
+   ]
+  ],
+  "passage": {
+   "kind": "Annonce",
+   "title": "Join the Team at Verdant Logistics",
+   "body": "Verdant Logistics, a leading provider of temperature-controlled shipping, is looking for an experienced warehouse supervisor. The successful candidate will oversee a team of fifteen and [1] that all shipments meet our strict quality standards.\n\n[2] Candidates should also be comfortable working night shifts on a rotating basis.\n\nTo apply, send your CV and a cover letter to careers at verdant dot com. Applications will be reviewed [3] a rolling basis until the position is filled."
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "ensure",
+      "ok": true
+     },
+     {
+      "t": "ensuring",
+      "why": "Rompt le parallélisme avec will oversee."
+     },
+     {
+      "t": "ensured",
+      "why": "Rompt le parallélisme."
+     },
+     {
+      "t": "ensures",
+      "why": "Rompt le parallélisme."
+     }
+    ],
+    "tag": "Parallélisme",
+    "exp": "Will oversee… and (will) ensure : deux bases verbales coordonnées."
+   },
+   {
+    "q": "Blank [2] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "At least five years of experience in cold-chain logistics is required.",
+      "ok": true
+     },
+     {
+      "t": "Our headquarters is located in Rotterdam.",
+      "why": "Sans lien avec le also qui suit."
+     },
+     {
+      "t": "Verdant was founded in 1998.",
+      "why": "Hors sujet."
+     },
+     {
+      "t": "The position has already been filled.",
+      "why": "Contradiction."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "La phrase pose une première exigence, puis Candidates should also… en ajoute une autre."
+   },
+   {
+    "q": "Blank [3]",
+    "options": [
+     {
+      "t": "in",
+      "why": "Collocation fixe : on a rolling basis."
+     },
+     {
+      "t": "at",
+      "why": "Idem."
+     },
+     {
+      "t": "by",
+      "why": "Idem."
+     },
+     {
+      "t": "on",
+      "ok": true
+     }
+    ],
+    "tag": "Prépositions",
+    "exp": "On a rolling basis = au fil de l'eau, en continu."
+   }
+  ]
+ },
+ {
+  "id": "p6-010",
+  "part": 6,
+  "tag": "Cohésion (communiqué)",
+  "vocab": [
+   [
+    "shortage",
+    "pénurie"
+   ],
+   [
+    "graduate",
+    "diplômé"
+   ],
+   [
+    "there's no point",
+    "cela ne sert à rien de"
+   ]
+  ],
+  "passage": {
+   "kind": "Communiqué",
+   "title": "Brightway Energy Opens Solar Training Center",
+   "body": "Brightway Energy has opened a training center in Fresno to address the growing shortage of qualified solar technicians. The center [1] up to 200 students per year in its first phase.\n\nCourses will cover installation, maintenance, and safety. [2], graduates will be offered interviews with Brightway and its partner companies.\n\n\"There's no point building solar farms if there's no one to maintain them,\" said CEO Dana Whitfield. [3]"
+  },
+  "questions": [
+   {
+    "q": "Blank [1]",
+    "options": [
+     {
+      "t": "trained",
+      "why": "Prétérit incohérent avec in its first phase (futur)."
+     },
+     {
+      "t": "has trained",
+      "why": "Present perfect incohérent : le centre vient d'ouvrir."
+     },
+     {
+      "t": "will be able to train",
+      "ok": true
+     },
+     {
+      "t": "had trained",
+      "why": "Plus-que-parfait sans repère passé."
+     }
+    ],
+    "tag": "Temps",
+    "exp": "Capacité future : will be able to train."
+   },
+   {
+    "q": "Blank [2]",
+    "options": [
+     {
+      "t": "Moreover",
+      "ok": true
+     },
+     {
+      "t": "Nevertheless",
+      "why": "Pas d'opposition."
+     },
+     {
+      "t": "Otherwise",
+      "why": "Illogique."
+     },
+     {
+      "t": "Similarly",
+      "why": "Pas de comparaison."
+     }
+    ],
+    "tag": "Connecteurs logiques",
+    "exp": "Ajout d'un avantage : Moreover."
+   },
+   {
+    "q": "Blank [3] : choose the sentence that best fits.",
+    "options": [
+     {
+      "t": "Solar farms are rarely profitable.",
+      "why": "Contredit la logique de l'entreprise."
+     },
+     {
+      "t": "She did not attend the opening ceremony.",
+      "why": "Contradiction avec la citation."
+     },
+     {
+      "t": "The company plans to open two more centers by 2028.",
+      "ok": true
+     },
+     {
+      "t": "The center will close next year.",
+      "why": "Contradiction."
+     }
+    ],
+    "tag": "Insertion de phrase",
+    "exp": "Suite logique : perspectives de développement."
+   }
+  ]
+ }
+]

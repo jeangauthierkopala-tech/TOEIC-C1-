@@ -1,0 +1,698 @@
+[
+ {
+  "id": "p1-001",
+  "part": 1,
+  "tag": "Passif progressif",
+  "scene": "Un homme agenouillé règle un vidéoprojecteur posé sur une table de conférence. La salle est vide ; des chaises sont empilées contre le mur.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A man is adjusting some equipment.",
+      "ok": true
+     },
+     {
+      "t": "Some chairs are being arranged around a table.",
+      "why": "Piège du passif progressif : « are being arranged » décrit une action en cours. Or les chaises sont déjà empilées et personne ne les déplace."
+     },
+     {
+      "t": "A presentation is being delivered to an audience.",
+      "why": "Hors image : la salle est vide, il n'y a aucun public."
+     },
+     {
+      "t": "The man is stacking chairs against the wall.",
+      "why": "Mots de la scène réutilisés (chairs, wall) avec une action fausse : les chaises sont déjà empilées, il ne les empile pas."
+     }
+    ],
+    "exp": "« Adjusting some equipment » est une paraphrase générique de « régler un projecteur ». En Part 1, la bonne réponse utilise souvent un hyperonyme (equipment, device, item) plutôt que le mot précis."
+   }
+  ],
+  "vocab": [
+   [
+    "to adjust",
+    "régler, ajuster"
+   ],
+   [
+    "to stack",
+    "empiler"
+   ],
+   [
+    "equipment",
+    "matériel (indénombrable)"
+   ]
+  ]
+ },
+ {
+  "id": "p1-002",
+  "part": 1,
+  "tag": "Passif d'état (present perfect)",
+  "scene": "Un quai de chargement. Des palettes enveloppées de film plastique attendent à côté d'un camion dont le hayon est ouvert. Personne n'est visible.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Pallets have been left next to a vehicle.",
+      "ok": true
+     },
+     {
+      "t": "Workers are loading a truck.",
+      "why": "Aucune personne n'est visible : toute phrase décrivant l'action d'une personne est fausse."
+     },
+     {
+      "t": "The truck's tailgate is being repaired.",
+      "why": "« Is being repaired » suppose quelqu'un en train de réparer. Le hayon est simplement ouvert."
+     },
+     {
+      "t": "Some boxes are being unwrapped.",
+      "why": "Contresens : les palettes sont emballées (wrapped), et personne ne les déballe. Piège sonore wrapped / unwrapped."
+     }
+    ],
+    "exp": "Le present perfect passif (have been left) décrit un état résultant, sans agent visible : c'est la structure typique d'une bonne réponse quand la photo ne montre personne."
+   }
+  ],
+  "vocab": [
+   [
+    "pallet",
+    "palette"
+   ],
+   [
+    "tailgate",
+    "hayon"
+   ],
+   [
+    "shrink-wrapped",
+    "sous film rétractable"
+   ],
+   [
+    "loading dock",
+    "quai de chargement"
+   ]
+  ]
+ },
+ {
+  "id": "p1-003",
+  "part": 1,
+  "tag": "Action vs. lexique associé",
+  "scene": "Une femme assise en terrasse, penchée sur un ordinateur portable, tient une tasse. Derrière elle, des parasols sont repliés.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "She's holding a mug while looking at a laptop.",
+      "ok": true
+     },
+     {
+      "t": "Some umbrellas are being opened.",
+      "why": "Les parasols sont repliés et personne ne les ouvre : passif progressif sans agent visible."
+     },
+     {
+      "t": "She's closing her laptop.",
+      "why": "Action non représentée : elle regarde l'écran, elle ne referme pas l'ordinateur."
+     },
+     {
+      "t": "She's pouring coffee into a mug.",
+      "why": "Même champ lexical (coffee, mug) mais action fausse : elle tient la tasse, elle ne verse rien."
+     }
+    ],
+    "exp": "Deux actions simultanées décrites avec « while » et les deux sont visibles : c'est la seule phrase entièrement vraie."
+   }
+  ],
+  "vocab": [
+   [
+    "mug",
+    "grande tasse"
+   ],
+   [
+    "to lean over",
+    "se pencher sur"
+   ],
+   [
+    "patio umbrella",
+    "parasol de terrasse"
+   ]
+  ]
+ },
+ {
+  "id": "p1-004",
+  "part": 1,
+  "tag": "Disposition spatiale",
+  "scene": "Une rangée de vélos en libre-service alignés sur leurs bornes le long d'un trottoir. Un bus passe à l'arrière-plan.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Bicycles are lined up along a walkway.",
+      "ok": true
+     },
+     {
+      "t": "A cyclist is crossing the street.",
+      "why": "Aucun cycliste n'apparaît : les vélos sont garés."
+     },
+     {
+      "t": "Some bikes are being repaired at a stand.",
+      "why": "Personne ne répare les vélos ; « stand » évoque la borne mais le sens est faux."
+     },
+     {
+      "t": "Passengers are boarding a bus.",
+      "why": "Le bus passe à l'arrière-plan, personne ne monte dedans."
+     }
+    ],
+    "exp": "« Lined up along » (alignés le long de) est une formule de disposition très fréquente en Part 1, tout comme « arranged in a row » ou « positioned side by side »."
+   }
+  ],
+  "vocab": [
+   [
+    "lined up",
+    "alignés"
+   ],
+   [
+    "docking station",
+    "borne d'attache"
+   ],
+   [
+    "walkway",
+    "allée piétonne"
+   ],
+   [
+    "to board",
+    "monter à bord"
+   ]
+  ]
+ },
+ {
+  "id": "p1-005",
+  "part": 1,
+  "tag": "Passif d'état",
+  "scene": "Dans un entrepôt, des cartons sont empilés sur des étagères métalliques jusqu'au plafond. Un chariot élévateur est garé dans l'allée, sans conducteur.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Boxes have been stacked on shelves.",
+      "ok": true
+     },
+     {
+      "t": "A forklift is lifting a pallet.",
+      "why": "Le chariot est garé et personne ne le conduit : aucune action en cours."
+     },
+     {
+      "t": "Some shelves are being assembled.",
+      "why": "Passif progressif : personne n'assemble les étagères."
+     },
+     {
+      "t": "A worker is parking a vehicle.",
+      "why": "Aucune personne n'est visible."
+     }
+    ],
+    "exp": "Le present perfect passif (have been stacked) décrit un état sans agent visible, la formule clé des photos sans personnage."
+   }
+  ],
+  "vocab": [
+   [
+    "forklift",
+    "chariot élévateur"
+   ],
+   [
+    "aisle",
+    "allée"
+   ],
+   [
+    "to stack",
+    "empiler"
+   ]
+  ]
+ },
+ {
+  "id": "p1-006",
+  "part": 1,
+  "tag": "Action précise",
+  "scene": "Deux collègues sont debout devant un tableau blanc. L'une pointe un graphique du doigt, l'autre prend des notes sur une tablette.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "One of the women is pointing at a chart.",
+      "ok": true
+     },
+     {
+      "t": "They're erasing a whiteboard.",
+      "why": "Action non représentée : le tableau n'est pas effacé."
+     },
+     {
+      "t": "One of the women is plugging in a tablet.",
+      "why": "La tablette sert à prendre des notes, pas à être branchée."
+     },
+     {
+      "t": "They're seated across from each other.",
+      "why": "Elles sont debout, pas assises."
+     }
+    ],
+    "exp": "Point at = montrer du doigt. Les verbes de posture (standing, seated, leaning) sont des pièges fréquents."
+   }
+  ],
+  "vocab": [
+   [
+    "to point at",
+    "montrer du doigt"
+   ],
+   [
+    "to erase",
+    "effacer"
+   ],
+   [
+    "to plug in",
+    "brancher"
+   ]
+  ]
+ },
+ {
+  "id": "p1-007",
+  "part": 1,
+  "tag": "Disposition spatiale",
+  "scene": "Un restaurant vide avant l'ouverture : les chaises sont retournées sur les tables, une serpillière et un seau sont posés près du bar.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Chairs have been placed upside down on tables.",
+      "ok": true
+     },
+     {
+      "t": "A waiter is mopping the floor.",
+      "why": "Personne n'est visible : le matériel de nettoyage est seulement posé."
+     },
+     {
+      "t": "Customers are being seated.",
+      "why": "Le restaurant est vide."
+     },
+     {
+      "t": "A bucket is being filled with water.",
+      "why": "Passif progressif sans agent visible."
+     }
+    ],
+    "exp": "Upside down = à l'envers. Encore un passif d'état décrivant le résultat d'une action passée."
+   }
+  ],
+  "vocab": [
+   [
+    "upside down",
+    "à l'envers"
+   ],
+   [
+    "mop",
+    "serpillière"
+   ],
+   [
+    "bucket",
+    "seau"
+   ]
+  ]
+ },
+ {
+  "id": "p1-008",
+  "part": 1,
+  "tag": "Hyperonyme",
+  "scene": "Une technicienne en casque de chantier inspecte un panneau électrique ouvert avec une lampe de poche.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A woman is examining some equipment.",
+      "ok": true
+     },
+     {
+      "t": "A woman is installing a light fixture.",
+      "why": "Elle inspecte, elle n'installe rien."
+     },
+     {
+      "t": "A woman is taking off her helmet.",
+      "why": "Elle porte son casque, elle ne l'enlève pas."
+     },
+     {
+      "t": "A woman is closing a cabinet door.",
+      "why": "Le panneau est ouvert et elle ne le ferme pas."
+     }
+    ],
+    "exp": "Examine some equipment reprend inspecter un panneau électrique avec un terme générique. Piège classique : taking off (enlever) vs wearing (porter)."
+   }
+  ],
+  "vocab": [
+   [
+    "hard hat",
+    "casque de chantier"
+   ],
+   [
+    "flashlight",
+    "lampe de poche"
+   ],
+   [
+    "to take off",
+    "enlever"
+   ]
+  ]
+ },
+ {
+  "id": "p1-009",
+  "part": 1,
+  "tag": "Wearing vs putting on",
+  "scene": "Un homme dans un vestiaire enfile une veste de sécurité orange au-dessus de sa chemise.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A man is putting on a safety vest.",
+      "ok": true
+     },
+     {
+      "t": "A man is wearing a tie.",
+      "why": "Aucune cravate n'est décrite."
+     },
+     {
+      "t": "A man is hanging a jacket on a hook.",
+      "why": "Il enfile la veste, il ne l'accroche pas."
+     },
+     {
+      "t": "A man is folding some clothes.",
+      "why": "Action non représentée."
+     }
+    ],
+    "exp": "Putting on = action d'enfiler (en cours). Wearing = état (le porter déjà). Distinction testée très souvent en Part 1."
+   }
+  ],
+  "vocab": [
+   [
+    "to put on",
+    "enfiler, mettre"
+   ],
+   [
+    "safety vest",
+    "gilet de sécurité"
+   ],
+   [
+    "hook",
+    "crochet, patère"
+   ]
+  ]
+ },
+ {
+  "id": "p1-010",
+  "part": 1,
+  "tag": "Arrière-plan",
+  "scene": "Un quai de gare. Un train est arrêté, portes ouvertes ; quelques voyageurs attendent sur un banc à l'arrière-plan.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A train has stopped at a platform.",
+      "ok": true
+     },
+     {
+      "t": "Passengers are stepping off a train.",
+      "why": "Les voyageurs attendent sur un banc, ils ne descendent pas."
+     },
+     {
+      "t": "A train is departing from the station.",
+      "why": "Le train est à l'arrêt."
+     },
+     {
+      "t": "The platform is crowded with commuters.",
+      "why": "Seulement quelques voyageurs : crowded est faux."
+     }
+    ],
+    "exp": "Has stopped = état résultant. Méfiez-vous des adjectifs de quantité (crowded, empty) qui contredisent la photo."
+   }
+  ],
+  "vocab": [
+   [
+    "platform",
+    "quai"
+   ],
+   [
+    "to step off",
+    "descendre (d'un véhicule)"
+   ],
+   [
+    "crowded",
+    "bondé"
+   ]
+  ]
+ },
+ {
+  "id": "p1-011",
+  "part": 1,
+  "tag": "Lieux",
+  "scene": "Un marché couvert : des cagettes de fruits sont exposées sous des auvents ; un vendeur pèse des pommes sur une balance.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A vendor is weighing some produce.",
+      "ok": true
+     },
+     {
+      "t": "Fruit is being loaded onto a truck.",
+      "why": "Aucun camion dans la scène."
+     },
+     {
+      "t": "Customers are paying at a register.",
+      "why": "Aucune caisse ni client décrits."
+     },
+     {
+      "t": "Some awnings are being taken down.",
+      "why": "Les auvents sont en place, personne ne les démonte."
+     }
+    ],
+    "exp": "Produce = fruits et légumes (nom indénombrable). Weigh = peser."
+   }
+  ],
+  "vocab": [
+   [
+    "produce",
+    "fruits et légumes"
+   ],
+   [
+    "to weigh",
+    "peser"
+   ],
+   [
+    "awning",
+    "auvent, store"
+   ]
+  ]
+ },
+ {
+  "id": "p1-012",
+  "part": 1,
+  "tag": "Action précise",
+  "scene": "Une femme dans un bureau tend un document à un collègue assis derrière son ordinateur.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A woman is handing a document to a colleague.",
+      "ok": true
+     },
+     {
+      "t": "A man is printing some papers.",
+      "why": "Aucune impression en cours."
+     },
+     {
+      "t": "A woman is filing some folders.",
+      "why": "Elle tend un document, elle ne classe rien."
+     },
+     {
+      "t": "They're shaking hands.",
+      "why": "Action non représentée."
+     }
+    ],
+    "exp": "Hand something to someone = tendre, remettre quelque chose à quelqu'un."
+   }
+  ],
+  "vocab": [
+   [
+    "to hand",
+    "tendre, remettre"
+   ],
+   [
+    "to file",
+    "classer"
+   ],
+   [
+    "folder",
+    "chemise, dossier"
+   ]
+  ]
+ },
+ {
+  "id": "p1-013",
+  "part": 1,
+  "tag": "Passif d'état",
+  "scene": "Au bord d'un lac, plusieurs bateaux sont amarrés à un ponton en bois ; l'eau est calme et personne n'est à bord.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Some boats are tied to a dock.",
+      "ok": true
+     },
+     {
+      "t": "Some people are rowing across a lake.",
+      "why": "Personne n'est à bord."
+     },
+     {
+      "t": "A boat is being repaired on the shore.",
+      "why": "Aucune réparation en cours."
+     },
+     {
+      "t": "Waves are crashing against the dock.",
+      "why": "L'eau est calme."
+     }
+    ],
+    "exp": "Tied to a dock = amarrés à un ponton. Docked ou moored sont des synonymes fréquents."
+   }
+  ],
+  "vocab": [
+   [
+    "dock",
+    "ponton, quai"
+   ],
+   [
+    "moored",
+    "amarré"
+   ],
+   [
+    "to row",
+    "ramer"
+   ]
+  ]
+ },
+ {
+  "id": "p1-014",
+  "part": 1,
+  "tag": "Posture",
+  "scene": "Un homme est agenouillé dans un jardin et plante des fleurs ; un arrosoir est posé à côté de lui.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "A man is kneeling on the ground.",
+      "ok": true
+     },
+     {
+      "t": "A man is watering some plants.",
+      "why": "L'arrosoir est posé à côté, il ne s'en sert pas."
+     },
+     {
+      "t": "A man is mowing the lawn.",
+      "why": "Action non représentée."
+     },
+     {
+      "t": "A man is leaning against a fence.",
+      "why": "Il est agenouillé, pas appuyé."
+     }
+    ],
+    "exp": "Kneel = s'agenouiller. Les distracteurs reprennent souvent un objet présent (watering can) avec une action fausse."
+   }
+  ],
+  "vocab": [
+   [
+    "to kneel",
+    "s'agenouiller"
+   ],
+   [
+    "watering can",
+    "arrosoir"
+   ],
+   [
+    "to mow",
+    "tondre"
+   ]
+  ]
+ },
+ {
+  "id": "p1-015",
+  "part": 1,
+  "tag": "Disposition spatiale",
+  "scene": "Une salle de conférence prête : des bouteilles d'eau et des carnets sont disposés devant chaque siège autour d'une longue table.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Notepads have been set out at each seat.",
+      "ok": true
+     },
+     {
+      "t": "Attendees are taking notes.",
+      "why": "La salle est vide."
+     },
+     {
+      "t": "Some bottles are being opened.",
+      "why": "Personne n'ouvre les bouteilles."
+     },
+     {
+      "t": "The table is being cleared.",
+      "why": "Rien n'est débarrassé, la table est dressée."
+     }
+    ],
+    "exp": "Set out = disposer, préparer. Have been set out = c'est déjà fait."
+   }
+  ],
+  "vocab": [
+   [
+    "to set out",
+    "disposer"
+   ],
+   [
+    "to clear a table",
+    "débarrasser"
+   ],
+   [
+    "notepad",
+    "bloc-notes"
+   ]
+  ]
+ },
+ {
+  "id": "p1-016",
+  "part": 1,
+  "tag": "Action précise",
+  "scene": "Sur un chantier, deux ouvriers portent ensemble une longue poutre en bois vers un échafaudage.",
+  "questions": [
+   {
+    "options": [
+     {
+      "t": "Two workers are carrying a beam.",
+      "ok": true
+     },
+     {
+      "t": "Some scaffolding is being taken down.",
+      "why": "L'échafaudage est en place."
+     },
+     {
+      "t": "The workers are climbing a ladder.",
+      "why": "Ils marchent vers l'échafaudage, ils ne grimpent pas."
+     },
+     {
+      "t": "Some wood is being cut with a saw.",
+      "why": "Aucune découpe."
+     }
+    ],
+    "exp": "Carry = porter en déplaçant. Beam = poutre."
+   }
+  ],
+  "vocab": [
+   [
+    "beam",
+    "poutre"
+   ],
+   [
+    "scaffolding",
+    "échafaudage"
+   ],
+   [
+    "ladder",
+    "échelle"
+   ]
+  ]
+ }
+]

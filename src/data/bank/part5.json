@@ -1,0 +1,2182 @@
+[
+ {
+  "id": "p5-001",
+  "part": 5,
+  "tag": "Inversion après adverbe négatif",
+  "questions": [
+   {
+    "q": "Under no circumstances ____ confidential client data be shared via personal e-mail accounts.",
+    "options": [
+     {
+      "t": "should",
+      "ok": true
+     },
+     {
+      "t": "shouldn't",
+      "why": "Double négation : « Under no circumstances » est déjà négatif."
+     },
+     {
+      "t": "must not",
+      "why": "Même problème de double négation."
+     },
+     {
+      "t": "can be",
+      "why": "Donnerait « can be be shared » : structure impossible."
+     }
+    ],
+    "exp": "Après une expression négative en tête de phrase (Under no circumstances, Never, Rarely, At no time…), on inverse auxiliaire et sujet : « should + sujet + be shared »."
+   }
+  ],
+  "vocab": [
+   [
+    "under no circumstances",
+    "en aucun cas"
+   ],
+   [
+    "confidential",
+    "confidentiel"
+   ]
+  ]
+ },
+ {
+  "id": "p5-002",
+  "part": 5,
+  "tag": "Subjonctif mandatif",
+  "questions": [
+   {
+    "q": "The auditors recommended that the company ____ its inventory procedures before the next fiscal year.",
+    "options": [
+     {
+      "t": "revises",
+      "why": "Indicatif présent avec -s : interdit après « recommend that » en anglais formel."
+     },
+     {
+      "t": "revise",
+      "ok": true
+     },
+     {
+      "t": "will revise",
+      "why": "Le futur ne s'emploie pas dans une proposition au subjonctif."
+     },
+     {
+      "t": "revised",
+      "why": "Prétérit : concordance des temps à la française, fausse ici."
+     }
+    ],
+    "exp": "Après recommend / insist / demand / suggest / require that, on emploie le subjonctif : base verbale sans -s, même à la 3e personne."
+   }
+  ],
+  "vocab": [
+   [
+    "auditor",
+    "auditeur, commissaire aux comptes"
+   ],
+   [
+    "inventory",
+    "stocks, inventaire"
+   ],
+   [
+    "fiscal year",
+    "exercice comptable"
+   ]
+  ]
+ },
+ {
+  "id": "p5-003",
+  "part": 5,
+  "tag": "Inversion conditionnelle (Had)",
+  "questions": [
+   {
+    "q": "____ the shipment been inspected more thoroughly, the defect would have been detected before distribution.",
+    "options": [
+     {
+      "t": "If",
+      "why": "« If » exige l'auxiliaire : « If the shipment had been… »."
+     },
+     {
+      "t": "Should",
+      "why": "« Should » inversé exprime une hypothèse future (Should the shipment be…)."
+     },
+     {
+      "t": "Had",
+      "ok": true
+     },
+     {
+      "t": "Were",
+      "why": "« Were… to » porte sur le présent ou le futur, incompatible avec « would have been »."
+     }
+    ],
+    "exp": "Conditionnel passé (3e type) sans « if » : Had + sujet + participe passé. « Had the shipment been inspected » = « If the shipment had been inspected »."
+   }
+  ],
+  "vocab": [
+   [
+    "thoroughly",
+    "minutieusement"
+   ],
+   [
+    "defect",
+    "défaut"
+   ]
+  ]
+ },
+ {
+  "id": "p5-004",
+  "part": 5,
+  "tag": "Lexique : verbes de réduction",
+  "questions": [
+   {
+    "q": "The new CFO has been tasked with ____ the company's debt, which ballooned during the expansion phase.",
+    "options": [
+     {
+      "t": "curtailing",
+      "ok": true
+     },
+     {
+      "t": "prolonging",
+      "why": "Contresens : prolonger une dette n'est pas l'objectif."
+     },
+     {
+      "t": "detaining",
+      "why": "Faux ami : « detain » = retenir quelqu'un (en détention), pas « détenir »."
+     },
+     {
+      "t": "deterring",
+      "why": "« Deter » = dissuader, s'emploie pour des personnes ou des actes."
+     }
+    ],
+    "exp": "« Curtail » = réduire, restreindre (dépenses, dette, activités). Synonymes : rein in, scale back, pare down."
+   }
+  ],
+  "vocab": [
+   [
+    "CFO (Chief Financial Officer)",
+    "directeur financier"
+   ],
+   [
+    "to curtail",
+    "réduire, restreindre"
+   ],
+   [
+    "to balloon",
+    "gonfler rapidement"
+   ]
+  ]
+ },
+ {
+  "id": "p5-005",
+  "part": 5,
+  "tag": "Phrasal verbs",
+  "questions": [
+   {
+    "q": "Negotiations with the union broke ____ after management refused to reconsider the proposed pay freeze.",
+    "options": [
+     {
+      "t": "out",
+      "why": "« Break out » = éclater (guerre, incendie, épidémie)."
+     },
+     {
+      "t": "through",
+      "why": "« Break through » = percer, faire une percée : sens inverse."
+     },
+     {
+      "t": "down",
+      "ok": true
+     },
+     {
+      "t": "in",
+      "why": "« Break in » = entrer par effraction ou interrompre."
+     }
+    ],
+    "exp": "« Negotiations / talks break down » = les négociations échouent, sont rompues."
+   }
+  ],
+  "vocab": [
+   [
+    "union",
+    "syndicat"
+   ],
+   [
+    "pay freeze",
+    "gel des salaires"
+   ],
+   [
+    "to break down",
+    "échouer (négociations), tomber en panne"
+   ]
+  ]
+ },
+ {
+  "id": "p5-006",
+  "part": 5,
+  "tag": "Préposition dépendante",
+  "questions": [
+   {
+    "q": "Ms. Delacroix's promotion is contingent ____ the successful completion of the merger.",
+    "options": [
+     {
+      "t": "of",
+      "why": "Calque du français « dépendant de »."
+     },
+     {
+      "t": "to",
+      "why": "Préposition non idiomatique avec contingent."
+     },
+     {
+      "t": "upon",
+      "ok": true
+     },
+     {
+      "t": "with",
+      "why": "Préposition non idiomatique avec contingent."
+     }
+    ],
+    "exp": "« Contingent on / upon » = subordonné à, conditionné par. Collocation fixe à mémoriser."
+   }
+  ],
+  "vocab": [
+   [
+    "contingent upon",
+    "subordonné à"
+   ],
+   [
+    "merger",
+    "fusion"
+   ]
+  ]
+ },
+ {
+  "id": "p5-007",
+  "part": 5,
+  "tag": "Forme du mot (adverbe)",
+  "questions": [
+   {
+    "q": "Despite the ____ volatile market, the firm reported record profits in the third quarter.",
+    "options": [
+     {
+      "t": "notorious",
+      "why": "Deux adjectifs juxtaposés sans virgule : il faut un adverbe pour modifier « volatile »."
+     },
+     {
+      "t": "notoriety",
+      "why": "Nom : impossible devant un adjectif."
+     },
+     {
+      "t": "notoriously",
+      "ok": true
+     },
+     {
+      "t": "notoriousness",
+      "why": "Nom : impossible devant un adjectif."
+     }
+    ],
+    "exp": "Un adjectif (volatile) est modifié par un adverbe (-ly) : « notoriously volatile » = notoirement instable."
+   }
+  ],
+  "vocab": [
+   [
+    "volatile",
+    "instable, volatil"
+   ],
+   [
+    "notoriously",
+    "notoirement (souvent négatif)"
+   ]
+  ]
+ },
+ {
+  "id": "p5-008",
+  "part": 5,
+  "tag": "Inversion (Not only)",
+  "questions": [
+   {
+    "q": "Not only ____ the merger reduce operating costs, but it will also strengthen our presence in Asia.",
+    "options": [
+     {
+      "t": "will",
+      "ok": true
+     },
+     {
+      "t": "it will",
+      "why": "Absence d'inversion après « Not only » en tête."
+     },
+     {
+      "t": "does",
+      "why": "Présent incompatible avec « will also » dans la 2e partie."
+     },
+     {
+      "t": "has",
+      "why": "« Has » exige un participe passé (reduced)."
+     }
+    ],
+    "exp": "« Not only » en tête de phrase déclenche l'inversion : Not only + auxiliaire + sujet + verbe. Le temps est imposé par « will also »."
+   }
+  ],
+  "vocab": [
+   [
+    "operating costs",
+    "coûts d'exploitation"
+   ],
+   [
+    "to strengthen",
+    "renforcer"
+   ]
+  ]
+ },
+ {
+  "id": "p5-009",
+  "part": 5,
+  "tag": "Futur antérieur",
+  "questions": [
+   {
+    "q": "By the time the new regulations come into force next spring, the company ____ its entire fleet to electric vehicles.",
+    "options": [
+     {
+      "t": "will convert",
+      "why": "« By the time » + échéance future appelle une action achevée avant ce point : futur antérieur."
+     },
+     {
+      "t": "has converted",
+      "why": "Present perfect : ancré dans le présent, incompatible avec « next spring »."
+     },
+     {
+      "t": "converts",
+      "why": "Présent simple : pas de valeur d'accomplissement."
+     },
+     {
+      "t": "will have converted",
+      "ok": true
+     }
+    ],
+    "exp": "By the time + présent (sens futur) → proposition principale au futur antérieur (will have + participe passé)."
+   }
+  ],
+  "vocab": [
+   [
+    "to come into force",
+    "entrer en vigueur"
+   ],
+   [
+    "fleet",
+    "flotte (de véhicules)"
+   ]
+  ]
+ },
+ {
+  "id": "p5-010",
+  "part": 5,
+  "tag": "Paronymes et faux amis",
+  "questions": [
+   {
+    "q": "The board will ____ its final decision on the acquisition until the due diligence report is complete.",
+    "options": [
+     {
+      "t": "defer",
+      "ok": true
+     },
+     {
+      "t": "differ",
+      "why": "Paronyme : « differ » = être différent."
+     },
+     {
+      "t": "deliver",
+      "why": "« Deliver a decision » existe, mais « until » impose l'idée de report."
+     },
+     {
+      "t": "prevent",
+      "why": "Faux ami : « prevent » = empêcher, pas prévenir."
+     }
+    ],
+    "exp": "« Defer » = reporter, différer. « Until » est l'indice décisif : on repousse la décision jusqu'à la fin de l'audit."
+   }
+  ],
+  "vocab": [
+   [
+    "to defer",
+    "reporter, différer"
+   ],
+   [
+    "due diligence",
+    "audit préalable (acquisition)"
+   ],
+   [
+    "board",
+    "conseil d'administration"
+   ]
+  ]
+ },
+ {
+  "id": "p5-011",
+  "part": 5,
+  "tag": "Pronom relatif",
+  "questions": [
+   {
+    "q": "The consultants interviewed forty employees, most of ____ expressed concerns about the new scheduling software.",
+    "options": [
+     {
+      "t": "them",
+      "why": "Créerait deux propositions principales juxtaposées par une virgule (comma splice)."
+     },
+     {
+      "t": "who",
+      "why": "Après une préposition (of), on emploie « whom »."
+     },
+     {
+      "t": "which",
+      "why": "« Which » renvoie à des choses ; ici, des personnes."
+     },
+     {
+      "t": "whom",
+      "ok": true
+     }
+    ],
+    "exp": "Quantificateur + of + relatif : most of whom (personnes), most of which (choses)."
+   }
+  ],
+  "vocab": [
+   [
+    "to express concerns",
+    "faire part d'inquiétudes"
+   ],
+   [
+    "scheduling software",
+    "logiciel de planification"
+   ]
+  ]
+ },
+ {
+  "id": "p5-012",
+  "part": 5,
+  "tag": "Paronymes et faux amis",
+  "questions": [
+   {
+    "q": "Applicants who fail to submit the required documentation by the deadline will not be ____ for the grant.",
+    "options": [
+     {
+      "t": "legible",
+      "why": "Paronyme : « legible » = lisible."
+     },
+     {
+      "t": "eligible",
+      "ok": true
+     },
+     {
+      "t": "liable",
+      "why": "« Liable for » = juridiquement responsable de : contresens."
+     },
+     {
+      "t": "entitled",
+      "why": "« Entitled » se construit avec « to », pas « for »."
+     }
+    ],
+    "exp": "« Eligible for » = admissible à, remplir les conditions pour."
+   }
+  ],
+  "vocab": [
+   [
+    "grant",
+    "subvention, bourse"
+   ],
+   [
+    "eligible for",
+    "admissible à"
+   ],
+   [
+    "applicant",
+    "candidat"
+   ]
+  ]
+ },
+ {
+  "id": "p5-013",
+  "part": 5,
+  "tag": "Inversion après adverbe négatif",
+  "questions": [
+   {
+    "q": "Seldom ____ such a sharp decline in quarterly revenue.",
+    "options": [
+     {
+      "t": "has the firm experienced",
+      "ok": true
+     },
+     {
+      "t": "the firm has experienced",
+      "why": "Pas d'inversion après Seldom en tête."
+     },
+     {
+      "t": "has experienced the firm",
+      "why": "Ordre verbe et sujet incorrect."
+     },
+     {
+      "t": "did the firm experienced",
+      "why": "Did exige la base verbale (experience)."
+     }
+    ],
+    "exp": "Seldom, Rarely, Hardly ever en tête imposent l'inversion auxiliaire + sujet."
+   }
+  ],
+  "vocab": [
+   [
+    "sharp decline",
+    "forte baisse"
+   ],
+   [
+    "seldom",
+    "rarement"
+   ]
+  ]
+ },
+ {
+  "id": "p5-014",
+  "part": 5,
+  "tag": "Inversion (No sooner)",
+  "questions": [
+   {
+    "q": "No sooner ____ the contract than the client requested further changes.",
+    "options": [
+     {
+      "t": "had we signed",
+      "ok": true
+     },
+     {
+      "t": "we had signed",
+      "why": "Pas d'inversion après No sooner."
+     },
+     {
+      "t": "did we sign",
+      "why": "No sooner… than se construit au plus-que-parfait."
+     },
+     {
+      "t": "have we signed",
+      "why": "Present perfect incompatible avec le récit passé."
+     }
+    ],
+    "exp": "No sooner had + sujet + participe passé… than = à peine… que."
+   }
+  ],
+  "vocab": [
+   [
+    "no sooner… than",
+    "à peine… que"
+   ]
+  ]
+ },
+ {
+  "id": "p5-015",
+  "part": 5,
+  "tag": "Inversion (Only after)",
+  "questions": [
+   {
+    "q": "Only after the safety inspection was completed ____ to resume operations.",
+    "options": [
+     {
+      "t": "was the plant allowed",
+      "ok": true
+     },
+     {
+      "t": "the plant was allowed",
+      "why": "Only after en tête impose l'inversion dans la principale."
+     },
+     {
+      "t": "allowed the plant",
+      "why": "Structure impossible."
+     },
+     {
+      "t": "the plant allowed",
+      "why": "Voix active fausse et pas d'inversion."
+     }
+    ],
+    "exp": "Only after/when/if + proposition, puis inversion dans la principale."
+   }
+  ],
+  "vocab": [
+   [
+    "to resume",
+    "reprendre"
+   ]
+  ]
+ },
+ {
+  "id": "p5-016",
+  "part": 5,
+  "tag": "Inversion (Hardly)",
+  "questions": [
+   {
+    "q": "Hardly ____ the presentation when the projector shut down.",
+    "options": [
+     {
+      "t": "had Ms. Ruiz begun",
+      "ok": true
+     },
+     {
+      "t": "Ms. Ruiz had begun",
+      "why": "Pas d'inversion."
+     },
+     {
+      "t": "did Ms. Ruiz began",
+      "why": "Did + prétérit : double marque du passé."
+     },
+     {
+      "t": "Ms. Ruiz began",
+      "why": "Pas d'inversion et mauvais temps."
+     }
+    ],
+    "exp": "Hardly had… when = à peine… que."
+   }
+  ],
+  "vocab": [
+   [
+    "to shut down",
+    "s'éteindre"
+   ]
+  ]
+ },
+ {
+  "id": "p5-017",
+  "part": 5,
+  "tag": "Inversion conditionnelle (Were)",
+  "questions": [
+   {
+    "q": "____ the proposal to be approved, construction could begin as early as March.",
+    "options": [
+     {
+      "t": "Were",
+      "ok": true
+     },
+     {
+      "t": "Had",
+      "why": "Had exige un participe passé."
+     },
+     {
+      "t": "Should",
+      "why": "Should + base verbale (Should the proposal be approved), pas to be."
+     },
+     {
+      "t": "If",
+      "why": "If exige un verbe conjugué (If the proposal were to be approved)."
+     }
+    ],
+    "exp": "Were + sujet + to + verbe = hypothèse formelle sur le futur."
+   }
+  ],
+  "vocab": [
+   [
+    "as early as",
+    "dès"
+   ]
+  ]
+ },
+ {
+  "id": "p5-018",
+  "part": 5,
+  "tag": "Subjonctif mandatif",
+  "questions": [
+   {
+    "q": "The committee has requested that the vendor ____ a revised timeline by Monday.",
+    "options": [
+     {
+      "t": "submit",
+      "ok": true
+     },
+     {
+      "t": "submits",
+      "why": "Indicatif interdit après request that."
+     },
+     {
+      "t": "submitted",
+      "why": "Concordance des temps à la française."
+     },
+     {
+      "t": "will submit",
+      "why": "Pas de futur au subjonctif."
+     }
+    ],
+    "exp": "Request, require, demand, insist + that + base verbale."
+   }
+  ],
+  "vocab": [
+   [
+    "timeline",
+    "calendrier"
+   ]
+  ]
+ },
+ {
+  "id": "p5-019",
+  "part": 5,
+  "tag": "Subjonctif (It is vital)",
+  "questions": [
+   {
+    "q": "It is vital that every employee ____ the new data protection guidelines.",
+    "options": [
+     {
+      "t": "follow",
+      "ok": true
+     },
+     {
+      "t": "follows",
+      "why": "Indicatif interdit après It is vital that."
+     },
+     {
+      "t": "following",
+      "why": "Pas de verbe conjugué."
+     },
+     {
+      "t": "to follow",
+      "why": "Infinitif impossible après that."
+     }
+    ],
+    "exp": "It is essential/vital/crucial that + base verbale."
+   }
+  ],
+  "vocab": [
+   [
+    "guidelines",
+    "consignes, directives"
+   ]
+  ]
+ },
+ {
+  "id": "p5-020",
+  "part": 5,
+  "tag": "Causatif",
+  "questions": [
+   {
+    "q": "The manager had the entire report ____ before the board meeting.",
+    "options": [
+     {
+      "t": "proofread",
+      "ok": true
+     },
+     {
+      "t": "proofreading",
+      "why": "Have + objet + -ing signifie autre chose (tolérer)."
+     },
+     {
+      "t": "to proofread",
+      "why": "Have + objet + to : impossible."
+     },
+     {
+      "t": "proofreads",
+      "why": "Forme conjuguée impossible après l'objet."
+     }
+    ],
+    "exp": "Have something done : faire faire quelque chose. Proofread a la même forme au participe passé."
+   }
+  ],
+  "vocab": [
+   [
+    "to proofread",
+    "relire, corriger"
+   ]
+  ]
+ },
+ {
+  "id": "p5-021",
+  "part": 5,
+  "tag": "Gérondif après préposition",
+  "questions": [
+   {
+    "q": "The board is committed to ____ carbon emissions by 40 percent.",
+    "options": [
+     {
+      "t": "reducing",
+      "ok": true
+     },
+     {
+      "t": "reduce",
+      "why": "To est ici une préposition (committed to) : il faut le gérondif."
+     },
+     {
+      "t": "reduced",
+      "why": "Participe passé impossible."
+     },
+     {
+      "t": "have reduced",
+      "why": "Infinitif parfait hors contexte."
+     }
+    ],
+    "exp": "Be committed to, look forward to, be used to, object to + -ing."
+   }
+  ],
+  "vocab": [
+   [
+    "to be committed to",
+    "s'engager à"
+   ]
+  ]
+ },
+ {
+  "id": "p5-022",
+  "part": 5,
+  "tag": "Verbe + infinitif ou gérondif",
+  "questions": [
+   {
+    "q": "The supplier has agreed ____ the delivery fee for orders over $500.",
+    "options": [
+     {
+      "t": "to waive",
+      "ok": true
+     },
+     {
+      "t": "waiving",
+      "why": "Agree se construit avec to + base."
+     },
+     {
+      "t": "waive",
+      "why": "Base verbale sans to impossible."
+     },
+     {
+      "t": "waived",
+      "why": "Forme conjuguée impossible."
+     }
+    ],
+    "exp": "Agree, decline, refuse, offer + to + verbe."
+   }
+  ],
+  "vocab": [
+   [
+    "to waive",
+    "renoncer à (un frais), exonérer"
+   ]
+  ]
+ },
+ {
+  "id": "p5-023",
+  "part": 5,
+  "tag": "Verbe + gérondif",
+  "questions": [
+   {
+    "q": "Several shareholders suggested ____ the vote until more information was available.",
+    "options": [
+     {
+      "t": "postponing",
+      "ok": true
+     },
+     {
+      "t": "to postpone",
+      "why": "Suggest ne se construit pas avec l'infinitif."
+     },
+     {
+      "t": "postpone",
+      "why": "Base verbale seule impossible ici."
+     },
+     {
+      "t": "postponed",
+      "why": "Forme conjuguée impossible."
+     }
+    ],
+    "exp": "Suggest + -ing ou suggest that + subjonctif."
+   }
+  ],
+  "vocab": [
+   [
+    "to postpone",
+    "reporter"
+   ],
+   [
+    "shareholder",
+    "actionnaire"
+   ]
+  ]
+ },
+ {
+  "id": "p5-024",
+  "part": 5,
+  "tag": "Concordance (wish)",
+  "questions": [
+   {
+    "q": "Many staff members wish the company ____ them more notice about the schedule change.",
+    "options": [
+     {
+      "t": "had given",
+      "ok": true
+     },
+     {
+      "t": "gives",
+      "why": "Wish + présent impossible pour un regret passé."
+     },
+     {
+      "t": "will give",
+      "why": "Wish + will impossible."
+     },
+     {
+      "t": "has given",
+      "why": "Present perfect impossible après wish."
+     }
+    ],
+    "exp": "Wish + plus-que-parfait = regret concernant le passé."
+   }
+  ],
+  "vocab": [
+   [
+    "notice",
+    "préavis"
+   ]
+  ]
+ },
+ {
+  "id": "p5-025",
+  "part": 5,
+  "tag": "Temps (present perfect continu)",
+  "questions": [
+   {
+    "q": "Ms. Novak ____ for the firm since it opened its Toronto office in 2015.",
+    "options": [
+     {
+      "t": "has been working",
+      "ok": true
+     },
+     {
+      "t": "is working",
+      "why": "Since impose le present perfect."
+     },
+     {
+      "t": "worked",
+      "why": "Prétérit incompatible avec since + action qui continue."
+     },
+     {
+      "t": "had worked",
+      "why": "Plus-que-parfait sans repère passé."
+     }
+    ],
+    "exp": "Since + point de départ = present perfect (continu)."
+   }
+  ],
+  "vocab": [
+   [
+    "since",
+    "depuis"
+   ]
+  ]
+ },
+ {
+  "id": "p5-026",
+  "part": 5,
+  "tag": "Accord sujet-verbe",
+  "questions": [
+   {
+    "q": "Neither the manager nor her assistants ____ aware of the policy change.",
+    "options": [
+     {
+      "t": "were",
+      "ok": true
+     },
+     {
+      "t": "was",
+      "why": "Avec neither… nor, le verbe s'accorde avec le sujet le plus proche (assistants, pluriel)."
+     },
+     {
+      "t": "is",
+      "why": "Singulier et présent incompatibles."
+     },
+     {
+      "t": "has been",
+      "why": "Singulier."
+     }
+    ],
+    "exp": "Neither A nor B : accord avec B."
+   }
+  ],
+  "vocab": [
+   [
+    "to be aware of",
+    "être au courant de"
+   ]
+  ]
+ },
+ {
+  "id": "p5-027",
+  "part": 5,
+  "tag": "Accord sujet-verbe",
+  "questions": [
+   {
+    "q": "The number of applicants for the position ____ doubled since last year.",
+    "options": [
+     {
+      "t": "has",
+      "ok": true
+     },
+     {
+      "t": "have",
+      "why": "The number of = singulier."
+     },
+     {
+      "t": "are",
+      "why": "Singulier requis, et mauvais auxiliaire."
+     },
+     {
+      "t": "having",
+      "why": "Pas de verbe conjugué."
+     }
+    ],
+    "exp": "The number of (le nombre de) est singulier. A number of (un certain nombre de) est pluriel."
+   }
+  ],
+  "vocab": [
+   [
+    "applicant",
+    "candidat"
+   ]
+  ]
+ },
+ {
+  "id": "p5-028",
+  "part": 5,
+  "tag": "Comparatif",
+  "questions": [
+   {
+    "q": "The new model is considerably ____ than its predecessor.",
+    "options": [
+     {
+      "t": "more efficient",
+      "ok": true
+     },
+     {
+      "t": "efficienter",
+      "why": "Les adjectifs longs prennent more."
+     },
+     {
+      "t": "most efficient",
+      "why": "Superlatif incompatible avec than."
+     },
+     {
+      "t": "efficiently",
+      "why": "Adverbe impossible après is."
+     }
+    ],
+    "exp": "Considerably, far, much modifient un comparatif."
+   }
+  ],
+  "vocab": [
+   [
+    "predecessor",
+    "prédécesseur"
+   ]
+  ]
+ },
+ {
+  "id": "p5-029",
+  "part": 5,
+  "tag": "Corrélation",
+  "questions": [
+   {
+    "q": "The more customers we survey, the ____ our forecasts become.",
+    "options": [
+     {
+      "t": "more accurate",
+      "ok": true
+     },
+     {
+      "t": "most accurate",
+      "why": "La structure est the + comparatif, the + comparatif."
+     },
+     {
+      "t": "accurately",
+      "why": "Adverbe impossible après become."
+     },
+     {
+      "t": "accuracy",
+      "why": "Nom impossible."
+     }
+    ],
+    "exp": "The more…, the more… : double comparatif."
+   }
+  ],
+  "vocab": [
+   [
+    "forecast",
+    "prévision"
+   ],
+   [
+    "accurate",
+    "précis"
+   ]
+  ]
+ },
+ {
+  "id": "p5-030",
+  "part": 5,
+  "tag": "Pronom réfléchi",
+  "questions": [
+   {
+    "q": "The CEO answered the journalists' questions ____ rather than delegating to her spokesperson.",
+    "options": [
+     {
+      "t": "herself",
+      "ok": true
+     },
+     {
+      "t": "her",
+      "why": "Pronom objet : sens différent."
+     },
+     {
+      "t": "hers",
+      "why": "Pronom possessif."
+     },
+     {
+      "t": "her own",
+      "why": "Exige un nom ensuite."
+     }
+    ],
+    "exp": "Pronom réfléchi d'insistance : elle-même."
+   }
+  ],
+  "vocab": [
+   [
+    "spokesperson",
+    "porte-parole"
+   ]
+  ]
+ },
+ {
+  "id": "p5-031",
+  "part": 5,
+  "tag": "Pronom relatif",
+  "questions": [
+   {
+    "q": "The consultant ____ recommendations we implemented last year has been rehired.",
+    "options": [
+     {
+      "t": "whose",
+      "ok": true
+     },
+     {
+      "t": "who",
+      "why": "Exige un verbe directement après."
+     },
+     {
+      "t": "whom",
+      "why": "Ne peut précéder un nom."
+     },
+     {
+      "t": "which",
+      "why": "Ne renvoie pas à une personne possédant quelque chose."
+     }
+    ],
+    "exp": "Whose + nom = dont le, dont les."
+   }
+  ],
+  "vocab": [
+   [
+    "to rehire",
+    "réembaucher"
+   ]
+  ]
+ },
+ {
+  "id": "p5-032",
+  "part": 5,
+  "tag": "Pronom relatif",
+  "questions": [
+   {
+    "q": "This is the warehouse ____ the stolen equipment was eventually found.",
+    "options": [
+     {
+      "t": "where",
+      "ok": true
+     },
+     {
+      "t": "which",
+      "why": "Which exigerait une préposition (in which)."
+     },
+     {
+      "t": "who",
+      "why": "Ne renvoie pas à un lieu."
+     },
+     {
+      "t": "whose",
+      "why": "Exige un nom."
+     }
+    ],
+    "exp": "Where = in which pour un lieu."
+   }
+  ],
+  "vocab": [
+   [
+    "eventually",
+    "finalement"
+   ]
+  ]
+ },
+ {
+  "id": "p5-033",
+  "part": 5,
+  "tag": "Connecteur",
+  "questions": [
+   {
+    "q": "____ the merger was announced weeks ago, many employees remain uncertain about their roles.",
+    "options": [
+     {
+      "t": "Although",
+      "ok": true
+     },
+     {
+      "t": "Despite",
+      "why": "Despite est suivi d'un nom, pas d'une proposition."
+     },
+     {
+      "t": "Because",
+      "why": "Lien de cause illogique."
+     },
+     {
+      "t": "However",
+      "why": "Adverbe qui ne peut introduire une subordonnée."
+     }
+    ],
+    "exp": "Although + proposition / despite + nom ou -ing."
+   }
+  ],
+  "vocab": [
+   [
+    "uncertain",
+    "incertain"
+   ]
+  ]
+ },
+ {
+  "id": "p5-034",
+  "part": 5,
+  "tag": "Connecteur",
+  "questions": [
+   {
+    "q": "____ its high price, the premium plan has attracted thousands of new subscribers.",
+    "options": [
+     {
+      "t": "Despite",
+      "ok": true
+     },
+     {
+      "t": "Although",
+      "why": "Exige une proposition avec verbe."
+     },
+     {
+      "t": "Even",
+      "why": "Ne peut pas introduire un nom seul."
+     },
+     {
+      "t": "Unless",
+      "why": "Condition : sens illogique."
+     }
+    ],
+    "exp": "Despite + groupe nominal."
+   }
+  ],
+  "vocab": [
+   [
+    "subscriber",
+    "abonné"
+   ]
+  ]
+ },
+ {
+  "id": "p5-035",
+  "part": 5,
+  "tag": "Connecteur",
+  "questions": [
+   {
+    "q": "The shipment will be delayed ____ the port strike continues through the weekend.",
+    "options": [
+     {
+      "t": "if",
+      "ok": true
+     },
+     {
+      "t": "unless",
+      "why": "Sens inverse : le retard dépend de la grève qui continue."
+     },
+     {
+      "t": "despite",
+      "why": "Exige un nom."
+     },
+     {
+      "t": "whereas",
+      "why": "Opposition, illogique ici."
+     }
+    ],
+    "exp": "If = si, condition directe."
+   }
+  ],
+  "vocab": [
+   [
+    "strike",
+    "grève"
+   ]
+  ]
+ },
+ {
+  "id": "p5-036",
+  "part": 5,
+  "tag": "Connecteur",
+  "questions": [
+   {
+    "q": "Please keep your receipt ____ you need to return the item.",
+    "options": [
+     {
+      "t": "in case",
+      "ok": true
+     },
+     {
+      "t": "so that",
+      "why": "Exprime un but, sens différent."
+     },
+     {
+      "t": "as long as",
+      "why": "Condition, sens différent."
+     },
+     {
+      "t": "even though",
+      "why": "Concession, illogique."
+     }
+    ],
+    "exp": "In case = au cas où (précaution)."
+   }
+  ],
+  "vocab": [
+   [
+    "receipt",
+    "reçu, ticket de caisse"
+   ]
+  ]
+ },
+ {
+  "id": "p5-037",
+  "part": 5,
+  "tag": "Préposition",
+  "questions": [
+   {
+    "q": "All invoices must be paid ____ thirty days of receipt.",
+    "options": [
+     {
+      "t": "within",
+      "ok": true
+     },
+     {
+      "t": "during",
+      "why": "During + période nommée (during the meeting)."
+     },
+     {
+      "t": "since",
+      "why": "Point de départ passé."
+     },
+     {
+      "t": "by",
+      "why": "By + date limite, pas durée."
+     }
+    ],
+    "exp": "Within + durée = dans un délai de."
+   }
+  ],
+  "vocab": [
+   [
+    "invoice",
+    "facture"
+   ]
+  ]
+ },
+ {
+  "id": "p5-038",
+  "part": 5,
+  "tag": "Préposition",
+  "questions": [
+   {
+    "q": "Ms. Kaur will be ____ charge of the Asia-Pacific division starting next month.",
+    "options": [
+     {
+      "t": "in",
+      "ok": true
+     },
+     {
+      "t": "on",
+      "why": "Pas de collocation on charge of."
+     },
+     {
+      "t": "at",
+      "why": "Pas de collocation at charge of."
+     },
+     {
+      "t": "under",
+      "why": "Sens inverse."
+     }
+    ],
+    "exp": "In charge of = responsable de."
+   }
+  ],
+  "vocab": [
+   [
+    "division",
+    "département, division"
+   ]
+  ]
+ },
+ {
+  "id": "p5-039",
+  "part": 5,
+  "tag": "Préposition",
+  "questions": [
+   {
+    "q": "The museum's renovation was carried out ____ accordance with strict heritage guidelines.",
+    "options": [
+     {
+      "t": "in",
+      "ok": true
+     },
+     {
+      "t": "with",
+      "why": "Collocation fixe : in accordance with."
+     },
+     {
+      "t": "by",
+      "why": "Pas de collocation by accordance."
+     },
+     {
+      "t": "on",
+      "why": "Pas de collocation on accordance."
+     }
+    ],
+    "exp": "In accordance with = conformément à."
+   }
+  ],
+  "vocab": [
+   [
+    "heritage",
+    "patrimoine"
+   ]
+  ]
+ },
+ {
+  "id": "p5-040",
+  "part": 5,
+  "tag": "Préposition",
+  "questions": [
+   {
+    "q": "The new branch is located ____ walking distance of the central station.",
+    "options": [
+     {
+      "t": "within",
+      "ok": true
+     },
+     {
+      "t": "among",
+      "why": "Among = parmi."
+     },
+     {
+      "t": "between",
+      "why": "Exige deux éléments."
+     },
+     {
+      "t": "along",
+      "why": "Le long de."
+     }
+    ],
+    "exp": "Within walking distance of = à distance de marche de."
+   }
+  ],
+  "vocab": [
+   [
+    "branch",
+    "agence, succursale"
+   ]
+  ]
+ },
+ {
+  "id": "p5-041",
+  "part": 5,
+  "tag": "Phrasal verbs",
+  "questions": [
+   {
+    "q": "The marketing team came ____ with an original slogan for the campaign.",
+    "options": [
+     {
+      "t": "up",
+      "ok": true
+     },
+     {
+      "t": "across",
+      "why": "Come across = tomber sur."
+     },
+     {
+      "t": "over",
+      "why": "Come over = venir chez quelqu'un."
+     },
+     {
+      "t": "out",
+      "why": "Come out = sortir, paraître."
+     }
+    ],
+    "exp": "Come up with = trouver, imaginer (une idée)."
+   }
+  ],
+  "vocab": [
+   [
+    "slogan",
+    "slogan"
+   ]
+  ]
+ },
+ {
+  "id": "p5-042",
+  "part": 5,
+  "tag": "Phrasal verbs",
+  "questions": [
+   {
+    "q": "Due to low demand, the company has decided to phase ____ its older models.",
+    "options": [
+     {
+      "t": "out",
+      "ok": true
+     },
+     {
+      "t": "off",
+      "why": "Pas de phrasal verb phase off."
+     },
+     {
+      "t": "down",
+      "why": "Phase down existe mais signifie réduire progressivement, pas retirer."
+     },
+     {
+      "t": "over",
+      "why": "Pas de sens ici."
+     }
+    ],
+    "exp": "Phase out = retirer progressivement."
+   }
+  ],
+  "vocab": [
+   [
+    "demand",
+    "demande"
+   ]
+  ]
+ },
+ {
+  "id": "p5-043",
+  "part": 5,
+  "tag": "Phrasal verbs",
+  "questions": [
+   {
+    "q": "Before signing, please look ____ the terms and conditions carefully.",
+    "options": [
+     {
+      "t": "over",
+      "ok": true
+     },
+     {
+      "t": "after",
+      "why": "Look after = s'occuper de."
+     },
+     {
+      "t": "up",
+      "why": "Look up = chercher (une information)."
+     },
+     {
+      "t": "forward",
+      "why": "Look forward to = attendre avec impatience."
+     }
+    ],
+    "exp": "Look over = examiner, parcourir."
+   }
+  ],
+  "vocab": [
+   [
+    "terms and conditions",
+    "conditions générales"
+   ]
+  ]
+ },
+ {
+  "id": "p5-044",
+  "part": 5,
+  "tag": "Phrasal verbs",
+  "questions": [
+   {
+    "q": "The airline had to call ____ dozens of flights because of the storm.",
+    "options": [
+     {
+      "t": "off",
+      "ok": true
+     },
+     {
+      "t": "up",
+      "why": "Call up = appeler (au téléphone)."
+     },
+     {
+      "t": "on",
+      "why": "Call on = rendre visite, faire appel à."
+     },
+     {
+      "t": "for",
+      "why": "Call for = exiger."
+     }
+    ],
+    "exp": "Call off = annuler."
+   }
+  ],
+  "vocab": [
+   [
+    "to call off",
+    "annuler"
+   ]
+  ]
+ },
+ {
+  "id": "p5-045",
+  "part": 5,
+  "tag": "Phrasal verbs",
+  "questions": [
+   {
+    "q": "We need to cut ____ on unnecessary travel to meet our budget targets.",
+    "options": [
+     {
+      "t": "back",
+      "ok": true
+     },
+     {
+      "t": "out",
+      "why": "Cut out = supprimer complètement."
+     },
+     {
+      "t": "off",
+      "why": "Cut off = couper (une connexion)."
+     },
+     {
+      "t": "in",
+      "why": "Cut in = interrompre."
+     }
+    ],
+    "exp": "Cut back on = réduire."
+   }
+  ],
+  "vocab": [
+   [
+    "budget target",
+    "objectif budgétaire"
+   ]
+  ]
+ },
+ {
+  "id": "p5-046",
+  "part": 5,
+  "tag": "Forme du mot (nom)",
+  "questions": [
+   {
+    "q": "The ____ of the new software took longer than expected.",
+    "options": [
+     {
+      "t": "implementation",
+      "ok": true
+     },
+     {
+      "t": "implement",
+      "why": "Verbe ou nom concret (outil) : sens faux."
+     },
+     {
+      "t": "implemented",
+      "why": "Participe passé."
+     },
+     {
+      "t": "implementing",
+      "why": "Forme verbale, ne suit pas the… of."
+     }
+    ],
+    "exp": "The + nom + of."
+   }
+  ],
+  "vocab": [
+   [
+    "implementation",
+    "mise en œuvre"
+   ]
+  ]
+ },
+ {
+  "id": "p5-047",
+  "part": 5,
+  "tag": "Forme du mot (adjectif)",
+  "questions": [
+   {
+    "q": "Our latest offer is highly ____ compared with those of our competitors.",
+    "options": [
+     {
+      "t": "competitive",
+      "ok": true
+     },
+     {
+      "t": "competition",
+      "why": "Nom : impossible après highly."
+     },
+     {
+      "t": "compete",
+      "why": "Verbe."
+     },
+     {
+      "t": "competitively",
+      "why": "Adverbe : il faut un adjectif après is."
+     }
+    ],
+    "exp": "Highly + adjectif."
+   }
+  ],
+  "vocab": [
+   [
+    "competitive",
+    "compétitif"
+   ]
+  ]
+ },
+ {
+  "id": "p5-048",
+  "part": 5,
+  "tag": "Forme du mot (adverbe)",
+  "questions": [
+   {
+    "q": "The project was ____ completed ahead of schedule and under budget.",
+    "options": [
+     {
+      "t": "successfully",
+      "ok": true
+     },
+     {
+      "t": "successful",
+      "why": "Adjectif : il faut un adverbe pour modifier un verbe."
+     },
+     {
+      "t": "success",
+      "why": "Nom."
+     },
+     {
+      "t": "succeed",
+      "why": "Verbe."
+     }
+    ],
+    "exp": "Adverbe entre auxiliaire et participe."
+   }
+  ],
+  "vocab": [
+   [
+    "ahead of schedule",
+    "en avance"
+   ]
+  ]
+ },
+ {
+  "id": "p5-049",
+  "part": 5,
+  "tag": "Forme du mot (nom de personne)",
+  "questions": [
+   {
+    "q": "Each ____ must present a valid ID at the registration desk.",
+    "options": [
+     {
+      "t": "participant",
+      "ok": true
+     },
+     {
+      "t": "participation",
+      "why": "Nom abstrait : on ne présente pas une participation."
+     },
+     {
+      "t": "participate",
+      "why": "Verbe."
+     },
+     {
+      "t": "participating",
+      "why": "Forme verbale."
+     }
+    ],
+    "exp": "Nom désignant une personne après each."
+   }
+  ],
+  "vocab": [
+   [
+    "registration desk",
+    "accueil"
+   ]
+  ]
+ },
+ {
+  "id": "p5-050",
+  "part": 5,
+  "tag": "Lexique",
+  "questions": [
+   {
+    "q": "The company will ____ all travel expenses incurred during the training.",
+    "options": [
+     {
+      "t": "reimburse",
+      "ok": true
+     },
+     {
+      "t": "refund",
+      "why": "On refund un produit ou un achat ; reimburse s'emploie pour des frais engagés."
+     },
+     {
+      "t": "reward",
+      "why": "Récompenser."
+     },
+     {
+      "t": "remind",
+      "why": "Rappeler (à quelqu'un)."
+     }
+    ],
+    "exp": "Reimburse expenses = rembourser des frais."
+   }
+  ],
+  "vocab": [
+   [
+    "incurred",
+    "engagé (frais)"
+   ]
+  ]
+ },
+ {
+  "id": "p5-051",
+  "part": 5,
+  "tag": "Lexique",
+  "questions": [
+   {
+    "q": "Our agreement with the distributor will ____ at the end of the year unless it is renewed.",
+    "options": [
+     {
+      "t": "expire",
+      "ok": true
+     },
+     {
+      "t": "expel",
+      "why": "Expulser."
+     },
+     {
+      "t": "expand",
+      "why": "Étendre."
+     },
+     {
+      "t": "expend",
+      "why": "Dépenser (de l'énergie)."
+     }
+    ],
+    "exp": "Expire = arriver à échéance."
+   }
+  ],
+  "vocab": [
+   [
+    "to renew",
+    "renouveler"
+   ]
+  ]
+ },
+ {
+  "id": "p5-052",
+  "part": 5,
+  "tag": "Lexique",
+  "questions": [
+   {
+    "q": "Please ____ the attached form and return it to Human Resources by Friday.",
+    "options": [
+     {
+      "t": "complete",
+      "ok": true
+     },
+     {
+      "t": "compete",
+      "why": "Rivaliser."
+     },
+     {
+      "t": "compile",
+      "why": "Compiler."
+     },
+     {
+      "t": "comply",
+      "why": "Se conformer (avec with)."
+     }
+    ],
+    "exp": "Complete a form = remplir un formulaire."
+   }
+  ],
+  "vocab": [
+   [
+    "attached",
+    "ci-joint"
+   ]
+  ]
+ },
+ {
+  "id": "p5-053",
+  "part": 5,
+  "tag": "Lexique",
+  "questions": [
+   {
+    "q": "The CEO gave a ____ speech that persuaded investors to back the project.",
+    "options": [
+     {
+      "t": "compelling",
+      "ok": true
+     },
+     {
+      "t": "compulsive",
+      "why": "Compulsif."
+     },
+     {
+      "t": "compulsory",
+      "why": "Obligatoire."
+     },
+     {
+      "t": "complacent",
+      "why": "Suffisant, trop sûr de soi."
+     }
+    ],
+    "exp": "Compelling = convaincant."
+   }
+  ],
+  "vocab": [
+   [
+    "to back",
+    "soutenir"
+   ]
+  ]
+ },
+ {
+  "id": "p5-054",
+  "part": 5,
+  "tag": "Lexique",
+  "questions": [
+   {
+    "q": "All personal data is stored ____ and is never shared with third parties.",
+    "options": [
+     {
+      "t": "securely",
+      "ok": true
+     },
+     {
+      "t": "securities",
+      "why": "Nom (titres financiers)."
+     },
+     {
+      "t": "secure",
+      "why": "Adjectif : il faut un adverbe."
+     },
+     {
+      "t": "security",
+      "why": "Nom."
+     }
+    ],
+    "exp": "Securely = de manière sécurisée."
+   }
+  ],
+  "vocab": [
+   [
+    "third party",
+    "tiers"
+   ]
+  ]
+ },
+ {
+  "id": "p5-055",
+  "part": 5,
+  "tag": "Lexique (faux ami)",
+  "questions": [
+   {
+    "q": "Participants will receive a certificate upon ____ of the course.",
+    "options": [
+     {
+      "t": "completion",
+      "ok": true
+     },
+     {
+      "t": "achievement",
+      "why": "Accomplissement (exploit), faux ami d'achèvement."
+     },
+     {
+      "t": "finality",
+      "why": "Caractère définitif."
+     },
+     {
+      "t": "termination",
+      "why": "Résiliation, licenciement."
+     }
+    ],
+    "exp": "Upon completion of = à l'issue de."
+   }
+  ],
+  "vocab": [
+   [
+    "certificate",
+    "attestation"
+   ]
+  ]
+ },
+ {
+  "id": "p5-056",
+  "part": 5,
+  "tag": "Lexique (faux ami)",
+  "questions": [
+   {
+    "q": "The new manager is ____ for overseeing all regional operations.",
+    "options": [
+     {
+      "t": "responsible",
+      "ok": true
+     },
+     {
+      "t": "in charge",
+      "why": "Exigerait of, pas for."
+     },
+     {
+      "t": "liable",
+      "why": "Responsable juridiquement (d'une dette, d'un dommage)."
+     },
+     {
+      "t": "reliable",
+      "why": "Fiable : sens et construction différents."
+     }
+    ],
+    "exp": "Responsible for + -ing = chargé de."
+   }
+  ],
+  "vocab": [
+   [
+    "to oversee",
+    "superviser"
+   ]
+  ]
+ },
+ {
+  "id": "p5-057",
+  "part": 5,
+  "tag": "Lexique (faux ami)",
+  "questions": [
+   {
+    "q": "Visitors are kindly requested to ____ from smoking anywhere on the premises.",
+    "options": [
+     {
+      "t": "refrain",
+      "ok": true
+     },
+     {
+      "t": "prevent",
+      "why": "Prevent someone from : sens empêcher."
+     },
+     {
+      "t": "avoid",
+      "why": "Se construit sans from (avoid smoking)."
+     },
+     {
+      "t": "restrain",
+      "why": "Retenir physiquement."
+     }
+    ],
+    "exp": "Refrain from = s'abstenir de."
+   }
+  ],
+  "vocab": [
+   [
+    "premises",
+    "locaux"
+   ]
+  ]
+ },
+ {
+  "id": "p5-058",
+  "part": 5,
+  "tag": "Lexique (faux ami)",
+  "questions": [
+   {
+    "q": "The conference has been ____ until further notice due to the strike.",
+    "options": [
+     {
+      "t": "postponed",
+      "ok": true
+     },
+     {
+      "t": "prolonged",
+      "why": "Prolongé (allongé dans le temps) : contresens."
+     },
+     {
+      "t": "retarded",
+      "why": "Faux ami et terme offensant."
+     },
+     {
+      "t": "preceded",
+      "why": "Précédé : sens sans rapport."
+     }
+    ],
+    "exp": "Postpone = reporter (un événement)."
+   }
+  ],
+  "vocab": [
+   [
+    "until further notice",
+    "jusqu'à nouvel ordre"
+   ]
+  ]
+ },
+ {
+  "id": "p5-059",
+  "part": 5,
+  "tag": "Lexique",
+  "questions": [
+   {
+    "q": "Please ensure that the documents are ____ before the meeting.",
+    "options": [
+     {
+      "t": "available",
+      "ok": true
+     },
+     {
+      "t": "avoidable",
+      "why": "Évitable."
+     },
+     {
+      "t": "advisable",
+      "why": "Conseillé."
+     },
+     {
+      "t": "affordable",
+      "why": "Abordable."
+     }
+    ],
+    "exp": "Available = disponible."
+   }
+  ],
+  "vocab": [
+   [
+    "to ensure",
+    "s'assurer"
+   ]
+  ]
+ },
+ {
+  "id": "p5-060",
+  "part": 5,
+  "tag": "Lexique",
+  "questions": [
+   {
+    "q": "The two companies have ____ a joint venture to develop electric buses.",
+    "options": [
+     {
+      "t": "formed",
+      "ok": true
+     },
+     {
+      "t": "informed",
+      "why": "Informer."
+     },
+     {
+      "t": "conformed",
+      "why": "Se conformer."
+     },
+     {
+      "t": "performed",
+      "why": "Exécuter, jouer."
+     }
+    ],
+    "exp": "Form a joint venture = créer une coentreprise."
+   }
+  ],
+  "vocab": [
+   [
+    "joint venture",
+    "coentreprise"
+   ]
+  ]
+ }
+]

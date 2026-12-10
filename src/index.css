@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Design system « TOEIC Daily »
+   Clair : fond slate-50, cartes blanches, bordures slate-200, action indigo-600.
+   Sombre : fond #0B0F19, cartes #111827, bordures #1F2937 (jamais de noir pur). */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Source Serif 4", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --color-ink-950: #0B0F19;
+  --color-ink-900: #111827;
+  --color-ink-850: #151D2E;
+  --color-ink-800: #1F2937;
+  --color-ink-700: #334155;
+  --animate-wave: wave 1s ease-in-out infinite;
+  @keyframes wave { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+}
+
+/* Jetons shadcn/ui (variables CSS) alignés sur la palette du projet */
+:root {
+  --background: #F8FAFC; --foreground: #0F172A;
+  --card: #FFFFFF; --card-foreground: #0F172A;
+  --primary: #4F46E5; --primary-foreground: #FFFFFF;
+  --secondary: #EEF2FF; --secondary-foreground: #4338CA;
+  --muted: #F1F5F9; --muted-foreground: #64748B;
+  --border: #E2E8F0; --input: #CBD5E1; --ring: #6366F1;
+  --success: #10B981; --success-soft: #ECFDF5; --success-ink: #065F46;
+  --danger: #EF4444; --danger-soft: #FEF2F2; --danger-ink: #991B1B;
+  --warning: #D97706; --warning-soft: #FFFBEB;
+}
+.dark {
+  --background: #0B0F19; --foreground: #F1F5F9;
+  --card: #111827; --card-foreground: #F1F5F9;
+  --primary: #6366F1; --primary-foreground: #FFFFFF;
+  --secondary: rgba(99,102,241,.14); --secondary-foreground: #C7D2FE;
+  --muted: #151D2E; --muted-foreground: #94A3B8;
+  --border: #1F2937; --input: #334155; --ring: #818CF8;
+}
+@theme inline {
+  --color-background: var(--background); --color-foreground: var(--foreground);
+  --color-card: var(--card); --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary); --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary); --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted); --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border); --color-input: var(--input); --color-ring: var(--ring);
+  --color-success: var(--success); --color-success-soft: var(--success-soft); --color-success-ink: var(--success-ink);
+  --color-danger: var(--danger); --color-danger-soft: var(--danger-soft); --color-danger-ink: var(--danger-ink);
+  --color-warning: var(--warning); --color-warning-soft: var(--warning-soft);
+}
+
+html { -webkit-tap-highlight-color: transparent; font-feature-settings: "cv11", "ss01"; }
+body { @apply bg-slate-50 text-slate-900 antialiased dark:bg-ink-950 dark:text-slate-100; }
+::selection { @apply bg-indigo-200 dark:bg-indigo-500/40; }
+
+.reading p + p { margin-top: 1em; }
+kbd { font-family: var(--font-sans); }
+
+.flip { perspective: 1200px; }
+.flip-inner { transition: transform .5s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; }
+.flip-inner.is-flipped { transform: rotateY(180deg); }
+.flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip-back { transform: rotateY(180deg); }
+
+.fade-in { animation: fade-in .25s ease-out both; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes sheet-in { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+.pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner, .fade-in { transition: none; animation: none; }
+  .animate-wave { animation: none; }
+}

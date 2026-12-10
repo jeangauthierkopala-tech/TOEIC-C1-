@@ -1,0 +1,225 @@
+// Module 1 : méthodologie et stratégies par partie
+export default [
+  {
+    id: 'methode-parts-1-2',
+    title: 'Parts 1 et 2 : photos et questions-réponses',
+    summary: 'Éliminer plutôt que chercher, et ne jamais se fier à un mot entendu.',
+    tags: ['Part 1', 'Part 2', 'listening', 'homophones', 'paronymes', 'wh- questions'],
+    practice: 'p2',
+    blocks: [
+      { type: 'p', text: "En Parts 1 et 2, les propositions ne sont jamais écrites. La bonne méthode n'est pas de chercher la bonne réponse, mais d'éliminer les fausses au fil de l'écoute : vous gardez mentalement un « oui / non / peut-être » pour chaque lettre." },
+      { type: 'table', title: 'Part 1 : ce qu’il faut faire vs le piège classique', variant: 'dodont', head: ['À faire', 'Piège classique'], rows: [
+        ["Avant l'audio, nommer mentalement : qui ? quoi ? où ? (sujet, action, objets)", "Un mot de la photo réutilisé avec une action fausse (chairs → « stacking chairs »)"],
+        ["Repérer s'il y a des personnes : sans personne, pas d'action humaine possible", "Le passif progressif « is being + PP » qui suppose quelqu'un en train d'agir"],
+        ["Accepter les hyperonymes : equipment, device, item, merchandise", "Wearing (état) confondu avec putting on (action d'enfiler)"],
+      ] },
+      { type: 'tip', title: 'Astuce C1', text: "Quand personne n'est visible, la bonne réponse est très souvent au present perfect passif ou avec « there is / are » : « Pallets have been left next to a truck. »" },
+      { type: 'p', text: "En Part 2, le premier mot décide de tout. Who, When, Where, Why, How, Which : gardez-le en tête pendant les trois propositions. Une réponse qui répond à une autre question (« In Room B » pour une question en When) est éliminée immédiatement." },
+      { type: 'table', title: 'Les 5 pièges récurrents de la Part 2', head: ['Piège', 'Exemple', 'Réflexe'], rows: [
+        ['Paronyme', 'launch / lunch, contract / contractor', 'Un son identique à la question est suspect'],
+        ['Répétition', 'Question avec « account », réponse avec « account balance »', 'Le même mot repris avec un autre sens est presque toujours faux'],
+        ['Mauvaise question', '« By train » pour « How did the meeting go? »', 'Vérifier le mot interrogatif'],
+        ['Yes/No interdit', '« Yes » à une question en Wh- ou à une alternative A or B', 'Élimination immédiate'],
+        ['Because après « Why don’t we »', '« Why don’t we…? » est une suggestion', 'Attendre une acceptation ou un refus'],
+      ] },
+      { type: 'examples', title: 'Réponses indirectes typiques du niveau C1', items: [
+        { en: 'Q: When will the renovation be finished? — A: The contractor hasn’t given us a date.', fr: "Pas de date, mais la réponse est logique : c'est la bonne." },
+        { en: 'Q: Who’s taking over the Henderson account? — A: Management hasn’t decided yet.', fr: 'Pas de nom, mais une information pertinente.' },
+        { en: 'Q: Would you rather present it yourself or have Ms. Tanaka do it? — A: She knows the figures better than I do.', fr: 'Le choix est exprimé implicitement.' },
+      ] },
+    ],
+    quiz: [
+      { q: "Part 1. La photo montre un bureau vide avec des cartons empilés. Quelle phrase est la plus probable ?", options: [
+        { t: 'Boxes have been stacked near a desk.', ok: true },
+        { t: 'A man is stacking boxes near a desk.', why: "Aucune personne n'est visible : pas d'action humaine possible." },
+        { t: 'Some boxes are being moved.', why: 'Passif progressif : suppose quelqu’un en train de les déplacer.' },
+        { t: 'The desk is being cleaned.', why: 'Même piège : action en cours sans agent visible.' },
+      ], exp: 'Sans personne sur la photo, on attend un état : present perfect passif.' },
+      { q: 'Part 2. « Why don’t we order lunch for the team? » Quelle réponse est correcte ?', options: [
+        { t: 'Because the team was hungry.', why: 'Why don’t we est une suggestion : Because est le piège.' },
+        { t: 'Good idea, I’ll call the café.', ok: true },
+        { t: 'The launch went well.', why: 'Paronyme lunch / launch.' },
+        { t: 'Yes, it was ordered.', why: 'Répond comme à une question fermée, au passé.' },
+      ], exp: 'On accepte ou on refuse une suggestion.' },
+      { q: 'Part 2. Que faire d’une réponse qui reprend exactement un mot de la question ?', options: [
+        { t: 'La considérer comme suspecte', ok: true },
+        { t: 'La choisir en priorité', why: "C'est l'inverse : la répétition est un piège fréquent." },
+        { t: 'L’ignorer seulement en Part 1', why: 'Le piège existe surtout en Part 2.' },
+        { t: 'La choisir si elle est courte', why: 'La longueur n’est pas un critère.' },
+      ], exp: 'La bonne réponse paraphrase souvent ; la répétition sert de distracteur.' },
+    ],
+  },
+  {
+    id: 'methode-parts-3-4',
+    title: 'Parts 3 et 4 : conversations et exposés',
+    summary: 'Lire les questions avant l’audio et écouter en ordre chronologique.',
+    tags: ['Part 3', 'Part 4', 'listening', 'prise de notes', 'anticipation', 'graphique', 'sens implicite'],
+    practice: 'p3',
+    blocks: [
+      { type: 'p', text: "Le secret des Parts 3 et 4 se joue pendant le silence qui précède l'audio. Pendant que la voix lit les consignes, vous lisez les trois questions du set suivant (pas les options en détail) et soulignez mentalement le mot clé de chacune." },
+      { type: 'steps', title: 'La routine en 4 temps', items: [
+        "Pendant la lecture des questions du set précédent : cochez vos réponses sans attendre la fin.",
+        "Lisez les 3 questions du set suivant : qui parle, quel problème, quelle action suivante ?",
+        "Écoutez dans l'ordre : la question 1 porte sur le début, la 3 sur la fin (souvent « What will the man do next? »).",
+        "Répondez dès que l'information passe, puis passez déjà au set suivant.",
+      ] },
+      { type: 'table', title: 'Types de questions et où trouver la réponse', head: ['Question', 'Où écouter', 'Indice'], rows: [
+        ['Purpose / main topic', 'Les 2 premières phrases', '« I’m calling about… », « A quick update on… »'],
+        ['Problem', 'Début ou milieu', 'unfortunately, the problem is, I’m afraid'],
+        ['Next action', 'Les dernières phrases', 'I’ll…, Let me…, Could you…?'],
+        ['Sens implicite (« What does she mean when she says… ») ', 'Juste avant et juste après la citation', 'La fonction de la phrase, pas son sens littéral'],
+        ['Graphique (« Look at the graphic »)', 'Une information à croiser', "La réponse n'est jamais l'élément cité à l'oral, mais celui qui lui correspond"],
+      ] },
+      { type: 'tip', title: 'Astuce C1 : prise de notes mentale en Part 4', text: "Pour une annonce ou un message, retenez la structure QUI → POURQUOI → CHANGEMENT → ACTION DEMANDÉE. Les questions suivent presque toujours cet ordre." },
+      { type: 'pitfall', text: "Un mot entendu tel quel dans l'audio et présent dans une option est souvent un piège. La bonne réponse est paraphrasée : « at no extra cost » → « free of charge », « well below projections » → « underperforming »." },
+    ],
+    quiz: [
+      { q: 'Quand faut-il lire les questions d’un set de Part 3 ?', options: [
+        { t: 'Avant que l’audio du set commence', ok: true },
+        { t: 'Après l’audio, pendant les 8 secondes', why: 'Trop tard : on ne sait pas quoi écouter.' },
+        { t: 'Jamais, pour se concentrer sur l’écoute', why: 'On perd l’avantage de l’anticipation.' },
+        { t: 'Seulement pour les questions graphiques', why: 'Toutes les questions gagnent à être lues avant.' },
+      ], exp: 'L’anticipation est la clé des Parts 3 et 4.' },
+      { q: 'Où se trouve en général la réponse à « What will the woman do next? »', options: [
+        { t: 'Au début de la conversation', why: 'Le début donne le sujet ou le problème.' },
+        { t: 'À la fin de la conversation', ok: true },
+        { t: 'Dans le graphique', why: 'Pas de lien direct.' },
+        { t: 'Dans la question précédente', why: 'Non.' },
+      ], exp: 'Les actions futures arrivent dans les dernières répliques.' },
+      { q: 'L’audio dit « at no extra cost ». Quelle option est la paraphrase attendue ?', options: [
+        { t: 'At a high cost', why: 'Contresens.' },
+        { t: 'Free of charge', ok: true },
+        { t: 'Extra costs apply', why: 'Contresens, et répétition de mots.' },
+        { t: 'Cost-effective', why: 'Rentable : sens différent.' },
+      ], exp: 'Le TOEIC teste la reconnaissance des paraphrases.' },
+    ],
+  },
+  {
+    id: 'methode-part-5',
+    title: 'Part 5 : la règle des 30 secondes',
+    summary: 'Identifier la nature du mot manquant avant de traduire la phrase.',
+    tags: ['Part 5', 'reading', 'grammaire', 'analyse syntaxique', 'gestion du temps'],
+    practice: 'p5',
+    blocks: [
+      { type: 'p', text: "La Part 5 doit se faire en 10 minutes environ pour 30 questions, soit 20 secondes en moyenne, 30 secondes maximum. Le gain vient d'un ordre de lecture précis : regarder les options avant la phrase." },
+      { type: 'steps', title: 'Méthode en 3 regards', items: [
+        "Regarder les 4 options : même racine (notorious / notoriously / notoriety) = question de grammaire ; mots différents = question de lexique.",
+        "Grammaire : lire seulement autour du blanc (2 mots avant, 2 après) pour trouver la nature du mot : nom, adjectif, adverbe, verbe conjugué ?",
+        "Lexique : lire la phrase entière et chercher la collocation (comply with, contingent upon, eligible for).",
+      ] },
+      { type: 'table', title: 'Indices syntaxiques autour du blanc', head: ['Contexte', 'Nature attendue', 'Exemple'], rows: [
+        ['the / a / their + ____ + of', 'Nom', 'the implementation of'],
+        ['be / remain / seem + ____', 'Adjectif', 'remained steady'],
+        ['____ + adjectif', 'Adverbe', 'notoriously volatile'],
+        ['auxiliaire + ____ + participe', 'Adverbe', 'was successfully completed'],
+        ['préposition + ____', 'Nom ou gérondif', 'committed to reducing'],
+      ] },
+      { type: 'tip', title: 'Astuce C1', text: "Ne traduisez pas en français une question de forme du mot : la syntaxe suffit et vous gagnez 15 secondes. Gardez ce temps pour la Part 7." },
+    ],
+    quiz: [
+      { q: 'Les options sont : implement / implemented / implementation / implementing. De quel type de question s’agit-il ?', options: [
+        { t: 'Forme du mot (grammaire)', ok: true },
+        { t: 'Lexique pur', why: 'Même racine : c’est la nature du mot qui est testée.' },
+        { t: 'Compréhension globale', why: 'Inutile de lire toute la phrase.' },
+        { t: 'Préposition', why: 'Aucune préposition dans les options.' },
+      ], exp: 'Même racine = analyse syntaxique autour du blanc.' },
+      { q: '« The project was ____ completed ahead of schedule. » Quelle nature de mot ?', options: [
+        { t: 'Un nom', why: 'Impossible entre auxiliaire et participe.' },
+        { t: 'Un adjectif', why: 'Il modifierait un nom.' },
+        { t: 'Un adverbe', ok: true },
+        { t: 'Un verbe conjugué', why: 'Le verbe est déjà « was completed ».' },
+      ], exp: 'Auxiliaire + ____ + participe passé = adverbe.' },
+      { q: 'Combien de temps viser en moyenne par question de Part 5 ?', options: [
+        { t: '20 secondes', ok: true },
+        { t: '1 minute', why: 'Trop lent : il ne resterait pas assez de temps pour la Part 7.' },
+        { t: '5 secondes', why: 'Irréaliste pour les questions de lexique.' },
+        { t: '2 minutes', why: 'Bien trop lent.' },
+      ], exp: '30 questions en environ 10 minutes.' },
+    ],
+  },
+  {
+    id: 'methode-parts-6-7',
+    title: 'Parts 6 et 7 : cohésion et recoupement',
+    summary: 'Lire le contexte en Part 6 et croiser les documents en Part 7.',
+    tags: ['Part 6', 'Part 7', 'reading', 'double passage', 'triple passage', 'cross-referencing', 'paraphrase', 'insertion de phrase'],
+    practice: 'p7m',
+    blocks: [
+      { type: 'p', text: "En Part 6, contrairement à la Part 5, la phrase seule ne suffit souvent pas : le temps du verbe ou le connecteur dépend de la phrase précédente. La question d'insertion de phrase se résout par la logique du paragraphe (ce qui précède et ce qui suit)." },
+      { type: 'table', title: 'Part 6 : à faire vs piège', variant: 'dodont', head: ['À faire', 'Piège classique'], rows: [
+        ['Lire la phrase avant et après le blanc', 'Choisir un temps correct dans la phrase mais faux dans le texte'],
+        ['Vérifier les pronoms et articles (the, this, they) de la phrase à insérer', 'Une phrase plausible mais sans antécédent (« The company » quand aucune entreprise n’est citée)'],
+        ['Identifier la relation logique (cause, concession, ajout)', 'Choisir « However » par réflexe'],
+      ] },
+      { type: 'p', text: "En Part 7, les doubles et triples passages comptent 5 questions par set. En général, 1 à 2 questions exigent de croiser deux documents : c'est le cross-referencing. Elles se reconnaissent à des formulations comme « What is suggested about… », « Who most likely… » ou un nom propre présent dans deux documents." },
+      { type: 'steps', title: 'Méthode pour un triple passage', items: [
+        "Lire les titres, en-têtes et dates des 3 documents (10 secondes) : qui écrit à qui, et quand ?",
+        "Lire la question, puis chercher le document visé (souvent indiqué : « in the e-mail », « in the schedule »).",
+        "Pour « suggested / most likely » : chercher l'information dans un document, puis sa correspondance dans un autre (date, prix, nom, horaire modifié).",
+        "Ne relire un document en entier qu'en dernier recours.",
+      ] },
+      { type: 'tip', title: 'Astuce C1', text: "Les changements de dernière minute (horaire inversé, réduction, date limite dépassée) sont la source préférée des questions de recoupement. Quand un e-mail modifie un programme, vérifiez toujours si une question porte sur l'élément modifié." },
+    ],
+    quiz: [
+      { q: 'Une question de Part 7 commence par « What is suggested about… ». Que faut-il anticiper ?', options: [
+        { t: 'Une information à déduire, souvent en croisant deux documents', ok: true },
+        { t: 'Une citation mot pour mot', why: 'Suggested = déduction, pas citation.' },
+        { t: 'Une question de vocabulaire', why: 'Celles-ci disent « closest in meaning to ».' },
+        { t: 'Une question sur le titre', why: 'Pas spécifiquement.' },
+      ], exp: 'Suggested / implied / most likely = inférence.' },
+      { q: 'En Part 6, pour insérer une phrase, que faut-il vérifier en priorité ?', options: [
+        { t: 'Sa longueur', why: 'Sans importance.' },
+        { t: 'Ses liens avec la phrase avant et après (pronoms, logique)', ok: true },
+        { t: 'Qu’elle contienne un mot du titre', why: 'Piège de répétition.' },
+        { t: 'Qu’elle soit au présent', why: 'Le temps dépend du contexte.' },
+      ], exp: 'La cohésion se vérifie par les références et la logique.' },
+      { q: 'Un programme indique une conférence à 9 h, puis un e-mail inverse deux créneaux. Que faut-il faire ?', options: [
+        { t: 'Se fier au programme imprimé', why: 'L’e-mail le corrige.' },
+        { t: 'Appliquer la modification de l’e-mail aux questions', ok: true },
+        { t: 'Ignorer l’e-mail', why: 'C’est justement lui qui crée la question.' },
+        { t: 'Choisir la réponse la plus longue', why: 'Pas un critère.' },
+      ], exp: 'Le cross-referencing repose souvent sur une modification.' },
+    ],
+  },
+  {
+    id: 'methode-gestion-du-temps',
+    title: 'Gestion du temps : les 75 minutes du Reading',
+    summary: '10 min pour la Part 5, 8 min pour la Part 6, 57 min pour la Part 7.',
+    tags: ['gestion du temps', 'reading', 'Part 5', 'Part 6', 'Part 7', 'stratégie'],
+    practice: 'reading',
+    blocks: [
+      { type: 'p', text: "Le Reading dure 75 minutes pour 100 questions, sans pause entre les parties. Le Listening (45 minutes, 100 questions) est rythmé par l'audio : vous ne gérez que l'anticipation. Au Reading, c'est vous qui gérez le temps, et la plupart des candidats perdent des points en Part 7 faute de temps." },
+      { type: 'bars', title: 'Répartition idéale des 75 minutes', unit: 'min', items: [
+        { label: 'Part 5 · 30 questions', value: 10 },
+        { label: 'Part 6 · 16 questions', value: 8 },
+        { label: 'Part 7 · 54 questions', value: 57 },
+      ] },
+      { type: 'table', title: 'Points de contrôle sur la montre', head: ['Moment', 'Vous devriez être', 'Si vous êtes en retard'], rows: [
+        ['10 min', 'Début de la Part 6', 'Répondez vite aux questions de lexique incertaines'],
+        ['18 min', 'Début de la Part 7', 'Pas de retour en arrière'],
+        ['45 min', 'Environ question 176 (premiers doubles passages)', 'Accélérez sur les passages simples restants'],
+        ['72 min', 'Dernière question', 'Cochez une réponse partout : aucune pénalité'],
+      ] },
+      { type: 'tip', title: 'Astuce C1', text: "Il n'y a pas de pénalité pour une mauvaise réponse : ne laissez jamais une case vide. Si une question vous bloque plus de 90 secondes en Part 7, cochez votre meilleure hypothèse et revenez-y à la fin s'il reste du temps." },
+    ],
+    quiz: [
+      { q: 'Combien de minutes réserver idéalement à la Part 7 ?', options: [
+        { t: 'Environ 57 minutes', ok: true },
+        { t: '30 minutes', why: 'Trop peu pour 54 questions.' },
+        { t: '75 minutes', why: 'C’est la durée de tout le Reading.' },
+        { t: '20 minutes', why: 'Bien trop peu.' },
+      ], exp: '10 + 8 + 57 = 75 minutes.' },
+      { q: 'Faut-il laisser une question vide en cas de doute ?', options: [
+        { t: 'Oui, pour éviter une pénalité', why: 'Il n’y a aucune pénalité au TOEIC.' },
+        { t: 'Non, il faut toujours cocher une réponse', ok: true },
+        { t: 'Seulement en Part 5', why: 'La règle vaut partout.' },
+        { t: 'Seulement si on a plus de 900', why: 'La règle vaut pour tous.' },
+      ], exp: 'Une réponse au hasard a 25 % de chances d’être juste.' },
+      { q: 'À 18 minutes de Reading, où devriez-vous être ?', options: [
+        { t: 'Au début de la Part 6', why: 'Ce serait le repère à 10 minutes.' },
+        { t: 'Au début de la Part 7', ok: true },
+        { t: 'Au milieu de la Part 5', why: 'En retard.' },
+        { t: 'Aux triples passages', why: 'Beaucoup trop tôt.' },
+      ], exp: 'Parts 5 et 6 = 18 minutes au total.' },
+    ],
+  },
+];

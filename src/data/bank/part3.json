@@ -1,0 +1,1436 @@
+[
+ {
+  "id": "p3-001",
+  "part": 3,
+  "tag": "Paraphrase",
+  "script": [
+   {
+    "s": "W",
+    "t": "Kenji, have you seen the latest numbers from the pilot stores? Sales of the new oat-milk line are well below projections."
+   },
+   {
+    "s": "M",
+    "t": "I have. But I don't think the product itself is the problem. Several store managers told me it's been shelved next to the baby food, of all places, so most shoppers never even notice it."
+   },
+   {
+    "s": "W",
+    "t": "That would explain it. Before we cut the marketing budget, then, let's get it moved to the chilled dairy aisle and track sales for another month."
+   },
+   {
+    "s": "M",
+    "t": "Agreed. I'll draft a memo to the regional managers this afternoon. Should I copy the merchandising team as well?"
+   },
+   {
+    "s": "W",
+    "t": "Please do. They'll need to update the planograms anyway."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What problem are the speakers discussing?",
+    "options": [
+     {
+      "t": "A product is underperforming.",
+      "ok": true
+     },
+     {
+      "t": "A shipment arrived damaged.",
+      "why": "Jamais mentionné."
+     },
+     {
+      "t": "A store is understaffed.",
+      "why": "Les responsables de magasin sont cités comme sources, pas comme problème."
+     },
+     {
+      "t": "A price was misprinted.",
+      "why": "Aucune question de prix dans la conversation."
+     }
+    ],
+    "exp": "« Well below projections » (bien en dessous des prévisions) est paraphrasé par « underperforming »."
+   },
+   {
+    "q": "According to the man, what is causing the problem?",
+    "options": [
+     {
+      "t": "The product is poorly placed in stores.",
+      "ok": true
+     },
+     {
+      "t": "The price is too high.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The packaging is unattractive.",
+      "why": "Il dit au contraire que le produit lui-même n'est pas en cause."
+     },
+     {
+      "t": "A competitor launched a similar product.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Shelved next to the baby food, so most shoppers never notice it » : le problème est l'emplacement en rayon."
+   },
+   {
+    "q": "What will the man do this afternoon?",
+    "options": [
+     {
+      "t": "Visit a pilot store",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Write to regional managers",
+      "ok": true
+     },
+     {
+      "t": "Revise the marketing budget",
+      "why": "La femme propose justement de NE PAS toucher au budget pour l'instant."
+     },
+     {
+      "t": "Redesign a planogram",
+      "why": "C'est l'équipe merchandising qui mettra à jour les planogrammes."
+     }
+    ],
+    "exp": "« I'll draft a memo to the regional managers this afternoon » : draft a memo = écrire."
+   }
+  ],
+  "vocab": [
+   [
+    "projections",
+    "prévisions"
+   ],
+   [
+    "to shelve",
+    "mettre en rayon (aussi : mettre de côté)"
+   ],
+   [
+    "aisle",
+    "allée, rayon"
+   ],
+   [
+    "planogram",
+    "plan d'implantation en rayon"
+   ],
+   [
+    "to copy someone",
+    "mettre quelqu'un en copie"
+   ]
+  ]
+ },
+ {
+  "id": "p3-002",
+  "part": 3,
+  "tag": "Conversation à trois",
+  "script": [
+   {
+    "s": "M",
+    "t": "Thanks for meeting with us. As we mentioned on the phone, we're hoping to hold our annual sales conference here in October, with roughly a hundred and twenty attendees."
+   },
+   {
+    "s": "W",
+    "t": "October is our busiest month, but the Lakeside Ballroom is still available on the fourteenth and fifteenth. It holds up to a hundred and fifty, theater style."
+   },
+   {
+    "s": "M2",
+    "t": "That works. Our main concern, though, is the Wi-Fi. Last year's venue couldn't handle everyone streaming the keynote at once, and it was rather embarrassing."
+   },
+   {
+    "s": "W",
+    "t": "I understand. We upgraded our network in the spring, and for groups over a hundred we provide a dedicated connection at no extra cost."
+   },
+   {
+    "s": "M",
+    "t": "That's reassuring. Could you send us a quote that includes catering for both days?"
+   },
+   {
+    "s": "W",
+    "t": "Certainly. You'll have it by the end of the day."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who most likely is the woman?",
+    "options": [
+     {
+      "t": "An event venue representative",
+      "ok": true
+     },
+     {
+      "t": "An IT consultant",
+      "why": "Elle parle du réseau, mais comme argument commercial du lieu."
+     },
+     {
+      "t": "A caterer",
+      "why": "Le traiteur sera inclus dans le devis, elle ne l'est pas."
+     },
+     {
+      "t": "A conference speaker",
+      "why": "Aucun indice."
+     }
+    ],
+    "exp": "Elle propose une salle (Lakeside Ballroom), indique sa capacité et enverra un devis : elle représente le lieu."
+   },
+   {
+    "q": "What problem occurred at last year's conference?",
+    "options": [
+     {
+      "t": "The room was too small.",
+      "why": "La capacité est évoquée pour cette année, pas comme problème passé."
+     },
+     {
+      "t": "The keynote speaker canceled.",
+      "why": "Le discours a eu lieu ; c'est sa diffusion qui a échoué."
+     },
+     {
+      "t": "The Internet connection was inadequate.",
+      "ok": true
+     },
+     {
+      "t": "The catering arrived late.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« Couldn't handle everyone streaming the keynote at once » = la connexion était insuffisante."
+   },
+   {
+    "q": "What does the woman say about groups of more than 100 people?",
+    "options": [
+     {
+      "t": "They must book six months in advance.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "They receive a dedicated network free of charge.",
+      "ok": true
+     },
+     {
+      "t": "They get a discount on catering.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "They must pay a deposit.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« At no extra cost » est paraphrasé par « free of charge »."
+   }
+  ],
+  "vocab": [
+   [
+    "attendee",
+    "participant"
+   ],
+   [
+    "venue",
+    "lieu (d'un événement)"
+   ],
+   [
+    "keynote",
+    "discours d'ouverture"
+   ],
+   [
+    "quote",
+    "devis"
+   ],
+   [
+    "theater style",
+    "disposition en rangs (type théâtre)"
+   ]
+  ]
+ },
+ {
+  "id": "p3-003",
+  "part": 3,
+  "tag": "Sens implicite",
+  "script": [
+   {
+    "s": "W",
+    "t": "Marcus, the printer says the brochures for the trade fair won't be ready until Thursday morning."
+   },
+   {
+    "s": "M",
+    "t": "Thursday? The booth opens at nine that same day, and the fair is two hours away."
+   },
+   {
+    "s": "W",
+    "t": "I know. I asked if they could courier them straight to the convention center, but they'd charge us almost as much as the print job itself."
+   },
+   {
+    "s": "M",
+    "t": "Well, it's not like we have a choice. Without the brochures, the booth is just a table and a banner."
+   },
+   {
+    "s": "W",
+    "t": "Fair enough. I'll authorize the courier and let accounting know that we'll go over budget."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the problem?",
+    "options": [
+     {
+      "t": "Promotional materials will be delivered late.",
+      "ok": true
+     },
+     {
+      "t": "The booth has been canceled.",
+      "why": "Le stand ouvre bien jeudi."
+     },
+     {
+      "t": "The printer made several errors.",
+      "why": "Retard, pas erreur."
+     },
+     {
+      "t": "The convention center has changed location.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Les brochures (promotional materials) ne seront prêtes que le jour même de l'ouverture."
+   },
+   {
+    "q": "What does the man imply when he says, “it's not like we have a choice”?",
+    "options": [
+     {
+      "t": "He disagrees with the woman.",
+      "why": "Au contraire, il valide la solution."
+     },
+     {
+      "t": "Another printer should be found.",
+      "why": "Rien ne l'indique."
+     },
+     {
+      "t": "The extra cost must be accepted.",
+      "ok": true
+     },
+     {
+      "t": "The booth should be relocated.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Sens implicite : sans brochures le stand est inutile, donc il faut payer le coursier malgré le prix."
+   },
+   {
+    "q": "What will the woman most likely do next?",
+    "options": [
+     {
+      "t": "Call the convention center",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Redesign a banner",
+      "why": "La bannière est citée, pas à refaire."
+     },
+     {
+      "t": "Drive to the fair",
+      "why": "C'est le coursier qui livrera."
+     },
+     {
+      "t": "Inform the accounting department",
+      "ok": true
+     }
+    ],
+    "exp": "« Let accounting know » = informer le service comptable."
+   }
+  ],
+  "vocab": [
+   [
+    "trade fair",
+    "salon professionnel"
+   ],
+   [
+    "booth",
+    "stand"
+   ],
+   [
+    "to courier",
+    "envoyer par coursier"
+   ],
+   [
+    "to go over budget",
+    "dépasser le budget"
+   ],
+   [
+    "fair enough",
+    "c'est juste, d'accord"
+   ]
+  ]
+ },
+ {
+  "id": "p3-004",
+  "part": 3,
+  "tag": "Question graphique",
+  "graphic": {
+   "title": "Shuttle departures, Terminal 2",
+   "head": [
+    "Bus",
+    "Departs",
+    "Destination"
+   ],
+   "rows": [
+    [
+     "A",
+     "7:15",
+     "Downtown"
+    ],
+    [
+     "B",
+     "7:40",
+     "Convention Center"
+    ],
+    [
+     "C",
+     "8:05",
+     "Business Park"
+    ],
+    [
+     "D",
+     "8:30",
+     "Convention Center"
+    ]
+   ]
+  },
+  "script": [
+   {
+    "s": "M",
+    "t": "Excuse me, I'm attending the medical technology expo. Which shuttle should I take to get there?"
+   },
+   {
+    "s": "W",
+    "t": "Two shuttles go to the convention center this morning. But I'd avoid the earlier one. There's roadwork on the expressway, and drivers have been told to take a detour that adds about forty minutes."
+   },
+   {
+    "s": "M",
+    "t": "Hmm, registration closes at nine thirty. Would the later one get me there in time?"
+   },
+   {
+    "s": "W",
+    "t": "It takes the coastal road instead, so it should take about forty-five minutes. You'll be fine."
+   },
+   {
+    "s": "M",
+    "t": "Great. Is there somewhere I can leave my suitcase until then?"
+   },
+   {
+    "s": "W",
+    "t": "Yes, there's a luggage storage desk right behind the information counter."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Look at the graphic. Which bus will the man most likely take?",
+    "options": [
+     {
+      "t": "Bus A",
+      "why": "Il va au centre-ville, pas au centre de congrès."
+     },
+     {
+      "t": "Bus B",
+      "why": "C'est le premier bus pour le centre de congrès, celui qu'elle conseille d'éviter."
+     },
+     {
+      "t": "Bus C",
+      "why": "Destination : Business Park."
+     },
+     {
+      "t": "Bus D",
+      "ok": true
+     }
+    ],
+    "exp": "Recoupement graphique : deux bus vont au Convention Center (B et D). Elle conseille le plus tardif, D (8:30 + 45 min = 9:15, avant 9:30)."
+   },
+   {
+    "q": "Why does the woman advise against the earlier shuttle?",
+    "options": [
+     {
+      "t": "It is fully booked.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "It is taking a longer route because of roadwork.",
+      "ok": true
+     },
+     {
+      "t": "It does not stop at the convention center.",
+      "why": "Faux : il y va."
+     },
+     {
+      "t": "Its driver is often late.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "« A detour that adds about forty minutes » = un itinéraire plus long."
+   },
+   {
+    "q": "What does the man ask about?",
+    "options": [
+     {
+      "t": "Registering for the expo",
+      "why": "Il mentionne l'heure de clôture des inscriptions, mais ne pose pas de question dessus."
+     },
+     {
+      "t": "Buying a ticket",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Storing his luggage",
+      "ok": true
+     },
+     {
+      "t": "Taking the coastal road",
+      "why": "C'est l'itinéraire du bus, pas sa question."
+     }
+    ],
+    "exp": "« Somewhere I can leave my suitcase » = une consigne à bagages."
+   }
+  ],
+  "vocab": [
+   [
+    "roadwork",
+    "travaux de voirie"
+   ],
+   [
+    "detour",
+    "déviation"
+   ],
+   [
+    "luggage storage",
+    "consigne à bagages"
+   ],
+   [
+    "registration",
+    "inscription, accueil"
+   ]
+  ]
+ },
+ {
+  "id": "p3-005",
+  "part": 3,
+  "tag": "Problème logistique",
+  "vocab": [
+   [
+    "back-ordered",
+    "en rupture, en réapprovisionnement"
+   ],
+   [
+    "to swap",
+    "échanger"
+   ],
+   [
+    "at no charge",
+    "gratuitement"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Hi, I'm calling from Fenwick Architects. We ordered forty ergonomic chairs from you, but only thirty arrived this morning."
+   },
+   {
+    "s": "M",
+    "t": "I'm sorry about that. Let me check your order. Ah, I see. The remaining ten were back-ordered because the gray fabric you chose sold out. They're due in our warehouse next Tuesday."
+   },
+   {
+    "s": "W",
+    "t": "Next Tuesday? We have a team of ten interns starting on Monday."
+   },
+   {
+    "s": "M",
+    "t": "I understand. What I can do is send you ten chairs in charcoal today, at no charge, and swap them for the gray ones once they come in."
+   },
+   {
+    "s": "W",
+    "t": "That would work. Could you make sure the delivery comes before five? Our building closes early on Fridays."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the woman calling?",
+    "options": [
+     {
+      "t": "An order was incomplete.",
+      "ok": true
+     },
+     {
+      "t": "A product was damaged.",
+      "why": "Aucun dommage n'est mentionné."
+     },
+     {
+      "t": "An invoice was incorrect.",
+      "why": "Pas de facture évoquée."
+     },
+     {
+      "t": "A delivery was sent to the wrong address.",
+      "why": "La livraison est bien arrivée chez elle."
+     }
+    ],
+    "exp": "Seulement trente chaises sur quarante sont arrivées : la commande est incomplète."
+   },
+   {
+    "q": "What does the man offer to do?",
+    "options": [
+     {
+      "t": "Refund part of the order",
+      "why": "Pas de remboursement proposé."
+     },
+     {
+      "t": "Provide temporary replacements",
+      "ok": true
+     },
+     {
+      "t": "Upgrade the chairs to a better model",
+      "why": "Même modèle, autre couleur."
+     },
+     {
+      "t": "Deliver the chairs on Tuesday",
+      "why": "C'est la date du stock gris, qu'il propose justement d'anticiper."
+     }
+    ],
+    "exp": "Il envoie dix chaises d'une autre couleur en attendant les grises : remplacement temporaire."
+   },
+   {
+    "q": "What does the woman ask for?",
+    "options": [
+     {
+      "t": "A discount on the next order",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A different color",
+      "why": "C'est l'offre de l'homme, pas sa demande."
+     },
+     {
+      "t": "Delivery before a certain time",
+      "ok": true
+     },
+     {
+      "t": "A call from the warehouse",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Before five, because the building closes early on Fridays."
+   }
+  ]
+ },
+ {
+  "id": "p3-006",
+  "part": 3,
+  "tag": "Sens implicite",
+  "vocab": [
+   [
+    "draft",
+    "brouillon"
+   ],
+   [
+    "social impact",
+    "impact social"
+   ],
+   [
+    "to expand",
+    "développer, étoffer"
+   ]
+  ],
+  "script": [
+   {
+    "s": "M",
+    "t": "Anita, did you get a chance to look at the draft of the annual report?"
+   },
+   {
+    "s": "W",
+    "t": "I did. The financial section is excellent, but the part about our community programs is only half a page."
+   },
+   {
+    "s": "M",
+    "t": "Well, the board did say they wanted a shorter report this year."
+   },
+   {
+    "s": "W",
+    "t": "Sure, but investors keep asking about our social impact. If we cut that section, it looks like we have nothing to say."
+   },
+   {
+    "s": "M",
+    "t": "Fair point. I'll ask Daniel to expand it with figures from the volunteer program. He has all the data."
+   },
+   {
+    "s": "W",
+    "t": "Great. And let's get it to the designers by the twentieth so they have time for the charts."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What are the speakers discussing?",
+    "options": [
+     {
+      "t": "A company publication",
+      "ok": true
+     },
+     {
+      "t": "A volunteer event",
+      "why": "Le programme de bénévolat est une source de données, pas le sujet."
+     },
+     {
+      "t": "A budget proposal",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "An investor meeting",
+      "why": "Les investisseurs sont cités comme lecteurs."
+     }
+    ],
+    "exp": "Ils discutent du brouillon du rapport annuel."
+   },
+   {
+    "q": "Why does the man say, \"the board did say they wanted a shorter report this year\"?",
+    "options": [
+     {
+      "t": "To praise the financial section",
+      "why": "Ce n'est pas un compliment."
+     },
+     {
+      "t": "To explain why a section is brief",
+      "ok": true
+     },
+     {
+      "t": "To suggest removing the charts",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To ask for a deadline extension",
+      "why": "Non mentionné."
+     }
+    ],
+    "tag": "Sens implicite",
+    "exp": "Il justifie la brièveté de la partie sur les programmes sociaux."
+   },
+   {
+    "q": "What will Daniel most likely be asked to do?",
+    "options": [
+     {
+      "t": "Design some charts",
+      "why": "Ce sont les graphistes."
+     },
+     {
+      "t": "Contact some investors",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Add information to a section",
+      "ok": true
+     },
+     {
+      "t": "Organize a volunteer program",
+      "why": "Il possède les données du programme, il ne l'organise pas."
+     }
+    ],
+    "exp": "Expand it with figures from the volunteer program."
+   }
+  ]
+ },
+ {
+  "id": "p3-007",
+  "part": 3,
+  "tag": "Conversation à trois",
+  "vocab": [
+   [
+    "to be short on",
+    "manquer de"
+   ],
+   [
+    "at one's own pace",
+    "à son rythme"
+   ],
+   [
+    "to draft",
+    "rédiger une première version"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Thanks for joining the call, both of you. As you know, the Melbourne office wants to adopt our customer-tracking software."
+   },
+   {
+    "s": "M",
+    "t": "Right. My concern is training. Their staff has never used anything like it, and we're short on trainers."
+   },
+   {
+    "s": "M2",
+    "t": "What if we record a series of short video tutorials? Each one could cover a single feature."
+   },
+   {
+    "s": "W",
+    "t": "I like that. People could watch them at their own pace, and we'd only run live sessions for questions."
+   },
+   {
+    "s": "M",
+    "t": "That would certainly save time. Jun, could you draft a list of the features we'd need to cover?"
+   },
+   {
+    "s": "M2",
+    "t": "Sure. I'll have it ready by Thursday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the main topic of the conversation?",
+    "options": [
+     {
+      "t": "Introducing software at another office",
+      "ok": true
+     },
+     {
+      "t": "Hiring new trainers",
+      "why": "Le manque de formateurs est un problème, pas le sujet."
+     },
+     {
+      "t": "Opening a branch in Melbourne",
+      "why": "Le bureau existe déjà."
+     },
+     {
+      "t": "Improving customer service",
+      "why": "Non mentionné directement."
+     }
+    ],
+    "exp": "Le bureau de Melbourne veut adopter le logiciel de suivi client."
+   },
+   {
+    "q": "What does the man say is a problem?",
+    "options": [
+     {
+      "t": "The software is expensive.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "There are not enough trainers.",
+      "ok": true
+     },
+     {
+      "t": "The staff is unwilling to change.",
+      "why": "Ils n'ont jamais utilisé un tel outil, mais rien sur leur volonté."
+     },
+     {
+      "t": "The office is too far away.",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "We're short on trainers."
+   },
+   {
+    "q": "What will Jun do by Thursday?",
+    "options": [
+     {
+      "t": "Record some videos",
+      "why": "Pas encore : il prépare d'abord la liste."
+     },
+     {
+      "t": "Run a live session",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Prepare a list of features",
+      "ok": true
+     },
+     {
+      "t": "Visit the Melbourne office",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Draft a list of the features we'd need to cover."
+   }
+  ]
+ },
+ {
+  "id": "p3-008",
+  "part": 3,
+  "tag": "Question graphique",
+  "vocab": [
+   [
+    "accommodation",
+    "hébergement"
+   ],
+   [
+    "rate",
+    "tarif"
+   ],
+   [
+    "work desk",
+    "bureau"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Hi, I'd like to book rooms for three colleagues attending a trade fair next month."
+   },
+   {
+    "s": "M",
+    "t": "Certainly. Our company policy limits accommodation to two hundred dollars a night, so I'd go with the most expensive option within that limit."
+   },
+   {
+    "s": "W",
+    "t": "Wait, I'm the one booking. You mean your company has that limit?"
+   },
+   {
+    "s": "M",
+    "t": "Sorry, yes, I'm their manager. I just wanted to confirm before you reserve anything. Also, they'll need a room with a desk. They'll be preparing presentations in the evening."
+   },
+   {
+    "s": "W",
+    "t": "All rooms except the standard ones have work desks, so that's fine."
+   }
+  ],
+  "graphic": {
+   "title": "Room rates, Harborview Hotel",
+   "head": [
+    "Room type",
+    "Rate per night"
+   ],
+   "rows": [
+    [
+     "Standard",
+     "$140"
+    ],
+    [
+     "Superior",
+     "$175"
+    ],
+    [
+     "Deluxe",
+     "$210"
+    ],
+    [
+     "Suite",
+     "$290"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "q": "Look at the graphic. How much will each room most likely cost per night?",
+    "options": [
+     {
+      "t": "$140",
+      "why": "Ce n'est pas l'option la plus chère sous la limite."
+     },
+     {
+      "t": "$175",
+      "ok": true
+     },
+     {
+      "t": "$210",
+      "why": "Dépasse la limite de 200 dollars."
+     },
+     {
+      "t": "$290",
+      "why": "Dépasse la limite."
+     }
+    ],
+    "tag": "Question graphique",
+    "exp": "Recoupement : la chambre la plus chère sous 200 dollars est la Superior, à 175 dollars. Elle a bien un bureau."
+   },
+   {
+    "q": "Why will the colleagues need a desk?",
+    "options": [
+     {
+      "t": "To prepare presentations",
+      "ok": true
+     },
+     {
+      "t": "To hold meetings",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To review contracts",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To make phone calls",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "They'll be preparing presentations in the evening."
+   },
+   {
+    "q": "What is the purpose of the trip?",
+    "options": [
+     {
+      "t": "A job interview",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A trade fair",
+      "ok": true
+     },
+     {
+      "t": "A training course",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A client visit",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Attending a trade fair next month."
+   }
+  ]
+ },
+ {
+  "id": "p3-009",
+  "part": 3,
+  "tag": "Paraphrase",
+  "vocab": [
+   [
+    "permit",
+    "permis, autorisation"
+   ],
+   [
+    "appeal",
+    "recours"
+   ],
+   [
+    "floor plan",
+    "plan d'étage"
+   ],
+   [
+    "to reconsider",
+    "réexaminer"
+   ]
+  ],
+  "script": [
+   {
+    "s": "M",
+    "t": "Sofia, have you heard back from the city about our outdoor seating permit?"
+   },
+   {
+    "s": "W",
+    "t": "Yes, and it's good news and bad news. They approved the permit, but only for six tables instead of ten."
+   },
+   {
+    "s": "M",
+    "t": "Six? That barely covers what we lose inside during the renovation."
+   },
+   {
+    "s": "W",
+    "t": "I know. But there's an appeal process. If we submit a revised layout showing the tables won't block the sidewalk, they might reconsider."
+   },
+   {
+    "s": "M",
+    "t": "Then let's do that. I'll ask the contractor for an accurate floor plan."
+   },
+   {
+    "s": "W",
+    "t": "Good. The deadline for appeals is the end of next week, so we'd better hurry."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where do the speakers most likely work?",
+    "options": [
+     {
+      "t": "At a restaurant",
+      "ok": true
+     },
+     {
+      "t": "At a city office",
+      "why": "Ils attendent la réponse de la ville."
+     },
+     {
+      "t": "At a construction firm",
+      "why": "L'entrepreneur est un prestataire."
+     },
+     {
+      "t": "At a furniture store",
+      "why": "Les tables sont celles de leur terrasse."
+     }
+    ],
+    "exp": "Outdoor seating, tables, renovation : il s'agit d'un restaurant."
+   },
+   {
+    "q": "What problem does the man mention?",
+    "options": [
+     {
+      "t": "The renovation is behind schedule.",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "The approved number of tables is insufficient.",
+      "ok": true
+     },
+     {
+      "t": "The permit was denied.",
+      "why": "Il a été accordé, mais partiellement."
+     },
+     {
+      "t": "The sidewalk is too narrow.",
+      "why": "C'est un argument du dossier, pas son problème."
+     }
+    ],
+    "exp": "Six tables barely cover the seats lost inside."
+   },
+   {
+    "q": "What will the man ask the contractor for?",
+    "options": [
+     {
+      "t": "A cost estimate",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "An earlier completion date",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "A detailed drawing",
+      "ok": true
+     },
+     {
+      "t": "Additional tables",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "An accurate floor plan = un plan détaillé."
+   }
+  ]
+ },
+ {
+  "id": "p3-010",
+  "part": 3,
+  "tag": "Sens implicite",
+  "vocab": [
+   [
+    "head office",
+    "siège"
+   ],
+   [
+    "to walk someone through",
+    "guider quelqu'un pas à pas"
+   ],
+   [
+    "to wait on",
+    "attendre"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Kevin, the regional sales figures are due to head office at noon. Are they ready?"
+   },
+   {
+    "s": "M",
+    "t": "Almost. I'm just waiting on the numbers from the Denver branch. Their manager is on vacation."
+   },
+   {
+    "s": "W",
+    "t": "Hmm. Is there anyone else there who could send them?"
+   },
+   {
+    "s": "M",
+    "t": "Her assistant has access, but he started last week."
+   },
+   {
+    "s": "W",
+    "t": "Well, he's going to have to learn sometime."
+   },
+   {
+    "s": "M",
+    "t": "True. I'll call him now and walk him through the export."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the man waiting for?",
+    "options": [
+     {
+      "t": "Approval from head office",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Data from a branch office",
+      "ok": true
+     },
+     {
+      "t": "A new assistant to start",
+      "why": "L'assistant a déjà commencé."
+     },
+     {
+      "t": "A manager to return from vacation",
+      "why": "C'est ce qu'il voudrait éviter, pas ce qu'il attend vraiment."
+     }
+    ],
+    "exp": "Waiting on the numbers from the Denver branch."
+   },
+   {
+    "q": "What does the woman imply when she says, \"he's going to have to learn sometime\"?",
+    "options": [
+     {
+      "t": "The assistant should take a training course.",
+      "why": "Pas de formation évoquée."
+     },
+     {
+      "t": "The assistant should be asked despite his inexperience.",
+      "ok": true
+     },
+     {
+      "t": "The manager should not have taken a vacation.",
+      "why": "Aucun reproche."
+     },
+     {
+      "t": "The deadline should be extended.",
+      "why": "Au contraire."
+     }
+    ],
+    "tag": "Sens implicite",
+    "exp": "Malgré son arrivée récente, il faut lui confier la tâche."
+   },
+   {
+    "q": "What will the man do next?",
+    "options": [
+     {
+      "t": "Guide a colleague through a task",
+      "ok": true
+     },
+     {
+      "t": "Send the figures to head office",
+      "why": "Plus tard, une fois les données reçues."
+     },
+     {
+      "t": "Travel to Denver",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Contact the branch manager",
+      "why": "Elle est en vacances."
+     }
+    ],
+    "exp": "Walk him through the export = le guider pas à pas."
+   }
+  ]
+ },
+ {
+  "id": "p3-011",
+  "part": 3,
+  "tag": "Conversation à trois",
+  "vocab": [
+   [
+    "lead time",
+    "délai"
+   ],
+   [
+    "door to door",
+    "de bout en bout"
+   ],
+   [
+    "minimum order quantity",
+    "quantité minimale de commande"
+   ],
+   [
+    "headache",
+    "casse-tête"
+   ]
+  ],
+  "script": [
+   {
+    "s": "M",
+    "t": "Welcome back, Grace. How was the supplier visit in Vietnam?"
+   },
+   {
+    "s": "W",
+    "t": "Productive. The factory in Hanoi can handle our volumes, and their quality checks are stricter than our current supplier's."
+   },
+   {
+    "s": "W2",
+    "t": "What about lead times? That's been our biggest headache this year."
+   },
+   {
+    "s": "W",
+    "t": "About five weeks door to door, which is two weeks faster than now."
+   },
+   {
+    "s": "M",
+    "t": "That's impressive. Did they mention minimum order quantities?"
+   },
+   {
+    "s": "W",
+    "t": "They did. Five thousand units per style, which is higher than we're used to. I'd suggest we start with our three best-selling styles."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What was the purpose of Grace's trip?",
+    "options": [
+     {
+      "t": "To attend a trade show",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "To evaluate a potential supplier",
+      "ok": true
+     },
+     {
+      "t": "To open a new factory",
+      "why": "L'usine appartient au fournisseur."
+     },
+     {
+      "t": "To train quality inspectors",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Supplier visit in Vietnam : elle évalue un fournisseur."
+   },
+   {
+    "q": "According to Grace, what is an advantage of the factory?",
+    "options": [
+     {
+      "t": "Lower prices",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "More product styles",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Shorter delivery times",
+      "ok": true
+     },
+     {
+      "t": "Smaller minimum orders",
+      "why": "Faux : les minimums sont plus élevés."
+     }
+    ],
+    "exp": "Two weeks faster than now."
+   },
+   {
+    "q": "What does Grace recommend?",
+    "options": [
+     {
+      "t": "Negotiating a lower minimum",
+      "why": "Elle s'adapte au minimum plutôt que de le négocier."
+     },
+     {
+      "t": "Starting with a limited range of products",
+      "ok": true
+     },
+     {
+      "t": "Visiting the factory again",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Keeping the current supplier",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Start with our three best-selling styles."
+   }
+  ]
+ },
+ {
+  "id": "p3-012",
+  "part": 3,
+  "tag": "Paraphrase",
+  "vocab": [
+   [
+    "portfolio",
+    "book, portfolio"
+   ],
+   [
+    "to move away from",
+    "abandonner progressivement"
+   ],
+   [
+    "transition",
+    "transition"
+   ]
+  ],
+  "script": [
+   {
+    "s": "W",
+    "t": "Mr. Ito, thanks for coming in. I've looked over your portfolio, and I'm impressed by the packaging work you did for Lumen Cosmetics."
+   },
+   {
+    "s": "M",
+    "t": "Thank you. That project taught me a lot, especially about designing for sustainable materials."
+   },
+   {
+    "s": "W",
+    "t": "That's exactly why I wanted to talk. We're moving away from plastic across our entire product line next year, and we need someone to lead that transition."
+   },
+   {
+    "s": "M",
+    "t": "That sounds like a great challenge. Would the role involve working directly with suppliers?"
+   },
+   {
+    "s": "W",
+    "t": "Quite a lot, yes. You'd visit our two main suppliers each quarter. Is travel a problem for you?"
+   },
+   {
+    "s": "M",
+    "t": "Not at all. I actually enjoy it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who most likely is the man?",
+    "options": [
+     {
+      "t": "A supplier",
+      "why": "Il pose des questions sur les fournisseurs."
+     },
+     {
+      "t": "A job candidate",
+      "ok": true
+     },
+     {
+      "t": "A cosmetics salesperson",
+      "why": "Il a travaillé pour une marque de cosmétiques comme designer."
+     },
+     {
+      "t": "A plastics engineer",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Portfolio, role, entretien : c'est un candidat."
+   },
+   {
+    "q": "What does the woman say the company will do next year?",
+    "options": [
+     {
+      "t": "Stop using plastic packaging",
+      "ok": true
+     },
+     {
+      "t": "Launch a cosmetics line",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Change suppliers",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "Open a design office",
+      "why": "Non mentionné."
+     }
+    ],
+    "exp": "Moving away from plastic across our entire product line."
+   },
+   {
+    "q": "What does the woman ask the man about?",
+    "options": [
+     {
+      "t": "His salary expectations",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "His start date",
+      "why": "Non mentionné."
+     },
+     {
+      "t": "His willingness to travel",
+      "ok": true
+     },
+     {
+      "t": "His previous clients",
+      "why": "Elle les a vus dans le portfolio."
+     }
+    ],
+    "exp": "Is travel a problem for you?"
+   }
+  ]
+ }
+]
