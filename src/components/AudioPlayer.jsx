@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, AlertTriangle, Lock } from 'lucide-react';
-import { play, stopSpeech, speechSupported, ACCENT_LABEL, ACCENT_FLAG, loadVoices } from '../engine/speech.js';
+import { play, stopSpeech, speechSupported, hasMp3, unitVoices, ACCENT_LABEL, ACCENT_FLAG, loadVoices } from '../engine/speech.js';
 import { Badge, Kbd, Segmented, cx, T, useHotkeys } from './ui.jsx';
 import { PART_INFO } from '../data/index.js';
 
@@ -30,7 +30,8 @@ export default function AudioPlayer({ unit, rate, onRate, strict, revealed, hotk
   useEffect(() => { loadVoices().then((v) => setVoiceCount(v.length)); }, []);
   useEffect(() => { setState('idle'); setPlays(0); setProgress(0); setSpeaker(null); return () => { ctrl.current?.cancel(); stopSpeech(); }; }, [unit.uid]);
 
-  const supported = speechSupported();
+  const mp3 = hasMp3(unit);
+  const supported = mp3 || speechSupported();
   // Lecture automatique à l'arrivée sur un nouveau bloc (si l'utilisateur a déjà interagi avec la page).
   useEffect(() => {
     if (!autoPlay || !supported || revealed) return undefined;
@@ -49,6 +50,8 @@ export default function AudioPlayer({ unit, rate, onRate, strict, revealed, hotk
       onProgress: setProgress,
       onLine: (_, s) => setSpeaker(s),
       onEnd: () => { setState('done'); setSpeaker(null); },
+      // Lecture automatique refusée par le navigateur : on revient à l'état initial.
+      onError: () => { setState('idle'); setSpeaker(null); setPlays((p) => Math.max(0, p - 1)); },
     });
   };
   const stop = () => { ctrl.current?.cancel(); setState('done'); setSpeaker(null); };
@@ -64,9 +67,10 @@ export default function AudioPlayer({ unit, rate, onRate, strict, revealed, hotk
     );
   }
 
-  const accents = [...new Set(Object.values(unit.voices || {}))];
+  const voices = unitVoices(unit);
+  const accents = [...new Set(Object.values(voices))];
   const status = state === 'playing'
-    ? `${SPEAKER[speaker] || 'Lecture'}${speaker && unit.voices?.[speaker] ? ` · ${ACCENT_LABEL[unit.voices[speaker]]}` : ''}`
+    ? `${SPEAKER[speaker] || 'Lecture'}${speaker && voices[speaker] ? ` · ${ACCENT_LABEL[voices[speaker]]}` : ''}`
     : locked ? 'Écoute unique utilisée' : plays ? 'Écoute terminée' : 'Prêt à écouter';
 
   if (compact) {
@@ -120,7 +124,7 @@ export default function AudioPlayer({ unit, rate, onRate, strict, revealed, hotk
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4 dark:border-ink-800">
         <div className="flex flex-wrap items-center gap-1.5">
           {accents.map((a) => <Badge key={a}><span className="text-sm leading-none">{ACCENT_FLAG[a]}</span> {ACCENT_LABEL[a]} Accent</Badge>)}
-          {voiceCount === 0 && <Badge tone="amber">Aucune voix anglaise installée</Badge>}
+          {mp3 ? <Badge>Voix naturelles</Badge> : voiceCount === 0 && <Badge tone="amber">Aucune voix anglaise installée</Badge>}
           {plays > 0 && <span className={cx('ml-1 text-xs tabular-nums', T.muted)}>{plays} écoute{plays > 1 ? 's' : ''}</span>}
         </div>
         <div className="flex items-center gap-2">

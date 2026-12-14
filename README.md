@@ -80,9 +80,26 @@ Le `tag` alimente les statistiques d'« erreurs fréquentes ».
 Gabarits (`templates.json`) : `{SLOT}` ou `{SLOT.clé}` sont remplacés par une valeur tirée au sort dans `slots`. Un gabarit Part 5 utilise `frame` + `options` ; un gabarit d'unité complète (Part 2…) utilise `unit`, interpolé en entier.
 La bonne réponse doit rester juste quelle que soit la combinaison.
 
+## Audio (voix neuronales pré-générées)
+
+Les Parts 1 à 4 de la banque sont lues à partir de MP3 générés avec **Kokoro** (TTS neuronal open source, licence Apache 2.0), un fichier par unité dans `public/audio/`, et `src/data/audio-manifest.json` qui donne la voix et la position de chaque segment (phrase du script, proposition, lettre). L'app enchaîne les segments dans l'ordre mélangé des options ; la vitesse (0.9× / 1× / 1.15×) ne change pas la hauteur de la voix.
+
+Repli automatique sur la synthèse du navigateur pour tout ce qui n'a pas de MP3 : unités générées par template (Part 2), nouvelles questions, ou phrase modifiée (la clé d'un segment dépend du texte exact).
+
+Après avoir ajouté ou modifié des questions d'écoute :
+
+```bash
+pip install kokoro-onnx soundfile          # + ffmpeg
+# modèles : kokoro-v1.0.onnx et voices-v1.0.bin (releases GitHub de thewh1teagle/kokoro-onnx, « model-files-v1.0 »)
+node scripts/build-audio-jobs.mjs > /tmp/audio-jobs.json
+python scripts/gen-audio.py /tmp/audio-jobs.json kokoro-v1.0.onnx voices-v1.0.bin
+```
+
+Le script est incrémental (seules les unités modifiées sont régénérées). Voix utilisées : `src/engine/voices.js`.
+
 ## Limites connues
 
-- **Audio** : la qualité dépend des voix installées. Chrome/Edge (Windows, macOS, Android) offrent les meilleures voix ; Firefox sous Linux peut n'avoir aucune voix anglaise. Ce n'est pas l'audio officiel (débit, bruit d'ambiance, intonations).
+- **Audio** : voix américaines (US), britanniques (UK) et nord-américaines étiquetées CA ; Kokoro n'a pas de voix australienne de qualité, donc pas d'accent AU dans les MP3. Pas de bruit d'ambiance ni d'hésitations comme à l'examen. Les contenus sans MP3 utilisent les voix du navigateur (qualité variable).
 - **Part 1** : pas de photos ; la scène est décrite par écrit, ce qui la rend plus facile que le vrai test.
 - **Classement entre amis** : par partage du texte (style Wordle). Un vrai classement nécessiterait un backend.
 - **Fuseaux horaires** : le défi change à minuit heure locale.
