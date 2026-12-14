@@ -1,6 +1,6 @@
 import React from 'react';
 import { Image as ImageIcon, FileText } from 'lucide-react';
-import { ACCENT_LABEL, ACCENT_FLAG } from '../engine/speech.js';
+import { ACCENT_LABEL, ACCENT_FLAG, unitVoices } from '../engine/speech.js';
 import { cx, T } from './ui.jsx';
 
 function Table({ table, title }) {
@@ -84,7 +84,7 @@ export function Transcript({ unit }) {
       <div className={cx('mb-3 text-xs font-semibold', T.muted)}>Script audio</div>
       <div className="space-y-3">
         {lines.map((l, i) => {
-          const a = unit.voices?.[l.s];
+          const a = unitVoices(unit)[l.s];
           return (
             <div key={i} className="grid gap-1 sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:gap-4">
               <span className={cx('text-xs font-medium sm:pt-1', T.muted)}>{SPEAKER[l.s] || l.s}{a ? ` · ${ACCENT_FLAG[a]} ${ACCENT_LABEL[a]}` : ''}</span>
